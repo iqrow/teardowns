@@ -1,0 +1,86 @@
+{
+  "look": {
+    "parts": [
+      {"shape":"box","size":[6.09,3.69,0.15],"pos":[0,0,0],"color":"#142d44","radius":0.06,"slot":"case"},
+      {
+        "shape": "plane",
+        "slot": "screen",
+        "size": [6,3.6],
+        "pos": [0,0,0.09],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 360\" font-family=\"Arial, sans-serif\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"360\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"600\" height=\"61\" rx=\"0\" fill=\"#142d44\"/><text x=\"27\" y=\"41\" font-size=\"26\" font-weight=\"700\" fill=\"#ffffff\" text-anchor=\"start\">Loading cases…</text><rect x=\"32\" y=\"99\" width=\"250\" height=\"26\" rx=\"6\" fill=\"#dce5e8\"/><rect x=\"393\" y=\"99\" width=\"167\" height=\"26\" rx=\"6\" fill=\"#dce5e8\"/><rect x=\"32\" y=\"160\" width=\"206\" height=\"26\" rx=\"6\" fill=\"#dce5e8\"/><rect x=\"393\" y=\"160\" width=\"167\" height=\"26\" rx=\"6\" fill=\"#dce5e8\"/><rect x=\"32\" y=\"221\" width=\"250\" height=\"26\" rx=\"6\" fill=\"#dce5e8\"/><rect x=\"393\" y=\"221\" width=\"167\" height=\"26\" rx=\"6\" fill=\"#dce5e8\"/><rect x=\"32\" y=\"282\" width=\"206\" height=\"26\" rx=\"6\" fill=\"#dce5e8\"/><rect x=\"393\" y=\"282\" width=\"167\" height=\"26\" rx=\"6\" fill=\"#dce5e8\"/></svg>"
+      }
+    ]
+  },
+  "items": {
+    "loading": {
+      "look": {
+        "parts": [
+          {"shape":"box","size":[6.09,3.69,0.15],"pos":[0,0,0],"color":"#142d44","radius":0.06,"slot":"case"},
+          {
+            "shape": "plane",
+            "slot": "screen",
+            "size": [6,3.6],
+            "pos": [0,0,0.09],
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 360\" font-family=\"Arial, sans-serif\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"360\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"600\" height=\"61\" rx=\"0\" fill=\"#142d44\"/><text x=\"27\" y=\"41\" font-size=\"26\" font-weight=\"700\" fill=\"#ffffff\" text-anchor=\"start\">Loading cases…</text><rect x=\"32\" y=\"99\" width=\"250\" height=\"26\" rx=\"6\" fill=\"#dce5e8\"/><rect x=\"393\" y=\"99\" width=\"167\" height=\"26\" rx=\"6\" fill=\"#dce5e8\"/><rect x=\"32\" y=\"160\" width=\"206\" height=\"26\" rx=\"6\" fill=\"#dce5e8\"/><rect x=\"393\" y=\"160\" width=\"167\" height=\"26\" rx=\"6\" fill=\"#dce5e8\"/><rect x=\"32\" y=\"221\" width=\"250\" height=\"26\" rx=\"6\" fill=\"#dce5e8\"/><rect x=\"393\" y=\"221\" width=\"167\" height=\"26\" rx=\"6\" fill=\"#dce5e8\"/><rect x=\"32\" y=\"282\" width=\"206\" height=\"26\" rx=\"6\" fill=\"#dce5e8\"/><rect x=\"393\" y=\"282\" width=\"167\" height=\"26\" rx=\"6\" fill=\"#dce5e8\"/></svg>"
+          }
+        ]
+      }
+    },
+    "none": {
+      "look": {
+        "parts": [
+          {"shape":"box","size":[6.09,3.69,0.15],"pos":[0,0,0],"color":"#142d44","radius":0.06,"slot":"case"},
+          {
+            "shape": "plane",
+            "slot": "screen",
+            "size": [6,3.6],
+            "pos": [0,0,0.09],
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 360\" font-family=\"Arial, sans-serif\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"360\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"600\" height=\"74\" rx=\"0\" fill=\"#e9f3f2\"/><text x=\"28\" y=\"48\" font-size=\"26\" font-weight=\"700\" fill=\"#006d68\" text-anchor=\"start\">Channel    /    Chat   ×</text><text x=\"25\" y=\"171\" font-size=\"68\" font-weight=\"700\" fill=\"#142d44\" text-anchor=\"start\">No matches</text><text x=\"29\" y=\"221\" font-size=\"26\" font-weight=\"500\" fill=\"#485f72\" text-anchor=\"start\">No chat cases for the selected dates.</text><rect x=\"29\" y=\"267\" width=\"150\" height=\"48\" rx=\"8\" fill=\"#006d68\"/><text x=\"104.0\" y=\"299\" font-size=\"21\" font-weight=\"700\" fill=\"#ffffff\" text-anchor=\"middle\">Clear filter</text></svg>"
+          }
+        ]
+      }
+    },
+    "failure": {
+      "look": {
+        "parts": [
+          {"shape":"box","size":[6.09,3.69,0.15],"pos":[0,0,0],"color":"#142d44","radius":0.06,"slot":"case"},
+          {
+            "shape": "plane",
+            "slot": "screen",
+            "size": [6,3.6],
+            "pos": [0,0,0.09],
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 360\" font-family=\"Arial, sans-serif\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"360\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"600\" height=\"74\" rx=\"0\" fill=\"#e9f3f2\"/><text x=\"28\" y=\"48\" font-size=\"26\" font-weight=\"700\" fill=\"#006d68\" text-anchor=\"start\">Email   /   connection lost</text><text x=\"25\" y=\"171\" font-size=\"68\" font-weight=\"700\" fill=\"#ac3528\" text-anchor=\"start\">Unavailable</text><text x=\"29\" y=\"221\" font-size=\"26\" font-weight=\"500\" fill=\"#485f72\" text-anchor=\"start\">Total hidden until email returns.</text><rect x=\"29\" y=\"267\" width=\"150\" height=\"48\" rx=\"8\" fill=\"#006d68\"/><text x=\"104.0\" y=\"299\" font-size=\"21\" font-weight=\"700\" fill=\"#ffffff\" text-anchor=\"middle\">Retry</text></svg>"
+          }
+        ]
+      }
+    },
+    "denied": {
+      "look": {
+        "parts": [
+          {"shape":"box","size":[6.09,3.69,0.15],"pos":[0,0,0],"color":"#142d44","radius":0.06,"slot":"case"},
+          {
+            "shape": "plane",
+            "slot": "screen",
+            "size": [6,3.6],
+            "pos": [0,0,0.09],
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 360\" font-family=\"Arial, sans-serif\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"360\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"600\" height=\"74\" rx=\"0\" fill=\"#e9f3f2\"/><text x=\"28\" y=\"48\" font-size=\"26\" font-weight=\"700\" fill=\"#006d68\" text-anchor=\"start\">Private queue</text><text x=\"25\" y=\"171\" font-size=\"68\" font-weight=\"700\" fill=\"#142d44\" text-anchor=\"start\">Restricted</text><text x=\"29\" y=\"221\" font-size=\"26\" font-weight=\"500\" fill=\"#485f72\" text-anchor=\"start\">Ask a queue manager for access.</text><rect x=\"29\" y=\"267\" width=\"150\" height=\"48\" rx=\"8\" fill=\"#006d68\"/><text x=\"104.0\" y=\"299\" font-size=\"21\" font-weight=\"700\" fill=\"#ffffff\" text-anchor=\"middle\">Request</text></svg>"
+          }
+        ]
+      }
+    },
+    "first": {
+      "look": {
+        "parts": [
+          {"shape":"box","size":[6.09,3.69,0.15],"pos":[0,0,0],"color":"#142d44","radius":0.06,"slot":"case"},
+          {
+            "shape": "plane",
+            "slot": "screen",
+            "size": [6,3.6],
+            "pos": [0,0,0.09],
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 360\" font-family=\"Arial, sans-serif\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"360\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"600\" height=\"74\" rx=\"0\" fill=\"#e9f3f2\"/><text x=\"28\" y=\"48\" font-size=\"26\" font-weight=\"700\" fill=\"#006d68\" text-anchor=\"start\">Support queue   /   Welcome</text><text x=\"25\" y=\"171\" font-size=\"68\" font-weight=\"700\" fill=\"#142d44\" text-anchor=\"start\">No inbox yet</text><text x=\"29\" y=\"221\" font-size=\"25\" font-weight=\"500\" fill=\"#485f72\" text-anchor=\"start\">Connect an inbox to see its cases here.</text><rect x=\"29\" y=\"267\" width=\"150\" height=\"48\" rx=\"8\" fill=\"#006d68\"/><text x=\"104.0\" y=\"299\" font-size=\"21\" font-weight=\"700\" fill=\"#ffffff\" text-anchor=\"middle\">Connect</text></svg>"
+          }
+        ]
+      }
+    }
+  }
+}

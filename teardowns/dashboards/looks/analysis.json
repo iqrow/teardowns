@@ -1,0 +1,14 @@
+{
+  "look": {
+    "parts": [
+      {"shape":"box","size":[6.09,3.69,0.15],"pos":[0,0,0],"color":"#142d44","radius":0.06,"slot":"case"},
+      {
+        "shape": "plane",
+        "slot": "screen",
+        "size": [6,3.6],
+        "pos": [0,0,0.09],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 360\" font-family=\"Arial, sans-serif\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"360\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"600\" height=\"61\" rx=\"0\" fill=\"#142d44\"/><text x=\"27\" y=\"41\" font-size=\"26\" font-weight=\"700\" fill=\"#ffffff\" text-anchor=\"start\">First replies   ·   last week</text><rect x=\"24\" y=\"78\" width=\"552\" height=\"52\" rx=\"0\" fill=\"#e9f3f2\"/><text x=\"36\" y=\"112\" font-size=\"21\" font-weight=\"700\" fill=\"#485f72\" text-anchor=\"start\">Late replies</text><text x=\"322\" y=\"112\" font-size=\"21\" font-weight=\"700\" fill=\"#485f72\" text-anchor=\"end\">Due</text><text x=\"556\" y=\"112\" font-size=\"21\" font-weight=\"700\" fill=\"#485f72\" text-anchor=\"end\">Late</text><rect x=\"24\" y=\"129\" width=\"552\" height=\"1\" rx=\"0\" fill=\"#ccd9de\"/><rect x=\"24\" y=\"132\" width=\"552\" height=\"52\" rx=\"0\" fill=\"#ffffff\"/><text x=\"36\" y=\"166\" font-size=\"24\" font-weight=\"500\" fill=\"#142d44\" text-anchor=\"start\">Email</text><text x=\"322\" y=\"166\" font-size=\"24\" font-weight=\"500\" fill=\"#142d44\" text-anchor=\"end\">118</text><text x=\"556\" y=\"166\" font-size=\"24\" font-weight=\"500\" fill=\"#142d44\" text-anchor=\"end\">11</text><rect x=\"24\" y=\"183\" width=\"552\" height=\"1\" rx=\"0\" fill=\"#ccd9de\"/><rect x=\"24\" y=\"186\" width=\"552\" height=\"52\" rx=\"0\" fill=\"#ffffff\"/><text x=\"36\" y=\"220\" font-size=\"24\" font-weight=\"500\" fill=\"#142d44\" text-anchor=\"start\">Chat</text><text x=\"322\" y=\"220\" font-size=\"24\" font-weight=\"500\" fill=\"#142d44\" text-anchor=\"end\">2</text><text x=\"556\" y=\"220\" font-size=\"24\" font-weight=\"500\" fill=\"#142d44\" text-anchor=\"end\">1</text><rect x=\"24\" y=\"237\" width=\"552\" height=\"1\" rx=\"0\" fill=\"#ccd9de\"/><rect x=\"24\" y=\"240\" width=\"552\" height=\"52\" rx=\"0\" fill=\"#ffffff\"/><text x=\"36\" y=\"274\" font-size=\"24\" font-weight=\"500\" fill=\"#142d44\" text-anchor=\"start\">All</text><text x=\"322\" y=\"274\" font-size=\"24\" font-weight=\"500\" fill=\"#142d44\" text-anchor=\"end\">120</text><text x=\"556\" y=\"274\" font-size=\"24\" font-weight=\"500\" fill=\"#142d44\" text-anchor=\"end\">12</text><rect x=\"24\" y=\"291\" width=\"552\" height=\"1\" rx=\"0\" fill=\"#ccd9de\"/></svg>"
+      }
+    ]
+  }
+}

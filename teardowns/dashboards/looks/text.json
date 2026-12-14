@@ -1,0 +1,14 @@
+{
+  "look": {
+    "parts": [
+      {"shape":"box","size":[6.09,3.69,0.15],"pos":[0,0,0],"color":"#142d44","radius":0.06,"slot":"case"},
+      {
+        "shape": "plane",
+        "slot": "screen",
+        "size": [6,3.6],
+        "pos": [0,0,0.09],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 360\" font-family=\"Arial, sans-serif\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"360\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"600\" height=\"74\" rx=\"0\" fill=\"#e9f3f2\"/><text x=\"28\" y=\"48\" font-size=\"26\" font-weight=\"700\" fill=\"#006d68\" text-anchor=\"start\">Overdue by channel</text><text x=\"25\" y=\"171\" font-size=\"68\" font-weight=\"700\" fill=\"#142d44\" text-anchor=\"start\">7 of 12</text><text x=\"29\" y=\"221\" font-size=\"22\" font-weight=\"500\" fill=\"#485f72\" text-anchor=\"start\">Email has more than chat and phone combined.</text><rect x=\"29\" y=\"267\" width=\"150\" height=\"48\" rx=\"8\" fill=\"#006d68\"/><text x=\"104.0\" y=\"299\" font-size=\"21\" font-weight=\"700\" fill=\"#ffffff\" text-anchor=\"middle\">View table</text></svg>"
+      }
+    ]
+  }
+}

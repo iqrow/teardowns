@@ -1,0 +1,14 @@
+{
+  "look": {
+    "parts": [
+      {"shape":"box","size":[6.09,3.69,0.15],"pos":[0,0,0],"color":"#142d44","radius":0.06,"slot":"case"},
+      {
+        "shape": "plane",
+        "slot": "screen",
+        "size": [6,3.6],
+        "pos": [0,0,0.09],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 360\" font-family=\"Arial, sans-serif\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"360\" rx=\"0\" fill=\"#ffffff\"/><text x=\"30\" y=\"51\" font-size=\"30\" font-weight=\"700\" fill=\"#142d44\" text-anchor=\"start\">Overdue cases by channel</text><rect x=\"48\" y=\"265.0\" width=\"374\" height=\"2\" rx=\"0\" fill=\"#dae3e8\"/><rect x=\"48\" y=\"193.5\" width=\"374\" height=\"2\" rx=\"0\" fill=\"#dae3e8\"/><rect x=\"48\" y=\"122.0\" width=\"374\" height=\"2\" rx=\"0\" fill=\"#dae3e8\"/><polyline points=\"48.0,243.55 110.33333333333334,200.64999999999998 172.66666666666669,219.24 235.0,174.91 297.33333333333337,193.5 359.6666666666667,143.45 422.0,122\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke=\"#006d68\" stroke-width=\"6\" fill=\"none\"/><circle cx=\"48.0\" cy=\"243.55\" r=\"6\" fill=\"#006d68\"/><circle cx=\"110.33333333333334\" cy=\"200.64999999999998\" r=\"6\" fill=\"#006d68\"/><circle cx=\"172.66666666666669\" cy=\"219.24\" r=\"6\" fill=\"#006d68\"/><circle cx=\"235.0\" cy=\"174.91\" r=\"6\" fill=\"#006d68\"/><circle cx=\"297.33333333333337\" cy=\"193.5\" r=\"6\" fill=\"#006d68\"/><circle cx=\"359.6666666666667\" cy=\"143.45\" r=\"6\" fill=\"#006d68\"/><circle cx=\"422.0\" cy=\"122\" r=\"6\" fill=\"#006d68\"/><polyline points=\"48,153 110,176 173,169 235,209 297,180 360,194 422,216\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke=\"#2e5baf\" stroke-width=\"6\" fill=\"none\"/><text x=\"442\" y=\"131\" font-size=\"26\" font-weight=\"700\" fill=\"#006d68\" text-anchor=\"start\">Email</text><text x=\"442\" y=\"227\" font-size=\"26\" font-weight=\"700\" fill=\"#2e5baf\" text-anchor=\"start\">Chat</text><text x=\"42\" y=\"308\" font-size=\"23\" font-weight=\"500\" fill=\"#142d44\" text-anchor=\"start\">Mon</text><text x=\"423\" y=\"308\" font-size=\"23\" font-weight=\"500\" fill=\"#142d44\" text-anchor=\"end\">Sun</text><text x=\"18\" y=\"265\" font-size=\"18\" font-weight=\"500\" fill=\"#142d44\" text-anchor=\"start\">0</text><text x=\"12\" y=\"128\" font-size=\"18\" font-weight=\"500\" fill=\"#142d44\" text-anchor=\"start\">12</text></svg>"
+      }
+    ]
+  }
+}
