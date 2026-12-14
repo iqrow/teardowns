@@ -2,11 +2,11 @@
 term: Charts and visual encoding
 kind: part
 plain: A mark turns a value into something the eye can compare, such as length or position.
-does: Choose by the question. Compare queue sizes with bars, trace a week with a line or look up a particular case in a table.
+does: Choose a comparison first. Use bars for rank, a line for change and a table for lookup. Open Patterns hidden by summaries to try nine ways to see what a headline leaves out.
 ask: Does the easiest thing to see answer the question?
 cues: [Lengths compare counts, Direct value labels]
 trouble: A large ring shows a percentage when the reader needs a name.
-children: [bars, line, multiples, table, labels, annotation, legend]
+children: [bars, line, multiples, table, labels, annotation, legend, hidden-patterns]
 at: [1.4, 0.4, 0.14]
 variants:
   - label: Question
