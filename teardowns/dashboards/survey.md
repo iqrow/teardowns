@@ -32,6 +32,26 @@ lists:
     kind: community
     label: Tableau community • Books for an analytics team
     url: https://www.reddit.com/r/tableau/comments/1d3oe2l
+  - id: list1
+    kind: practitioner
+    label: Jon Schwabish • Classic Data Visualization Books
+    url: https://policyviz.com/2026/02/17/classic-data-visualization-books-for-your-library/
+  - id: list3
+    kind: practitioner
+    label: DataVizGuy • Books
+    url: https://datavizguy.com/books
+  - id: list4
+    kind: bibliography
+    label: University of Toronto Libraries • Data Visualization
+    url: https://guides.library.utoronto.ca/datavisualization/booksandmore
+  - id: list7
+    kind: course
+    label: Experimental Data Visualization • TUM module reading list via Pyxis
+    url: https://pyxis-campus.de/en/tum/et-it/m/ED120184?pillar=Wahlmodule+au%C3%9Ferfachliche+Erg%C3%A4nzung&sort=za
+  - id: list2
+    kind: bibliography
+    label: Principles of Data Visualization • References
+    url: https://nudataviz.github.io/dataviz-principles/resources
 voices:
   - name: Steve Wexler
     known: Co-wrote The Big Book of Dashboards and teaches how to put headline numbers in context.
@@ -57,4 +77,50 @@ voices:
       - kind: blog
         label: Blog
         url: https://www.storytellingwithdata.com/blog/2017/8/9/recommended-reading-the-big-book-of-dashboards
+  - name: Moritz Stefaner
+    known: Designed a year clock with Google News Lab to show the seasonality of food searches.
+    links:
+      - kind: site
+        url: https://truth-and-beauty.net/projects/the-rhythm-of-food
+        label: The Rhythm of Food
+  - name: Mike Bostock
+    known: Built an interactive matrix of character appearances in Les Misérables.
+    links:
+      - kind: site
+        url: https://bost.ocks.org/mike/miserables/
+        label: Reorder the matrix
+  - name: Nadieh Bremer
+    known: Used repeated feathers to compare Olympic disciplines over time.
+    links:
+      - kind: site
+        url: https://olympicfeathers.visualcinnamon.com/
+        label: Olympic Feathers
+  - name: Giorgia Lupi and Stefanie Posavec
+    known: Exchanged a year of hand-drawn data postcards.
+    links:
+      - kind: site
+        url: https://www.dear-data.com/theproject
+        label: Dear Data
+  - name: Shirley Wu
+    known: Co-created Data Sketches with Nadieh Bremer, documenting experiments and design choices.
+    links:
+      - {kind: site, url: https://www.datasketch.es/, label: Data Sketches}
+  - name: Hannah Fairfield
+    known: Connected petrol prices and miles driven in Driving Shifts Into Reverse for The New York Times.
+    links:
+      - kind: site
+        url: https://idl.uw.edu/mosaic/examples/driving-shifts.html
+        label: Mosaic recreation
+  - name: Jason Forrest
+    known: Traced the design choices of Du Bois and the Atlanta University team in a series for Nightingale.
+    links:
+      - kind: site
+        url: https://nightingaledvs.com/exploring-the-craft-and-design-of-w-e-b-du-bois-data-visualizations-part-3/
+        label: The craft of Du Bois’s charts
+  - name: Matthew Kay and colleagues
+    known: Investigated how to show uncertainty in arrival forecasts on mobile screens.
+    links:
+      - kind: site
+        url: https://www.hullmanlab.northwestern.edu/paper%20discrete-outcome/2016/01/01/when-ish-is-my-bus.html
+        label: When (ish) is My Bus?
 ---

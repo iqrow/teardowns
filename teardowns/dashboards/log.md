@@ -9,3 +9,11 @@ The independent reader reviewed every citation. We replaced the recruitment exam
 The build passed. All 98 citations matched across 32 pages. W3C refused the default verifier request. We retrieved the original HTML with curl and ran the same text checks. A later fresh run may encounter the same refusal. Chrome 156 with Intel Iris Xe rendered the full tour, all branches and all catalogues without page errors. We inspected 31 screenshots. The chat preview also adjusts the phone hint and path spacing at narrow widths. Rebuilding from the shared viewer alone omits that adjustment.
 
 The survey records eight recommendation sources. It concentrates on dashboard design and visualisation. Thirteen books appear as reading leads only. The open chapters of Wilke and the cited research, standards and practitioner guides supply the evidence. Further work could extend the specialist reading lists for filtering and alerts and compare the example with observed work in other domains. No user study of this example has been run.
+
+## 14 December 2026, patterns hidden by summaries
+
+Added nine illustrated ways to read a support queue under Charts and visual encoding. The examples cover individual waits, repeating rushes, transfers, tag pairs, overtaking, recovery after a peak, multi-attribute case portraits, forecast probabilities and extreme ratios. The cases are fictional. Each example stands alone. The illustrations adapt design ideas from historical and current work. The survey now includes five more reading lists and eight more practitioner entries.
+
+An independent reader checked the 17 new citations. We replaced the general praise for connected scatterplots with a warning about volatile data and strengthened the timetable quotation. We also corrected the distinction between case volume and effort and clarified the limits of a 20-dot forecast. All 115 citations matched across 48 pages. Chrome rendered the kit tour and every branch without page errors. The local Atlas preview opened the new branch in Guide, Object and Exploded views.
+
+The companion gallery compares two views of each dataset. The map contains the nine richer illustrations. The gallery controls are separate from the Atlas viewer. Whether these designs improve decisions for a particular team still needs observation with real users.
