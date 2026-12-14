@@ -1,0 +1,14 @@
+{
+  "look": {
+    "parts": [
+      {"shape":"box","size":[6.09,3.69,0.15],"pos":[0,0,0],"color":"#142d44","radius":0.06,"slot":"case"},
+      {
+        "shape": "plane",
+        "slot": "screen",
+        "size": [6,3.6],
+        "pos": [0,0,0.09],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 360\" font-family=\"Arial, sans-serif\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"360\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"600\" height=\"61\" rx=\"0\" fill=\"#142d44\"/><text x=\"27\" y=\"41\" font-size=\"26\" font-weight=\"700\" fill=\"#ffffff\" text-anchor=\"start\">Label contrast on white</text><text x=\"36\" y=\"133\" font-size=\"32\" font-weight=\"600\" fill=\"#999999\" text-anchor=\"start\">Updated 09:42</text><text x=\"560\" y=\"133\" font-size=\"24\" font-weight=\"600\" fill=\"#142d44\" text-anchor=\"end\">2.85   Fail</text><text x=\"36\" y=\"217\" font-size=\"32\" font-weight=\"600\" fill=\"#595959\" text-anchor=\"start\">Updated 09:42</text><text x=\"560\" y=\"217\" font-size=\"24\" font-weight=\"600\" fill=\"#142d44\" text-anchor=\"end\">7.00   Pass</text><text x=\"36\" y=\"301\" font-size=\"32\" font-weight=\"600\" fill=\"#142d44\" text-anchor=\"start\">Updated 09:42</text><text x=\"560\" y=\"301\" font-size=\"24\" font-weight=\"600\" fill=\"#142d44\" text-anchor=\"end\">14.1   Pass</text></svg>"
+      }
+    ]
+  }
+}

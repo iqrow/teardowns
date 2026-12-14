@@ -1,0 +1,152 @@
+{
+  "look": {
+    "parts": [
+      {"shape":"box","size":[7.5,4.82,0.24],"pos":[0,0,0],"color":"#142d44","radius":0.06,"slot":"case"},
+      {
+        "shape": "plane",
+        "slot": "screen",
+        "size": [7.2,4.5],
+        "pos": [0,0,0.135],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 450\" font-family=\"Arial, sans-serif\"><rect x=\"0\" y=\"0\" width=\"720\" height=\"450\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"720\" height=\"69\" rx=\"0\" fill=\"#142d44\"/><text x=\"26\" y=\"45\" font-size=\"32\" font-weight=\"700\" fill=\"#ffffff\" text-anchor=\"start\">Shift handover</text><rect x=\"483\" y=\"12\" width=\"215\" height=\"44\" rx=\"7\" fill=\"#29465b\"/><text x=\"501\" y=\"42\" font-size=\"23\" font-weight=\"500\" fill=\"#ffffff\" text-anchor=\"start\">All channels   ▾</text><text x=\"27\" y=\"110\" font-size=\"25\" font-weight=\"700\" fill=\"#485f72\" text-anchor=\"start\">Overdue replies</text><text x=\"23\" y=\"192\" font-size=\"78\" font-weight=\"700\" fill=\"#ac3528\" text-anchor=\"start\">12</text><text x=\"27\" y=\"231\" font-size=\"21\" font-weight=\"500\" fill=\"#142d44\" text-anchor=\"start\">Waiting over 30 min</text><text x=\"347\" y=\"110\" font-size=\"24\" font-weight=\"700\" fill=\"#142d44\" text-anchor=\"start\">Overdue by channel</text><text x=\"347\" y=\"146\" font-size=\"20\" font-weight=\"500\" fill=\"#142d44\" text-anchor=\"start\">Email</text><rect x=\"428\" y=\"127\" width=\"217\" height=\"21\" rx=\"0\" fill=\"#006d68\"/><text x=\"656\" y=\"146\" font-size=\"21\" font-weight=\"500\" fill=\"#142d44\" text-anchor=\"start\">7</text><text x=\"347\" y=\"186\" font-size=\"20\" font-weight=\"500\" fill=\"#142d44\" text-anchor=\"start\">Chat</text><rect x=\"428\" y=\"167\" width=\"93\" height=\"21\" rx=\"0\" fill=\"#006d68\"/><text x=\"532\" y=\"186\" font-size=\"21\" font-weight=\"500\" fill=\"#142d44\" text-anchor=\"start\">3</text><text x=\"347\" y=\"226\" font-size=\"20\" font-weight=\"500\" fill=\"#142d44\" text-anchor=\"start\">Phone</text><rect x=\"428\" y=\"207\" width=\"62\" height=\"21\" rx=\"0\" fill=\"#006d68\"/><text x=\"501\" y=\"226\" font-size=\"21\" font-weight=\"500\" fill=\"#142d44\" text-anchor=\"start\">2</text><rect x=\"25\" y=\"270\" width=\"670\" height=\"2\" rx=\"0\" fill=\"#dce6ea\"/><text x=\"26\" y=\"310\" font-size=\"22\" font-weight=\"700\" fill=\"#485f72\" text-anchor=\"start\">Longest waits</text><text x=\"26\" y=\"361\" font-size=\"29\" font-weight=\"700\" fill=\"#142d44\" text-anchor=\"start\">Case 284     58 min</text><rect x=\"530\" y=\"323\" width=\"159\" height=\"48\" rx=\"8\" fill=\"#006d68\"/><text x=\"609.5\" y=\"355\" font-size=\"21\" font-weight=\"700\" fill=\"#ffffff\" text-anchor=\"middle\">Assign</text><rect x=\"0\" y=\"398\" width=\"720\" height=\"52\" rx=\"0\" fill=\"#e9f3f2\"/><text x=\"26\" y=\"432\" font-size=\"21\" font-weight=\"500\" fill=\"#485f72\" text-anchor=\"start\">Queue data through 09:42 BST</text><text x=\"682\" y=\"432\" font-size=\"21\" font-weight=\"700\" fill=\"#006d68\" text-anchor=\"end\">View data</text></svg>"
+      },
+      {
+        "shape": "box",
+        "size": [0.75,0.85,0.28],
+        "pos": [0,-2.78,-0.05],
+        "color": "#485f72",
+        "radius": 0.06,
+        "slot": "case"
+      },
+      {
+        "shape": "box",
+        "size": [2.62,0.14,0.89],
+        "pos": [0,-3.22,0],
+        "color": "#485f72",
+        "radius": 0.06,
+        "slot": "case"
+      }
+    ]
+  },
+  "items": {
+    "triage": {
+      "look": {
+        "parts": [
+          {"shape":"box","size":[7.5,4.82,0.24],"pos":[0,0,0],"color":"#142d44","radius":0.06,"slot":"case"},
+          {
+            "shape": "plane",
+            "slot": "screen",
+            "size": [7.2,4.5],
+            "pos": [0,0,0.135],
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 450\" font-family=\"Arial, sans-serif\"><rect x=\"0\" y=\"0\" width=\"720\" height=\"450\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"720\" height=\"69\" rx=\"0\" fill=\"#142d44\"/><text x=\"26\" y=\"45\" font-size=\"32\" font-weight=\"700\" fill=\"#ffffff\" text-anchor=\"start\">Shift handover</text><rect x=\"483\" y=\"12\" width=\"215\" height=\"44\" rx=\"7\" fill=\"#29465b\"/><text x=\"501\" y=\"42\" font-size=\"23\" font-weight=\"500\" fill=\"#ffffff\" text-anchor=\"start\">All channels   ▾</text><text x=\"27\" y=\"110\" font-size=\"25\" font-weight=\"700\" fill=\"#485f72\" text-anchor=\"start\">Overdue replies</text><text x=\"23\" y=\"192\" font-size=\"78\" font-weight=\"700\" fill=\"#ac3528\" text-anchor=\"start\">12</text><text x=\"27\" y=\"231\" font-size=\"21\" font-weight=\"500\" fill=\"#142d44\" text-anchor=\"start\">Waiting over 30 min</text><text x=\"347\" y=\"110\" font-size=\"24\" font-weight=\"700\" fill=\"#142d44\" text-anchor=\"start\">Overdue by channel</text><text x=\"347\" y=\"146\" font-size=\"20\" font-weight=\"500\" fill=\"#142d44\" text-anchor=\"start\">Email</text><rect x=\"428\" y=\"127\" width=\"217\" height=\"21\" rx=\"0\" fill=\"#006d68\"/><text x=\"656\" y=\"146\" font-size=\"21\" font-weight=\"500\" fill=\"#142d44\" text-anchor=\"start\">7</text><text x=\"347\" y=\"186\" font-size=\"20\" font-weight=\"500\" fill=\"#142d44\" text-anchor=\"start\">Chat</text><rect x=\"428\" y=\"167\" width=\"93\" height=\"21\" rx=\"0\" fill=\"#006d68\"/><text x=\"532\" y=\"186\" font-size=\"21\" font-weight=\"500\" fill=\"#142d44\" text-anchor=\"start\">3</text><text x=\"347\" y=\"226\" font-size=\"20\" font-weight=\"500\" fill=\"#142d44\" text-anchor=\"start\">Phone</text><rect x=\"428\" y=\"207\" width=\"62\" height=\"21\" rx=\"0\" fill=\"#006d68\"/><text x=\"501\" y=\"226\" font-size=\"21\" font-weight=\"500\" fill=\"#142d44\" text-anchor=\"start\">2</text><rect x=\"25\" y=\"270\" width=\"670\" height=\"2\" rx=\"0\" fill=\"#dce6ea\"/><text x=\"26\" y=\"310\" font-size=\"22\" font-weight=\"700\" fill=\"#485f72\" text-anchor=\"start\">Longest waits</text><text x=\"26\" y=\"361\" font-size=\"29\" font-weight=\"700\" fill=\"#142d44\" text-anchor=\"start\">Case 284     58 min</text><rect x=\"530\" y=\"323\" width=\"159\" height=\"48\" rx=\"8\" fill=\"#006d68\"/><text x=\"609.5\" y=\"355\" font-size=\"21\" font-weight=\"700\" fill=\"#ffffff\" text-anchor=\"middle\">Assign</text><rect x=\"0\" y=\"398\" width=\"720\" height=\"52\" rx=\"0\" fill=\"#e9f3f2\"/><text x=\"26\" y=\"432\" font-size=\"21\" font-weight=\"500\" fill=\"#485f72\" text-anchor=\"start\">Queue data through 09:42 BST</text><text x=\"682\" y=\"432\" font-size=\"21\" font-weight=\"700\" fill=\"#006d68\" text-anchor=\"end\">View data</text></svg>"
+          },
+          {
+            "shape": "box",
+            "size": [0.75,0.85,0.28],
+            "pos": [0,-2.78,-0.05],
+            "color": "#485f72",
+            "radius": 0.06,
+            "slot": "case"
+          },
+          {
+            "shape": "box",
+            "size": [2.62,0.14,0.89],
+            "pos": [0,-3.22,0],
+            "color": "#485f72",
+            "radius": 0.06,
+            "slot": "case"
+          }
+        ]
+      }
+    },
+    "analysis": {
+      "look": {
+        "parts": [
+          {"shape":"box","size":[7.5,4.82,0.24],"pos":[0,0,0],"color":"#142d44","radius":0.06,"slot":"case"},
+          {
+            "shape": "plane",
+            "slot": "screen",
+            "size": [7.2,4.5],
+            "pos": [0,0,0.135],
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 450\" font-family=\"Arial, sans-serif\"><rect x=\"0\" y=\"0\" width=\"720\" height=\"450\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"720\" height=\"69\" rx=\"0\" fill=\"#142d44\"/><text x=\"26\" y=\"45\" font-size=\"32\" font-weight=\"700\" fill=\"#ffffff\" text-anchor=\"start\">Reply delays</text><rect x=\"483\" y=\"12\" width=\"215\" height=\"44\" rx=\"7\" fill=\"#29465b\"/><text x=\"501\" y=\"42\" font-size=\"23\" font-weight=\"500\" fill=\"#ffffff\" text-anchor=\"start\">All channels   ▾</text><text x=\"27\" y=\"110\" font-size=\"25\" font-weight=\"700\" fill=\"#485f72\" text-anchor=\"start\">Late share</text><text x=\"23\" y=\"192\" font-size=\"78\" font-weight=\"700\" fill=\"#006d68\" text-anchor=\"start\">10%</text><text x=\"27\" y=\"231\" font-size=\"21\" font-weight=\"500\" fill=\"#142d44\" text-anchor=\"start\">12 of 120 due last week</text><text x=\"350\" y=\"109\" font-size=\"22\" font-weight=\"700\" fill=\"#142d44\" text-anchor=\"start\">Late share · 7 weeks</text><rect x=\"352\" y=\"224.0\" width=\"299\" height=\"2\" rx=\"0\" fill=\"#dae3e8\"/><rect x=\"352\" y=\"178.0\" width=\"299\" height=\"2\" rx=\"0\" fill=\"#dae3e8\"/><rect x=\"352\" y=\"132.0\" width=\"299\" height=\"2\" rx=\"0\" fill=\"#dae3e8\"/><polyline points=\"352.0,210.2 401.8333333333333,182.6 451.6666666666667,194.56 501.5,166.04 551.3333333333334,178.0 601.1666666666666,145.8 651.0,132\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke=\"#006d68\" stroke-width=\"6\" fill=\"none\"/><circle cx=\"352.0\" cy=\"210.2\" r=\"6\" fill=\"#006d68\"/><circle cx=\"401.8333333333333\" cy=\"182.6\" r=\"6\" fill=\"#006d68\"/><circle cx=\"451.6666666666667\" cy=\"194.56\" r=\"6\" fill=\"#006d68\"/><circle cx=\"501.5\" cy=\"166.04\" r=\"6\" fill=\"#006d68\"/><circle cx=\"551.3333333333334\" cy=\"178.0\" r=\"6\" fill=\"#006d68\"/><circle cx=\"601.1666666666666\" cy=\"145.8\" r=\"6\" fill=\"#006d68\"/><circle cx=\"651.0\" cy=\"132\" r=\"6\" fill=\"#006d68\"/><text x=\"680\" y=\"144\" font-size=\"18\" font-weight=\"700\" fill=\"#006d68\" text-anchor=\"end\">10%</text><rect x=\"25\" y=\"270\" width=\"670\" height=\"2\" rx=\"0\" fill=\"#dce6ea\"/><text x=\"26\" y=\"310\" font-size=\"22\" font-weight=\"700\" fill=\"#485f72\" text-anchor=\"start\">Late by channel</text><text x=\"26\" y=\"361\" font-size=\"29\" font-weight=\"700\" fill=\"#142d44\" text-anchor=\"start\">Email        11 of 118</text><rect x=\"530\" y=\"323\" width=\"159\" height=\"48\" rx=\"8\" fill=\"#006d68\"/><text x=\"609.5\" y=\"355\" font-size=\"21\" font-weight=\"700\" fill=\"#ffffff\" text-anchor=\"middle\">Explore</text><rect x=\"0\" y=\"398\" width=\"720\" height=\"52\" rx=\"0\" fill=\"#e9f3f2\"/><text x=\"26\" y=\"432\" font-size=\"21\" font-weight=\"500\" fill=\"#485f72\" text-anchor=\"start\">Queue data through 09:42 BST</text><text x=\"682\" y=\"432\" font-size=\"21\" font-weight=\"700\" fill=\"#006d68\" text-anchor=\"end\">View data</text></svg>"
+          },
+          {
+            "shape": "box",
+            "size": [0.75,0.85,0.28],
+            "pos": [0,-2.78,-0.05],
+            "color": "#485f72",
+            "radius": 0.06,
+            "slot": "case"
+          },
+          {
+            "shape": "box",
+            "size": [2.62,0.14,0.89],
+            "pos": [0,-3.22,0],
+            "color": "#485f72",
+            "radius": 0.06,
+            "slot": "case"
+          }
+        ]
+      }
+    },
+    "review": {
+      "look": {
+        "parts": [
+          {"shape":"box","size":[7.5,4.82,0.24],"pos":[0,0,0],"color":"#142d44","radius":0.06,"slot":"case"},
+          {
+            "shape": "plane",
+            "slot": "screen",
+            "size": [7.2,4.5],
+            "pos": [0,0,0.135],
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 450\" font-family=\"Arial, sans-serif\"><rect x=\"0\" y=\"0\" width=\"720\" height=\"450\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"720\" height=\"69\" rx=\"0\" fill=\"#142d44\"/><text x=\"26\" y=\"45\" font-size=\"32\" font-weight=\"700\" fill=\"#ffffff\" text-anchor=\"start\">Service review</text><rect x=\"483\" y=\"12\" width=\"215\" height=\"44\" rx=\"7\" fill=\"#29465b\"/><text x=\"501\" y=\"42\" font-size=\"23\" font-weight=\"500\" fill=\"#ffffff\" text-anchor=\"start\">All channels   ▾</text><text x=\"27\" y=\"110\" font-size=\"25\" font-weight=\"700\" fill=\"#485f72\" text-anchor=\"start\">On time</text><text x=\"23\" y=\"192\" font-size=\"78\" font-weight=\"700\" fill=\"#006d68\" text-anchor=\"start\">90%</text><text x=\"27\" y=\"231\" font-size=\"21\" font-weight=\"500\" fill=\"#142d44\" text-anchor=\"start\">Quarterly goal   95%</text><text x=\"350\" y=\"109\" font-size=\"22\" font-weight=\"700\" fill=\"#142d44\" text-anchor=\"start\">On time · 7 quarters</text><rect x=\"352\" y=\"224.0\" width=\"299\" height=\"2\" rx=\"0\" fill=\"#dae3e8\"/><rect x=\"352\" y=\"178.0\" width=\"299\" height=\"2\" rx=\"0\" fill=\"#dae3e8\"/><rect x=\"352\" y=\"132.0\" width=\"299\" height=\"2\" rx=\"0\" fill=\"#dae3e8\"/><polyline points=\"352.0,210.2 401.8333333333333,182.6 451.6666666666667,194.56 501.5,166.04 551.3333333333334,178.0 601.1666666666666,145.8 651.0,132\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke=\"#006d68\" stroke-width=\"6\" fill=\"none\"/><circle cx=\"352.0\" cy=\"210.2\" r=\"6\" fill=\"#006d68\"/><circle cx=\"401.8333333333333\" cy=\"182.6\" r=\"6\" fill=\"#006d68\"/><circle cx=\"451.6666666666667\" cy=\"194.56\" r=\"6\" fill=\"#006d68\"/><circle cx=\"501.5\" cy=\"166.04\" r=\"6\" fill=\"#006d68\"/><circle cx=\"551.3333333333334\" cy=\"178.0\" r=\"6\" fill=\"#006d68\"/><circle cx=\"601.1666666666666\" cy=\"145.8\" r=\"6\" fill=\"#006d68\"/><circle cx=\"651.0\" cy=\"132\" r=\"6\" fill=\"#006d68\"/><text x=\"680\" y=\"144\" font-size=\"18\" font-weight=\"700\" fill=\"#006d68\" text-anchor=\"end\">90%</text><rect x=\"25\" y=\"270\" width=\"670\" height=\"2\" rx=\"0\" fill=\"#dce6ea\"/><text x=\"26\" y=\"310\" font-size=\"22\" font-weight=\"700\" fill=\"#485f72\" text-anchor=\"start\">Gap to goal</text><text x=\"26\" y=\"361\" font-size=\"29\" font-weight=\"700\" fill=\"#142d44\" text-anchor=\"start\">5 percentage points</text><rect x=\"530\" y=\"323\" width=\"159\" height=\"48\" rx=\"8\" fill=\"#006d68\"/><text x=\"609.5\" y=\"355\" font-size=\"21\" font-weight=\"700\" fill=\"#ffffff\" text-anchor=\"middle\">Review</text><rect x=\"0\" y=\"398\" width=\"720\" height=\"52\" rx=\"0\" fill=\"#e9f3f2\"/><text x=\"26\" y=\"432\" font-size=\"21\" font-weight=\"500\" fill=\"#485f72\" text-anchor=\"start\">Queue data through 09:42 BST</text><text x=\"682\" y=\"432\" font-size=\"21\" font-weight=\"700\" fill=\"#006d68\" text-anchor=\"end\">View data</text></svg>"
+          },
+          {
+            "shape": "box",
+            "size": [0.75,0.85,0.28],
+            "pos": [0,-2.78,-0.05],
+            "color": "#485f72",
+            "radius": 0.06,
+            "slot": "case"
+          },
+          {
+            "shape": "box",
+            "size": [2.62,0.14,0.89],
+            "pos": [0,-3.22,0],
+            "color": "#485f72",
+            "radius": 0.06,
+            "slot": "case"
+          }
+        ]
+      }
+    },
+    "tactical": {
+      "look": {
+        "parts": [
+          {"shape":"box","size":[7.5,4.82,0.24],"pos":[0,0,0],"color":"#142d44","radius":0.06,"slot":"case"},
+          {
+            "shape": "plane",
+            "slot": "screen",
+            "size": [7.2,4.5],
+            "pos": [0,0,0.135],
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 450\" font-family=\"Arial, sans-serif\"><rect x=\"0\" y=\"0\" width=\"720\" height=\"450\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"720\" height=\"69\" rx=\"0\" fill=\"#142d44\"/><text x=\"26\" y=\"45\" font-size=\"32\" font-weight=\"700\" fill=\"#ffffff\" text-anchor=\"start\">Staff planning</text><rect x=\"483\" y=\"12\" width=\"215\" height=\"44\" rx=\"7\" fill=\"#29465b\"/><text x=\"501\" y=\"42\" font-size=\"23\" font-weight=\"500\" fill=\"#ffffff\" text-anchor=\"start\">All channels   ▾</text><text x=\"27\" y=\"110\" font-size=\"25\" font-weight=\"700\" fill=\"#485f72\" text-anchor=\"start\">Unfilled shifts</text><text x=\"23\" y=\"192\" font-size=\"78\" font-weight=\"700\" fill=\"#006d68\" text-anchor=\"start\">3</text><text x=\"27\" y=\"231\" font-size=\"21\" font-weight=\"500\" fill=\"#142d44\" text-anchor=\"start\">Next week · 24 shifts</text><text x=\"350\" y=\"109\" font-size=\"22\" font-weight=\"700\" fill=\"#142d44\" text-anchor=\"start\">Gaps · 7 weeks</text><rect x=\"352\" y=\"224.0\" width=\"299\" height=\"2\" rx=\"0\" fill=\"#dae3e8\"/><rect x=\"352\" y=\"178.0\" width=\"299\" height=\"2\" rx=\"0\" fill=\"#dae3e8\"/><rect x=\"352\" y=\"132.0\" width=\"299\" height=\"2\" rx=\"0\" fill=\"#dae3e8\"/><polyline points=\"352.0,210.2 401.8333333333333,182.6 451.6666666666667,194.56 501.5,166.04 551.3333333333334,178.0 601.1666666666666,145.8 651.0,132\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke=\"#006d68\" stroke-width=\"6\" fill=\"none\"/><circle cx=\"352.0\" cy=\"210.2\" r=\"6\" fill=\"#006d68\"/><circle cx=\"401.8333333333333\" cy=\"182.6\" r=\"6\" fill=\"#006d68\"/><circle cx=\"451.6666666666667\" cy=\"194.56\" r=\"6\" fill=\"#006d68\"/><circle cx=\"501.5\" cy=\"166.04\" r=\"6\" fill=\"#006d68\"/><circle cx=\"551.3333333333334\" cy=\"178.0\" r=\"6\" fill=\"#006d68\"/><circle cx=\"601.1666666666666\" cy=\"145.8\" r=\"6\" fill=\"#006d68\"/><circle cx=\"651.0\" cy=\"132\" r=\"6\" fill=\"#006d68\"/><text x=\"680\" y=\"144\" font-size=\"18\" font-weight=\"700\" fill=\"#006d68\" text-anchor=\"end\">3</text><rect x=\"25\" y=\"270\" width=\"670\" height=\"2\" rx=\"0\" fill=\"#dce6ea\"/><text x=\"26\" y=\"310\" font-size=\"22\" font-weight=\"700\" fill=\"#485f72\" text-anchor=\"start\">Coverage gaps</text><text x=\"26\" y=\"361\" font-size=\"29\" font-weight=\"700\" fill=\"#142d44\" text-anchor=\"start\">Monday      2 shifts</text><rect x=\"530\" y=\"323\" width=\"159\" height=\"48\" rx=\"8\" fill=\"#006d68\"/><text x=\"609.5\" y=\"355\" font-size=\"21\" font-weight=\"700\" fill=\"#ffffff\" text-anchor=\"middle\">Plan</text><rect x=\"0\" y=\"398\" width=\"720\" height=\"52\" rx=\"0\" fill=\"#e9f3f2\"/><text x=\"26\" y=\"432\" font-size=\"21\" font-weight=\"500\" fill=\"#485f72\" text-anchor=\"start\">Queue data through 09:42 BST</text><text x=\"682\" y=\"432\" font-size=\"21\" font-weight=\"700\" fill=\"#006d68\" text-anchor=\"end\">View data</text></svg>"
+          },
+          {
+            "shape": "box",
+            "size": [0.75,0.85,0.28],
+            "pos": [0,-2.78,-0.05],
+            "color": "#485f72",
+            "radius": 0.06,
+            "slot": "case"
+          },
+          {
+            "shape": "box",
+            "size": [2.62,0.14,0.89],
+            "pos": [0,-3.22,0],
+            "color": "#485f72",
+            "radius": 0.06,
+            "slot": "case"
+          }
+        ]
+      }
+    }
+  }
+}

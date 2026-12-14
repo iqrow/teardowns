@@ -1,0 +1,72 @@
+{
+  "look": {
+    "parts": [
+      {"shape":"box","size":[6.09,3.69,0.15],"pos":[0,0,0],"color":"#142d44","radius":0.06,"slot":"case"},
+      {
+        "shape": "plane",
+        "slot": "screen",
+        "size": [6,3.6],
+        "pos": [0,0,0.09],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 360\" font-family=\"Arial, sans-serif\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"360\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"600\" height=\"61\" rx=\"0\" fill=\"#142d44\"/><text x=\"27\" y=\"41\" font-size=\"26\" font-weight=\"700\" fill=\"#ffffff\" text-anchor=\"start\">Overdue cases by channel</text><text x=\"32\" y=\"126\" font-size=\"24\" font-weight=\"500\" fill=\"#142d44\" text-anchor=\"start\">Email</text><rect x=\"155\" y=\"100\" width=\"329\" height=\"32\" rx=\"0\" fill=\"#006d68\"/><text x=\"497\" y=\"126\" font-size=\"25\" font-weight=\"700\" fill=\"#142d44\" text-anchor=\"start\">7</text><text x=\"32\" y=\"191\" font-size=\"24\" font-weight=\"500\" fill=\"#142d44\" text-anchor=\"start\">Chat</text><rect x=\"155\" y=\"165\" width=\"141\" height=\"32\" rx=\"0\" fill=\"#006d68\"/><text x=\"309\" y=\"191\" font-size=\"25\" font-weight=\"700\" fill=\"#142d44\" text-anchor=\"start\">3</text><text x=\"32\" y=\"256\" font-size=\"24\" font-weight=\"500\" fill=\"#142d44\" text-anchor=\"start\">Phone</text><rect x=\"155\" y=\"230\" width=\"94\" height=\"32\" rx=\"0\" fill=\"#006d68\"/><text x=\"262\" y=\"256\" font-size=\"25\" font-weight=\"700\" fill=\"#142d44\" text-anchor=\"start\">2</text><rect x=\"153\" y=\"88\" width=\"2\" height=\"195\" rx=\"0\" fill=\"#485f72\"/><text x=\"153\" y=\"310\" font-size=\"20\" font-weight=\"500\" fill=\"#485f72\" text-anchor=\"middle\">0</text></svg>"
+      }
+    ]
+  },
+  "items": {
+    "bars": {
+      "look": {
+        "parts": [
+          {"shape":"box","size":[6.09,3.69,0.15],"pos":[0,0,0],"color":"#142d44","radius":0.06,"slot":"case"},
+          {
+            "shape": "plane",
+            "slot": "screen",
+            "size": [6,3.6],
+            "pos": [0,0,0.09],
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 360\" font-family=\"Arial, sans-serif\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"360\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"600\" height=\"61\" rx=\"0\" fill=\"#142d44\"/><text x=\"27\" y=\"41\" font-size=\"26\" font-weight=\"700\" fill=\"#ffffff\" text-anchor=\"start\">Overdue cases by channel</text><text x=\"32\" y=\"126\" font-size=\"24\" font-weight=\"500\" fill=\"#142d44\" text-anchor=\"start\">Email</text><rect x=\"155\" y=\"100\" width=\"329\" height=\"32\" rx=\"0\" fill=\"#006d68\"/><text x=\"497\" y=\"126\" font-size=\"25\" font-weight=\"700\" fill=\"#142d44\" text-anchor=\"start\">7</text><text x=\"32\" y=\"191\" font-size=\"24\" font-weight=\"500\" fill=\"#142d44\" text-anchor=\"start\">Chat</text><rect x=\"155\" y=\"165\" width=\"141\" height=\"32\" rx=\"0\" fill=\"#006d68\"/><text x=\"309\" y=\"191\" font-size=\"25\" font-weight=\"700\" fill=\"#142d44\" text-anchor=\"start\">3</text><text x=\"32\" y=\"256\" font-size=\"24\" font-weight=\"500\" fill=\"#142d44\" text-anchor=\"start\">Phone</text><rect x=\"155\" y=\"230\" width=\"94\" height=\"32\" rx=\"0\" fill=\"#006d68\"/><text x=\"262\" y=\"256\" font-size=\"25\" font-weight=\"700\" fill=\"#142d44\" text-anchor=\"start\">2</text><rect x=\"153\" y=\"88\" width=\"2\" height=\"195\" rx=\"0\" fill=\"#485f72\"/><text x=\"153\" y=\"310\" font-size=\"20\" font-weight=\"500\" fill=\"#485f72\" text-anchor=\"middle\">0</text></svg>"
+          }
+        ]
+      }
+    },
+    "line": {
+      "look": {
+        "parts": [
+          {"shape":"box","size":[6.09,3.69,0.15],"pos":[0,0,0],"color":"#142d44","radius":0.06,"slot":"case"},
+          {
+            "shape": "plane",
+            "slot": "screen",
+            "size": [6,3.6],
+            "pos": [0,0,0.09],
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 360\" font-family=\"Arial, sans-serif\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"360\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"600\" height=\"61\" rx=\"0\" fill=\"#142d44\"/><text x=\"27\" y=\"41\" font-size=\"26\" font-weight=\"700\" fill=\"#ffffff\" text-anchor=\"start\">Overdue cases   ·   daily</text><rect x=\"55\" y=\"255.0\" width=\"470\" height=\"2\" rx=\"0\" fill=\"#dae3e8\"/><rect x=\"55\" y=\"192.0\" width=\"470\" height=\"2\" rx=\"0\" fill=\"#dae3e8\"/><rect x=\"55\" y=\"129.0\" width=\"470\" height=\"2\" rx=\"0\" fill=\"#dae3e8\"/><polyline points=\"55.0,236.1 133.33333333333331,198.3 211.66666666666666,214.68\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke=\"#006d68\" stroke-width=\"6\" fill=\"none\"/><polyline points=\"368.3333333333333,192.0 446.6666666666667,147.9 525.0,129\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke=\"#006d68\" stroke-width=\"6\" fill=\"none\"/><circle cx=\"55.0\" cy=\"236.1\" r=\"6\" fill=\"#006d68\"/><circle cx=\"133.33333333333331\" cy=\"198.3\" r=\"6\" fill=\"#006d68\"/><circle cx=\"211.66666666666666\" cy=\"214.68\" r=\"6\" fill=\"#006d68\"/><circle cx=\"368.3333333333333\" cy=\"192.0\" r=\"6\" fill=\"#006d68\"/><circle cx=\"446.6666666666667\" cy=\"147.9\" r=\"6\" fill=\"#006d68\"/><circle cx=\"525.0\" cy=\"129\" r=\"6\" fill=\"#006d68\"/><text x=\"50\" y=\"297\" font-size=\"22\" font-weight=\"500\" fill=\"#142d44\" text-anchor=\"start\">Mon</text><text x=\"525\" y=\"297\" font-size=\"22\" font-weight=\"500\" fill=\"#142d44\" text-anchor=\"end\">Sun</text><text x=\"285\" y=\"329\" font-size=\"21\" font-weight=\"500\" fill=\"#485f72\" text-anchor=\"middle\">No reading Thu</text><text x=\"24\" y=\"258\" font-size=\"18\" font-weight=\"500\" fill=\"#142d44\" text-anchor=\"start\">0</text><text x=\"17\" y=\"135\" font-size=\"18\" font-weight=\"500\" fill=\"#142d44\" text-anchor=\"start\">12</text></svg>"
+          }
+        ]
+      }
+    },
+    "table": {
+      "look": {
+        "parts": [
+          {"shape":"box","size":[6.09,3.69,0.15],"pos":[0,0,0],"color":"#142d44","radius":0.06,"slot":"case"},
+          {
+            "shape": "plane",
+            "slot": "screen",
+            "size": [6,3.6],
+            "pos": [0,0,0.09],
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 360\" font-family=\"Arial, sans-serif\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"360\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"600\" height=\"61\" rx=\"0\" fill=\"#142d44\"/><text x=\"27\" y=\"41\" font-size=\"26\" font-weight=\"700\" fill=\"#ffffff\" text-anchor=\"start\">Longest waits</text><rect x=\"24\" y=\"78\" width=\"552\" height=\"52\" rx=\"0\" fill=\"#e9f3f2\"/><text x=\"36\" y=\"112\" font-size=\"21\" font-weight=\"700\" fill=\"#485f72\" text-anchor=\"start\">Case</text><text x=\"322\" y=\"112\" font-size=\"21\" font-weight=\"700\" fill=\"#485f72\" text-anchor=\"end\">Queue</text><text x=\"556\" y=\"112\" font-size=\"21\" font-weight=\"700\" fill=\"#485f72\" text-anchor=\"end\">Wait (min)</text><rect x=\"24\" y=\"129\" width=\"552\" height=\"1\" rx=\"0\" fill=\"#ccd9de\"/><rect x=\"24\" y=\"132\" width=\"552\" height=\"52\" rx=\"0\" fill=\"#ffffff\"/><text x=\"36\" y=\"166\" font-size=\"24\" font-weight=\"500\" fill=\"#142d44\" text-anchor=\"start\">284</text><text x=\"322\" y=\"166\" font-size=\"24\" font-weight=\"500\" fill=\"#142d44\" text-anchor=\"end\">Email</text><text x=\"556\" y=\"166\" font-size=\"24\" font-weight=\"500\" fill=\"#142d44\" text-anchor=\"end\">58</text><rect x=\"24\" y=\"183\" width=\"552\" height=\"1\" rx=\"0\" fill=\"#ccd9de\"/><rect x=\"24\" y=\"186\" width=\"552\" height=\"52\" rx=\"0\" fill=\"#ffffff\"/><text x=\"36\" y=\"220\" font-size=\"24\" font-weight=\"500\" fill=\"#142d44\" text-anchor=\"start\">271</text><text x=\"322\" y=\"220\" font-size=\"24\" font-weight=\"500\" fill=\"#142d44\" text-anchor=\"end\">Phone</text><text x=\"556\" y=\"220\" font-size=\"24\" font-weight=\"500\" fill=\"#142d44\" text-anchor=\"end\">47</text><rect x=\"24\" y=\"237\" width=\"552\" height=\"1\" rx=\"0\" fill=\"#ccd9de\"/><rect x=\"24\" y=\"240\" width=\"552\" height=\"52\" rx=\"0\" fill=\"#ffffff\"/><text x=\"36\" y=\"274\" font-size=\"24\" font-weight=\"500\" fill=\"#142d44\" text-anchor=\"start\">298</text><text x=\"322\" y=\"274\" font-size=\"24\" font-weight=\"500\" fill=\"#142d44\" text-anchor=\"end\">Chat</text><text x=\"556\" y=\"274\" font-size=\"24\" font-weight=\"500\" fill=\"#142d44\" text-anchor=\"end\">39</text><rect x=\"24\" y=\"291\" width=\"552\" height=\"1\" rx=\"0\" fill=\"#ccd9de\"/></svg>"
+          }
+        ]
+      }
+    },
+    "multiples": {
+      "look": {
+        "parts": [
+          {"shape":"box","size":[6.09,3.69,0.15],"pos":[0,0,0],"color":"#142d44","radius":0.06,"slot":"case"},
+          {
+            "shape": "plane",
+            "slot": "screen",
+            "size": [6,3.6],
+            "pos": [0,0,0.09],
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 360\" font-family=\"Arial, sans-serif\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"360\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"600\" height=\"61\" rx=\"0\" fill=\"#142d44\"/><text x=\"27\" y=\"41\" font-size=\"26\" font-weight=\"700\" fill=\"#ffffff\" text-anchor=\"start\">Overdue cases   ·   0 to 10</text><text x=\"46\" y=\"120\" font-size=\"24\" font-weight=\"700\" fill=\"#006d68\" text-anchor=\"start\">Email</text><rect x=\"46\" y=\"267.0\" width=\"218\" height=\"2\" rx=\"0\" fill=\"#dae3e8\"/><rect x=\"46\" y=\"213.0\" width=\"218\" height=\"2\" rx=\"0\" fill=\"#dae3e8\"/><rect x=\"46\" y=\"159.0\" width=\"218\" height=\"2\" rx=\"0\" fill=\"#dae3e8\"/><polyline points=\"46.0,250.8 82.33333333333334,218.4 118.66666666666667,232.44 155.0,198.95999999999998 191.33333333333334,213.0 227.66666666666666,175.2 264.0,159\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke=\"#006d68\" stroke-width=\"6\" fill=\"none\"/><circle cx=\"46.0\" cy=\"250.8\" r=\"6\" fill=\"#006d68\"/><circle cx=\"82.33333333333334\" cy=\"218.4\" r=\"6\" fill=\"#006d68\"/><circle cx=\"118.66666666666667\" cy=\"232.44\" r=\"6\" fill=\"#006d68\"/><circle cx=\"155.0\" cy=\"198.95999999999998\" r=\"6\" fill=\"#006d68\"/><circle cx=\"191.33333333333334\" cy=\"213.0\" r=\"6\" fill=\"#006d68\"/><circle cx=\"227.66666666666666\" cy=\"175.2\" r=\"6\" fill=\"#006d68\"/><circle cx=\"264.0\" cy=\"159\" r=\"6\" fill=\"#006d68\"/><text x=\"46\" y=\"300\" font-size=\"19\" font-weight=\"500\" fill=\"#142d44\" text-anchor=\"start\">Mon</text><text x=\"264\" y=\"300\" font-size=\"19\" font-weight=\"500\" fill=\"#142d44\" text-anchor=\"end\">Sun</text><text x=\"326\" y=\"120\" font-size=\"24\" font-weight=\"700\" fill=\"#006d68\" text-anchor=\"start\">Chat</text><rect x=\"326\" y=\"267.0\" width=\"218\" height=\"2\" rx=\"0\" fill=\"#dae3e8\"/><rect x=\"326\" y=\"241.0\" width=\"218\" height=\"2\" rx=\"0\" fill=\"#dae3e8\"/><rect x=\"326\" y=\"215.0\" width=\"218\" height=\"2\" rx=\"0\" fill=\"#dae3e8\"/><polyline points=\"326.0,259.2 362.3333333333333,243.6 398.6666666666667,250.36 435.0,234.24 471.33333333333337,241.0 507.66666666666663,222.8 544.0,215\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke=\"#006d68\" stroke-width=\"6\" fill=\"none\"/><circle cx=\"326.0\" cy=\"259.2\" r=\"6\" fill=\"#006d68\"/><circle cx=\"362.3333333333333\" cy=\"243.6\" r=\"6\" fill=\"#006d68\"/><circle cx=\"398.6666666666667\" cy=\"250.36\" r=\"6\" fill=\"#006d68\"/><circle cx=\"435.0\" cy=\"234.24\" r=\"6\" fill=\"#006d68\"/><circle cx=\"471.33333333333337\" cy=\"241.0\" r=\"6\" fill=\"#006d68\"/><circle cx=\"507.66666666666663\" cy=\"222.8\" r=\"6\" fill=\"#006d68\"/><circle cx=\"544.0\" cy=\"215\" r=\"6\" fill=\"#006d68\"/><text x=\"326\" y=\"300\" font-size=\"19\" font-weight=\"500\" fill=\"#142d44\" text-anchor=\"start\">Mon</text><text x=\"544\" y=\"300\" font-size=\"19\" font-weight=\"500\" fill=\"#142d44\" text-anchor=\"end\">Sun</text><rect x=\"326\" y=\"159\" width=\"218\" height=\"2\" rx=\"0\" fill=\"#dae3e8\"/><rect x=\"326\" y=\"213\" width=\"218\" height=\"2\" rx=\"0\" fill=\"#dae3e8\"/></svg>"
+          }
+        ]
+      }
+    }
+  }
+}

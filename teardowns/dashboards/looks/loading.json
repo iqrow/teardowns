@@ -1,0 +1,14 @@
+{
+  "look": {
+    "parts": [
+      {"shape":"box","size":[6.09,3.69,0.15],"pos":[0,0,0],"color":"#142d44","radius":0.06,"slot":"case"},
+      {
+        "shape": "plane",
+        "slot": "screen",
+        "size": [6,3.6],
+        "pos": [0,0,0.09],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 360\" font-family=\"Arial, sans-serif\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"360\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"600\" height=\"61\" rx=\"0\" fill=\"#142d44\"/><text x=\"27\" y=\"41\" font-size=\"26\" font-weight=\"700\" fill=\"#ffffff\" text-anchor=\"start\">Loading cases…</text><rect x=\"32\" y=\"99\" width=\"250\" height=\"26\" rx=\"6\" fill=\"#dce5e8\"/><rect x=\"393\" y=\"99\" width=\"167\" height=\"26\" rx=\"6\" fill=\"#dce5e8\"/><rect x=\"32\" y=\"160\" width=\"206\" height=\"26\" rx=\"6\" fill=\"#dce5e8\"/><rect x=\"393\" y=\"160\" width=\"167\" height=\"26\" rx=\"6\" fill=\"#dce5e8\"/><rect x=\"32\" y=\"221\" width=\"250\" height=\"26\" rx=\"6\" fill=\"#dce5e8\"/><rect x=\"393\" y=\"221\" width=\"167\" height=\"26\" rx=\"6\" fill=\"#dce5e8\"/><rect x=\"32\" y=\"282\" width=\"206\" height=\"26\" rx=\"6\" fill=\"#dce5e8\"/><rect x=\"393\" y=\"282\" width=\"167\" height=\"26\" rx=\"6\" fill=\"#dce5e8\"/></svg>"
+      }
+    ]
+  }
+}

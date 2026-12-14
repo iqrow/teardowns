@@ -1,0 +1,60 @@
+{
+  "look": {
+    "parts": [
+      {"shape":"box","size":[3.42,6.52,0.25],"pos":[0,0,0],"color":"#142d44","radius":0.06,"slot":"case"},
+      {
+        "shape": "plane",
+        "slot": "screen",
+        "size": [3.2,6.1],
+        "pos": [0,0,0.14],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 610\" font-family=\"Arial, sans-serif\"><rect x=\"0\" y=\"0\" width=\"320\" height=\"610\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"320\" height=\"77\" rx=\"0\" fill=\"#142d44\"/><text x=\"22\" y=\"52\" font-size=\"31\" font-weight=\"700\" fill=\"#ffffff\" text-anchor=\"start\">Shift handover</text><text x=\"22\" y=\"126\" font-size=\"24\" font-weight=\"700\" fill=\"#006d68\" text-anchor=\"start\">All channels   ▾</text><text x=\"20\" y=\"214\" font-size=\"70\" font-weight=\"700\" fill=\"#ac3528\" text-anchor=\"start\">12</text><text x=\"22\" y=\"255\" font-size=\"27\" font-weight=\"700\" fill=\"#142d44\" text-anchor=\"start\">Overdue replies</text><text x=\"22\" y=\"292\" font-size=\"22\" font-weight=\"500\" fill=\"#485f72\" text-anchor=\"start\">Over 30 min</text><rect x=\"22\" y=\"323\" width=\"272\" height=\"2\" rx=\"0\" fill=\"#e9f3f2\"/><text x=\"22\" y=\"372\" font-size=\"22\" font-weight=\"500\" fill=\"#485f72\" text-anchor=\"start\">Longest wait</text><text x=\"22\" y=\"422\" font-size=\"31\" font-weight=\"700\" fill=\"#142d44\" text-anchor=\"start\">284   ·   58 min</text><rect x=\"22\" y=\"469\" width=\"272\" height=\"48\" rx=\"8\" fill=\"#006d68\"/><text x=\"158.0\" y=\"501\" font-size=\"21\" font-weight=\"700\" fill=\"#ffffff\" text-anchor=\"middle\">Assign</text><text x=\"22\" y=\"572\" font-size=\"21\" font-weight=\"500\" fill=\"#485f72\" text-anchor=\"start\">Updated 09:42 BST</text></svg>"
+      }
+    ]
+  },
+  "items": {
+    "mobile": {
+      "look": {
+        "parts": [
+          {"shape":"box","size":[3.42,6.52,0.25],"pos":[0,0,0],"color":"#142d44","radius":0.06,"slot":"case"},
+          {
+            "shape": "plane",
+            "slot": "screen",
+            "size": [3.2,6.1],
+            "pos": [0,0,0.14],
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 610\" font-family=\"Arial, sans-serif\"><rect x=\"0\" y=\"0\" width=\"320\" height=\"610\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"320\" height=\"77\" rx=\"0\" fill=\"#142d44\"/><text x=\"22\" y=\"52\" font-size=\"31\" font-weight=\"700\" fill=\"#ffffff\" text-anchor=\"start\">Shift handover</text><text x=\"22\" y=\"126\" font-size=\"24\" font-weight=\"700\" fill=\"#006d68\" text-anchor=\"start\">All channels   ▾</text><text x=\"20\" y=\"214\" font-size=\"70\" font-weight=\"700\" fill=\"#ac3528\" text-anchor=\"start\">12</text><text x=\"22\" y=\"255\" font-size=\"27\" font-weight=\"700\" fill=\"#142d44\" text-anchor=\"start\">Overdue replies</text><text x=\"22\" y=\"292\" font-size=\"22\" font-weight=\"500\" fill=\"#485f72\" text-anchor=\"start\">Over 30 min</text><rect x=\"22\" y=\"323\" width=\"272\" height=\"2\" rx=\"0\" fill=\"#e9f3f2\"/><text x=\"22\" y=\"372\" font-size=\"22\" font-weight=\"500\" fill=\"#485f72\" text-anchor=\"start\">Longest wait</text><text x=\"22\" y=\"422\" font-size=\"31\" font-weight=\"700\" fill=\"#142d44\" text-anchor=\"start\">284   ·   58 min</text><rect x=\"22\" y=\"469\" width=\"272\" height=\"48\" rx=\"8\" fill=\"#006d68\"/><text x=\"158.0\" y=\"501\" font-size=\"21\" font-weight=\"700\" fill=\"#ffffff\" text-anchor=\"middle\">Assign</text><text x=\"22\" y=\"572\" font-size=\"21\" font-weight=\"500\" fill=\"#485f72\" text-anchor=\"start\">Updated 09:42 BST</text></svg>"
+          }
+        ]
+      }
+    },
+    "desk": {
+      "look": {
+        "parts": [
+          {"shape":"box","size":[7.5,4.82,0.24],"pos":[0,0,0],"color":"#142d44","radius":0.06,"slot":"case"},
+          {
+            "shape": "plane",
+            "slot": "screen",
+            "size": [7.2,4.5],
+            "pos": [0,0,0.135],
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 450\" font-family=\"Arial, sans-serif\"><rect x=\"0\" y=\"0\" width=\"720\" height=\"450\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"720\" height=\"69\" rx=\"0\" fill=\"#142d44\"/><text x=\"26\" y=\"45\" font-size=\"32\" font-weight=\"700\" fill=\"#ffffff\" text-anchor=\"start\">Shift handover</text><rect x=\"483\" y=\"12\" width=\"215\" height=\"44\" rx=\"7\" fill=\"#29465b\"/><text x=\"501\" y=\"42\" font-size=\"23\" font-weight=\"500\" fill=\"#ffffff\" text-anchor=\"start\">All channels   ▾</text><text x=\"27\" y=\"110\" font-size=\"25\" font-weight=\"700\" fill=\"#485f72\" text-anchor=\"start\">Overdue replies</text><text x=\"23\" y=\"192\" font-size=\"78\" font-weight=\"700\" fill=\"#ac3528\" text-anchor=\"start\">12</text><text x=\"27\" y=\"231\" font-size=\"21\" font-weight=\"500\" fill=\"#142d44\" text-anchor=\"start\">Waiting over 30 min</text><text x=\"347\" y=\"110\" font-size=\"24\" font-weight=\"700\" fill=\"#142d44\" text-anchor=\"start\">Overdue by channel</text><text x=\"347\" y=\"146\" font-size=\"20\" font-weight=\"500\" fill=\"#142d44\" text-anchor=\"start\">Email</text><rect x=\"428\" y=\"127\" width=\"217\" height=\"21\" rx=\"0\" fill=\"#006d68\"/><text x=\"656\" y=\"146\" font-size=\"21\" font-weight=\"500\" fill=\"#142d44\" text-anchor=\"start\">7</text><text x=\"347\" y=\"186\" font-size=\"20\" font-weight=\"500\" fill=\"#142d44\" text-anchor=\"start\">Chat</text><rect x=\"428\" y=\"167\" width=\"93\" height=\"21\" rx=\"0\" fill=\"#006d68\"/><text x=\"532\" y=\"186\" font-size=\"21\" font-weight=\"500\" fill=\"#142d44\" text-anchor=\"start\">3</text><text x=\"347\" y=\"226\" font-size=\"20\" font-weight=\"500\" fill=\"#142d44\" text-anchor=\"start\">Phone</text><rect x=\"428\" y=\"207\" width=\"62\" height=\"21\" rx=\"0\" fill=\"#006d68\"/><text x=\"501\" y=\"226\" font-size=\"21\" font-weight=\"500\" fill=\"#142d44\" text-anchor=\"start\">2</text><rect x=\"25\" y=\"270\" width=\"670\" height=\"2\" rx=\"0\" fill=\"#dce6ea\"/><text x=\"26\" y=\"310\" font-size=\"22\" font-weight=\"700\" fill=\"#485f72\" text-anchor=\"start\">Longest waits</text><text x=\"26\" y=\"361\" font-size=\"29\" font-weight=\"700\" fill=\"#142d44\" text-anchor=\"start\">Case 284     58 min</text><rect x=\"530\" y=\"323\" width=\"159\" height=\"48\" rx=\"8\" fill=\"#006d68\"/><text x=\"609.5\" y=\"355\" font-size=\"21\" font-weight=\"700\" fill=\"#ffffff\" text-anchor=\"middle\">Assign</text><rect x=\"0\" y=\"398\" width=\"720\" height=\"52\" rx=\"0\" fill=\"#e9f3f2\"/><text x=\"26\" y=\"432\" font-size=\"21\" font-weight=\"500\" fill=\"#485f72\" text-anchor=\"start\">Queue data through 09:42 BST</text><text x=\"682\" y=\"432\" font-size=\"21\" font-weight=\"700\" fill=\"#006d68\" text-anchor=\"end\">View data</text></svg>"
+          },
+          {
+            "shape": "box",
+            "size": [0.75,0.85,0.28],
+            "pos": [0,-2.78,-0.05],
+            "color": "#485f72",
+            "radius": 0.06,
+            "slot": "case"
+          },
+          {
+            "shape": "box",
+            "size": [2.62,0.14,0.89],
+            "pos": [0,-3.22,0],
+            "color": "#485f72",
+            "radius": 0.06,
+            "slot": "case"
+          }
+        ]
+      }
+    }
+  }
+}

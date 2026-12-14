@@ -1,0 +1,14 @@
+{
+  "look": {
+    "parts": [
+      {"shape":"box","size":[6.09,3.69,0.15],"pos":[0,0,0],"color":"#142d44","radius":0.06,"slot":"case"},
+      {
+        "shape": "plane",
+        "slot": "screen",
+        "size": [6,3.6],
+        "pos": [0,0,0.09],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 360\" font-family=\"Arial, sans-serif\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"360\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"600\" height=\"61\" rx=\"0\" fill=\"#142d44\"/><text x=\"27\" y=\"41\" font-size=\"26\" font-weight=\"700\" fill=\"#ffffff\" text-anchor=\"start\">Queue summary</text><rect x=\"24\" y=\"91\" width=\"261\" height=\"230\" rx=\"10\" fill=\"#ffe8dd\"/><text x=\"45\" y=\"138\" font-size=\"27\" font-weight=\"500\" fill=\"#142d44\" text-anchor=\"start\">Overdue</text><text x=\"43\" y=\"231\" font-size=\"78\" font-weight=\"700\" fill=\"#ac3528\" text-anchor=\"start\">12</text><text x=\"45\" y=\"287\" font-size=\"24\" font-weight=\"500\" fill=\"#142d44\" text-anchor=\"start\">Over 30 min</text><rect x=\"313\" y=\"91\" width=\"261\" height=\"230\" rx=\"10\" fill=\"#e9f3f2\"/><text x=\"334\" y=\"138\" font-size=\"27\" font-weight=\"500\" fill=\"#142d44\" text-anchor=\"start\">On time</text><text x=\"332\" y=\"231\" font-size=\"78\" font-weight=\"700\" fill=\"#006d68\" text-anchor=\"start\">53</text><text x=\"334\" y=\"287\" font-size=\"24\" font-weight=\"500\" fill=\"#142d44\" text-anchor=\"start\">Within 30 min</text></svg>"
+      }
+    ]
+  }
+}

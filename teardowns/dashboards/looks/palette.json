@@ -1,0 +1,58 @@
+{
+  "look": {
+    "parts": [
+      {"shape":"box","size":[6.09,3.69,0.15],"pos":[0,0,0],"color":"#142d44","radius":0.06,"slot":"case"},
+      {
+        "shape": "plane",
+        "slot": "screen",
+        "size": [6,3.6],
+        "pos": [0,0,0.09],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 360\" font-family=\"Arial, sans-serif\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"360\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"600\" height=\"61\" rx=\"0\" fill=\"#142d44\"/><text x=\"27\" y=\"41\" font-size=\"26\" font-weight=\"700\" fill=\"#ffffff\" text-anchor=\"start\">Channel</text><rect x=\"35\" y=\"120\" width=\"160\" height=\"104\" rx=\"5\" fill=\"#006d68\"/><text x=\"115\" y=\"275\" font-size=\"26\" font-weight=\"700\" fill=\"#142d44\" text-anchor=\"middle\">Email</text><rect x=\"218\" y=\"120\" width=\"160\" height=\"104\" rx=\"5\" fill=\"#2e5baf\"/><text x=\"298\" y=\"275\" font-size=\"26\" font-weight=\"700\" fill=\"#142d44\" text-anchor=\"middle\">Chat</text><rect x=\"401\" y=\"120\" width=\"160\" height=\"104\" rx=\"5\" fill=\"#925c9f\"/><text x=\"481\" y=\"275\" font-size=\"26\" font-weight=\"700\" fill=\"#142d44\" text-anchor=\"middle\">Phone</text></svg>"
+      }
+    ]
+  },
+  "items": {
+    "groups": {
+      "look": {
+        "parts": [
+          {"shape":"box","size":[6.09,3.69,0.15],"pos":[0,0,0],"color":"#142d44","radius":0.06,"slot":"case"},
+          {
+            "shape": "plane",
+            "slot": "screen",
+            "size": [6,3.6],
+            "pos": [0,0,0.09],
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 360\" font-family=\"Arial, sans-serif\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"360\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"600\" height=\"61\" rx=\"0\" fill=\"#142d44\"/><text x=\"27\" y=\"41\" font-size=\"26\" font-weight=\"700\" fill=\"#ffffff\" text-anchor=\"start\">Channel</text><rect x=\"35\" y=\"120\" width=\"160\" height=\"104\" rx=\"5\" fill=\"#006d68\"/><text x=\"115\" y=\"275\" font-size=\"26\" font-weight=\"700\" fill=\"#142d44\" text-anchor=\"middle\">Email</text><rect x=\"218\" y=\"120\" width=\"160\" height=\"104\" rx=\"5\" fill=\"#2e5baf\"/><text x=\"298\" y=\"275\" font-size=\"26\" font-weight=\"700\" fill=\"#142d44\" text-anchor=\"middle\">Chat</text><rect x=\"401\" y=\"120\" width=\"160\" height=\"104\" rx=\"5\" fill=\"#925c9f\"/><text x=\"481\" y=\"275\" font-size=\"26\" font-weight=\"700\" fill=\"#142d44\" text-anchor=\"middle\">Phone</text></svg>"
+          }
+        ]
+      }
+    },
+    "amount": {
+      "look": {
+        "parts": [
+          {"shape":"box","size":[6.09,3.69,0.15],"pos":[0,0,0],"color":"#142d44","radius":0.06,"slot":"case"},
+          {
+            "shape": "plane",
+            "slot": "screen",
+            "size": [6,3.6],
+            "pos": [0,0,0.09],
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 360\" font-family=\"Arial, sans-serif\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"360\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"600\" height=\"61\" rx=\"0\" fill=\"#142d44\"/><text x=\"27\" y=\"41\" font-size=\"26\" font-weight=\"700\" fill=\"#ffffff\" text-anchor=\"start\">Minutes waiting</text><rect x=\"35\" y=\"120\" width=\"160\" height=\"104\" rx=\"5\" fill=\"#c8ece6\"/><text x=\"115\" y=\"275\" font-size=\"26\" font-weight=\"700\" fill=\"#142d44\" text-anchor=\"middle\">10</text><rect x=\"218\" y=\"120\" width=\"160\" height=\"104\" rx=\"5\" fill=\"#55b6a6\"/><text x=\"298\" y=\"275\" font-size=\"26\" font-weight=\"700\" fill=\"#142d44\" text-anchor=\"middle\">20</text><rect x=\"401\" y=\"120\" width=\"160\" height=\"104\" rx=\"5\" fill=\"#006d68\"/><text x=\"481\" y=\"275\" font-size=\"26\" font-weight=\"700\" fill=\"#142d44\" text-anchor=\"middle\">30</text></svg>"
+          }
+        ]
+      }
+    },
+    "gap": {
+      "look": {
+        "parts": [
+          {"shape":"box","size":[6.09,3.69,0.15],"pos":[0,0,0],"color":"#142d44","radius":0.06,"slot":"case"},
+          {
+            "shape": "plane",
+            "slot": "screen",
+            "size": [6,3.6],
+            "pos": [0,0,0.09],
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 360\" font-family=\"Arial, sans-serif\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"360\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"600\" height=\"61\" rx=\"0\" fill=\"#142d44\"/><text x=\"27\" y=\"41\" font-size=\"26\" font-weight=\"700\" fill=\"#ffffff\" text-anchor=\"start\">Minutes from target</text><rect x=\"35\" y=\"120\" width=\"160\" height=\"104\" rx=\"5\" fill=\"#006d68\"/><text x=\"115\" y=\"275\" font-size=\"26\" font-weight=\"700\" fill=\"#142d44\" text-anchor=\"middle\">−10</text><rect x=\"218\" y=\"120\" width=\"160\" height=\"104\" rx=\"5\" fill=\"#cbd2d6\"/><text x=\"298\" y=\"275\" font-size=\"26\" font-weight=\"700\" fill=\"#142d44\" text-anchor=\"middle\">0</text><rect x=\"401\" y=\"120\" width=\"160\" height=\"104\" rx=\"5\" fill=\"#ac3528\"/><text x=\"481\" y=\"275\" font-size=\"26\" font-weight=\"700\" fill=\"#142d44\" text-anchor=\"middle\">+10</text></svg>"
+          }
+        ]
+      }
+    }
+  }
+}
