@@ -5,9 +5,10 @@ aka:
   - background agents
   - ambient agents
   - fan-out
+  - shared context
   - coordinator and subagents
 kind: concept
-plain: Several runs work at once, each in its own worktree or runner, so they do not fight over files, ports or build output. A coordinator run can split a job, hand the parts to subagents and write no code itself. Each subagent works in its own context window and reports back one result. Merges still happen one at a time. Each extra run adds a pull request to the review queue, so parallel runs pay off only once verification carries most of the review.
+plain: Several runs work at once, each in its own worktree or runner, so they do not fight over files, ports or build output. A coordinator run can split a job, hand the parts to subagents and write no code itself. Each subagent works in its own context window and reports back one result. Teams can share a plan while each worker keeps its own conversation. Cursor Projects links each task to its owner, active agents and pull request. Watch the review queue as more workers start opening changes.
 does: Multiplies how much work the factory attempts at once, while each attempt stays isolated.
 ask: Does each run get its own worktree or runner, and who will review everything they produce?
 cues:
@@ -16,10 +17,14 @@ cues:
   - A coordinator run that hands out briefs and opens no pull request of its own
 at: [-0.05, 0.95, 0.06]
 links:
+  - {to: work-claim, rel: see also}
   - {to: review-queue, rel: raises}
   - {to: concurrency-limit, rel: controls}
 pattern: pattern-kitchen-brigade
 sources:
+  - work: cursor-projects-multiplayer
+    page: "A multiplayer, multi-agent workspace"
+    quote: "A shared task board shows who's doing what, what everyone's agents are working on, and the PR behind each task"
   - work: langchain-ambient-agents
     page: What is an ambient agent?
     quote: "Ambient agents listen to an event stream and act on it accordingly, potentially acting on multiple events at a time"

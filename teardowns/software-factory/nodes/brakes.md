@@ -22,7 +22,7 @@ sources:
     quote: "If you give it something that comes back pass or fail, Claude can close that loop itself."
   - work: anthropic-claude-code-best-practices
     page: Give Claude a check to run
-    quote: "reviews the diff in a fresh subagent that never saw your conversation. It isn't swayed by the reasoning that produced the code."
+    quote: "/code-review reviews the diff in a fresh subagent that hasn’t seen your conversation."
   - work: github-protected-branches
     page: Require pull request reviews before merging
     quote: "can require that all pull requests receive a specific number of approving reviews before someone merges the pull request into a protected branch."

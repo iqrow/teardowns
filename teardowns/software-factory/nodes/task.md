@@ -66,7 +66,7 @@ variants:
         sources:
           - work: anthropic-claude-code-best-practices
             page: Give Claude a check to run
-            quote: "reviews the diff in a fresh subagent that never saw your conversation. It isn't swayed by the reasoning that produced the code."
+            quote: "/code-review reviews the diff in a fresh subagent that hasn’t seen your conversation."
           - work: factory-software-factory
             page: Popular use cases
             url: https://docs.factory.com/software-factory/automations

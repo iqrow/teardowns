@@ -42,7 +42,7 @@ sources:
   - work: factory-software-factory
     page: Review deliveries
     url: https://docs.factory.com/software-factory/automations
-    quote: "The automation already started 10 runs this hour. The limit resets at the top of the next hour."
+    quote: "Webhook deliveries reached the automation's hourly run limit (10 by default). The limit resets at the top of the next hour."
   - work: factory-software-factory
     page: Schedules
     url: https://docs.factory.com/software-factory/automations
