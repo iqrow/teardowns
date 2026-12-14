@@ -12,7 +12,7 @@ assembly:
     adds: [ticket, routing-label, comment-thread, ticket-source]
     makes: ticket-tracker
   - title: Fill the git host slot
-    text: Give the factory its own bot identity, protect the main branch with required checks and reviews, and send signed webhooks to the orchestrator.
+    text: Give the factory its own bot identity, protect the main branch with required checks and reviews, and send signed webhooks to the orchestrator. In a shared thread, record who authorised each action even when the same bot posts every update.
     adds: [pull-request, bot-identity, branch-protection, webhook]
     makes: git-host
   - title: Draw the security boundary
@@ -24,7 +24,7 @@ assembly:
     adds: [disposable-environment, run-timeout, cache, network-egress, secrets, security-boundary]
     makes: runner
   - title: Install the brakes
-    text: Make types, lint and tests a required check, and add an automated review run with a try cap on rework. Keep human review on every pull request for now.
+    text: Make types, lint and tests a required check, and add an automated review run with a try cap on rework. Keep human review on every pull request for now. Give reviewers a short introduction and link the evidence behind each claim.
     adds: [automated-checks, automated-review, review-rework-loop, human-review]
     makes: brakes
   - title: Configure the coding agent
@@ -40,7 +40,7 @@ assembly:
     adds: [trigger, run-state, work-claim, concurrency-limit, throttle, try-cap, budget-cap]
     makes: orchestrator
   - title: Measure the factory
-    text: Track how many agent pull requests merge, how long work waits, how often merged changes fail, and how long the review queue is.
+    text: Track how many agent pull requests merge, how long work waits, how often merged changes fail, and how long the review queue is. Pair each claimed improvement with a result. For a speedup, rerun the same workload before and after the patch.
     adds: [merge-rate, lead-time, change-failure-rate, review-queue]
     makes: factory-metrics
   - title: Watch the runs
@@ -48,7 +48,7 @@ assembly:
     adds: [run-log, agent-trace, token-cost, factory-metrics]
     makes: observability
   - title: Make the codebase agent-ready
-    text: Keep the code in deep modules with clear names. Write a short instructions map and a glossary, give agents one verify command and a CLI that drives the app, and connect the tools they need. Turn each review comment that keeps coming back into a check.
+    text: Give agents a short map, a glossary, one verify command and a CLI that drives the app. Turn recurring review comments into checks. Try a known violation before retiring the written rule.
     adds: [codebase-health, instructions, shared-vocabulary, verify-command, control-cli, tool-access, ratchet]
     makes: agent-ready-codebase
   - title: Build verification
@@ -60,9 +60,11 @@ assembly:
     adds: [risk-class, merge-policy, review-bottleneck]
     makes: brakes
   - title: Open the throttle and run in parallel
-    text: Turn what review catches into checks, instructions and scenarios, and open the throttle as trust grows. Run several tasks at once, each in its own worktree or runner, and rerun the factory's evals after every change to it. People decide what to build and own the one-way doors. The services, agents, tasks and gates now run as one software factory.
+    text: Replay past tickets when the factory changes. Try a new instruction on a ticket it should help and one it should leave alone. Grade the patches without seeing which version produced them. As results hold up, give parallel workers a shared plan and separate worktrees. Watch the review queue and keep people responsible for irreversible decisions.
     adds: [ticket-tracker, git-host, orchestrator, runner, coding-agent, agent-ready-codebase, task, verification, brakes, observability, factory-design, parallel-runs, human-role, factory-evals, trust-loop, improvement-loop]
     makes: software-factory
 ---
 
-A software factory turns events, such as a new ticket, a pull request, a failed check or a clock, into coding-agent runs, and turns their output into merged code. Inside each run a harness drives a model through tool calls, the context window fills as it works, and its permissions are set in advance because nobody is watching. Each run works on a disposable runner and remembers nothing; the ticket tracker, the git host and the orchestrator hold the state between runs. The factory succeeds by giving agents a space where they can do the work and prove it: an agent-ready codebase with a short map, one verify command and a tool that drives the app, plus verification against scenarios the author never saw. Practitioners start with one throttled trigger and human review on every pull request, turn what review catches into checks, and let evidence earn trust. At level 4, low-risk work merges on checks and evidence, and people spend their review on specs, one-way doors and high-risk changes.
+A ticket says the search page is slow. An agent changes a query, the checks pass and the pull request merges. Did search get faster? A reviewer needs the same workload run against both versions. The merge button alone can’t answer the question.
+
+A software factory connects a trigger, a coding agent and a place to run it with the checks that decide what ships. Start with one kind of ticket and a person reviewing every change. Give the agent a way to reproduce the problem, test its fix and show the result. Keep some scenarios out of the agent’s view for an independent check. When a reviewer catches a recurring mistake, turn it into a test and replay old tickets to see whether the next run improves. That evidence helps the team decide which changes can merge automatically.

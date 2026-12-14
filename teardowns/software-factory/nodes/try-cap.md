@@ -22,7 +22,7 @@ sources:
     quote: It’s also common to include stopping conditions (such as a maximum number of iterations) to maintain control.
   - work: openai-agents-sdk-running-agents
     page: Running agents
-    quote: If we exceed the `max_turns` passed, we raise a `MaxTurnsExceeded` exception.
+    quote: "If another turn would exceed max_turns, the runner raises MaxTurnsExceeded."
   - work: matt-pocock-ralph-tips
     page: 2. Start With HITL, Then Go AFK
     quote: "For AFK Ralph, always cap your iterations. Infinite loops are dangerous with stochastic systems."

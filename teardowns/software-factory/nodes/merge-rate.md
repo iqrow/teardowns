@@ -11,10 +11,13 @@ cues:
   - A dashboard percentage labelled merged over opened agent PRs
   - Counts for merged, closed, and open pull requests
   - A trend split by task type or model
-range: "83.8% accepted and merged in a 567-PR Claude Code sample; 54.9% merged without further modification."
-trouble: A high percentage hides many abandoned PRs, or merges rise while change failures and review wait rise too.
+range: "In Watanabe’s sample of 567 Claude Code pull requests, 83.8% merged. Of those merged requests, 54.9% went in unchanged."
+trouble: A merge counts even when the promised speedup never appears. Qi and colleagues reran 30 merged performance fixes selected because they changed tests. Only 18 met the study’s delivery criterion. For a speed claim, compare both revisions on the same workload.
 at: [-0.5, 0.46, 0.12]
 sources:
+  - work: qi-merged-not-measured
+    page: "Abstract and study design"
+    quote: "of the 30 merged fixes, 18 met our delivery criterion, 3 fell short of the claim, 9 showed no significant gain or regressed"
   - work: watanabe-agentic-coding-pull-requests
     page: Abstract
     quote: "The results indicate that 83.8% of these agent-assisted PRs are eventually accepted and merged by project maintainers, with 54.9% of the merged PRs are integrated without further modification."

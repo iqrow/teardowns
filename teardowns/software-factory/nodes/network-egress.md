@@ -17,8 +17,8 @@ links:
   - {to: secrets, rel: see also}
 sources:
   - work: claude-code-sandboxing
-    page: What the sandbox restricts
-    quote: "Network | No direct route out. Connections go through a proxy on your machine that checks each host against your allowed domains, which start empty."
+    page: Bash sandboxing overview
+    quote: "Claude Code can ask you before a command connects to a website or server you haven’t allowed, such as a package registry."
   - work: openai-hosted-sandboxes
     page: Control network access
     quote: "restricted | Allow only the hosts listed in `allowed_domains`."

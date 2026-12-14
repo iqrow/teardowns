@@ -18,7 +18,7 @@ links:
 sources:
   - work: gitlab-issues
     page: Issues
-    quote: "Issues: Track feature proposals, tasks, support requests, and bug reports. Organize and prioritize work with assignees, due dates, and health status."
+    quote: "Track feature proposals, tasks, support requests, and bug reports. Organize and prioritize work with assignees, due dates, and health status."
     
   - work: jira-automation-triggers
     page: Work item created

@@ -17,7 +17,7 @@ links:
 sources:
   - work: gitlab-issues
     page: Issues
-    quote: Facilitate team discussion and decision-making through comments and threaded discussions.
+    quote: "Discuss decisions in comments and threads."
   - work: linear-agents
     page: Overview
     quote: They can be @mentioned, delegated issues through assignment, create and reply to comments, collaborate on projects and documents, etc.

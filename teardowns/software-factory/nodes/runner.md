@@ -88,8 +88,8 @@ sources:
     page: Sandboxes
     quote: "Sandboxes have a default maximum lifetime of 5 minutes. You can change this by passing a `timeout` of up to 24 hours to the `Sandbox.create(...)` function."
   - work: vercel-sandbox
-    page: Run agent-generated code in isolation
-    quote: "Run untrusted or agent-generated code in isolated Linux microVMs. Use Vercel Sandbox for agent workflows, debugging, and one-off commands."
+    page: Vercel Sandbox
+    quote: "Vercel Sandbox is an AI sandbox that runs untrusted or agent-generated code in isolated Linux microVMs."
   - work: matt-pocock-ralph-tips
     page: 9. Use Docker Sandboxes
     quote: "This runs Claude Code inside a container. Your current directory is mounted, but nothing else."

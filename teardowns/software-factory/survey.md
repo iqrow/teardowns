@@ -152,6 +152,9 @@ voices:
   - name: Simon Willison
     known: Simon Willison created Datasette and publishes hands-on writing about data tools, language models, coding agents, and open source software.
     links:
+      - label: Writing pull request descriptions
+        url: https://simonwillison.net/2026/Nov/9/details-summary/
+        kind: blog
       - label: Blog
         url: https://simonwillison.net/
         kind: blog
@@ -326,6 +329,12 @@ voices:
   - name: Lauren Tan (poteto)
     known: Lauren Tan has worked on large codebases at Meta, Netflix and Cursor, is on the React Compiler core team, and wrote pstack, a set of agent workflows built on trusting one verified agent before running many.
     links:
+      - label: Software factories, the future of engineering, and mindset (10 December 2026)
+        url: https://www.youtube.com/watch?v=7_kbBlaCQ9k
+        kind: video
+      - label: All Code Is Slop (Except Mine)
+        url: https://ai.engineer/talks/O_zcc6Xl12g-all-code-is-slop-except-mine
+        kind: video
       - label: pstack
         url: https://github.com/cursor/plugins/tree/9580c23696ac8d7abed0c166f2f9918800afb819/pstack
         kind: site

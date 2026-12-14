@@ -56,8 +56,8 @@ sources:
     page: Signals
     quote: "The purpose of OpenTelemetry is to collect, process, and export signals."
   - work: phoenix-llm-tracing
-    page: "Overview: Tracing"
-    quote: "LLM tracing records the paths taken by requests as they propagate through multiple steps or components of an LLM application."
+    page: Observe your agent
+    quote: "A trace records the path of one request through your application: document retrieval, embedding, model calls, tool calls, and the response."
   - work: site-reliability-engineering
     page: Chapter 1, Introduction
     url: https://sre.google/sre-book/introduction/

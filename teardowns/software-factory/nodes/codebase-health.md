@@ -5,17 +5,22 @@ aka:
   - deep modules
   - architecture hygiene
 kind: concept
-plain: How easy the code is to find and change. A healthy codebase has a predictable layout, much of its behaviour behind small interfaces, and names that say what things do. Agents write code fast, so a codebase can also decay fast, and its health needs regular work.
+plain: How easy the code is to find and change. A healthy codebase has a predictable layout, much of its behaviour behind small interfaces, and names that say what things do. One agent’s mistake can become an example for the next run. In Lauren Tan’s Dune example, the renderer and main process both import common types from a shared directory. A lint rule catches even a type import that crosses the boundary directly.
 does: Lets an agent find and change the right code without reading everything, which keeps its changes small enough to verify.
 ask: Can an agent find where this change belongs and make it behind one small interface?
 cues:
+  - A lint rule that blocks imports across a module boundary
   - Large modules with small public interfaces
   - Folder and file names that say what the code does
   - A regular architecture sweep that proposes deepening work
 at: [-0.27, 0.5, 0.08]
 links:
+  - {to: instructions, rel: see also}
   - {to: merge-rate, rel: raises}
 sources:
+  - work: lauren-tan-all-code
+    page: "Slide notes, 6:28"
+    quote: "Dune’s lint rules block imports between Electron’s renderer and main directories, even for types."
   - work: matt-pocock-ai-coding-dictionary
     page: AX
     url: https://www.aihero.dev/ai-coding-dictionary/ax

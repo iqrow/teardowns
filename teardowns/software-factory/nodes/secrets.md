@@ -28,7 +28,7 @@ sources:
   - work: kody-docs
     page: Credentials
     url: https://kody.codes/docs/credentials
-    quote: "Code names a credential. Kody puts the value into the outgoing request at the network boundary, only for the hosts that credential allows, and only over HTTPS. Agents, packages, logs, and tool output never see it."
+    quote: "Kody fills the credential at the network boundary."
   - work: kent-c-dodds-you-own-the-outcome
     page: Design the playground
     quote: "Agents should be able to use credentials without ever seeing them. This is non-negotiable once agents are acting on your behalf."

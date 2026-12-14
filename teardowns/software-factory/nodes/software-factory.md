@@ -37,12 +37,12 @@ variants:
             quote: "This triggers a `created` AgentSessionEvent webhook containing an `agentSession` object with the relevant issue, comment, and context."
       - id: own-ticket-run-app
         name: Own app for tickets and runs
-        plain: A purpose-built application holds project context, work orders, agent connections, and feedback.
-        why: The application is the durable interface for work context, work orders, and feedback.
+        plain: A purpose-built application holds project context, work orders, agent connections, and review status.
+        why: The application is the durable interface for work context, work orders, and review status.
         sources:
           - work: software-factory-8090
-            page: Create your first project
-            quote: "A project holds the context that defines your software, from requirements and blueprints to work orders and feedback."
+            page: Generate work orders
+            quote: "The Agent turns your requirements and blueprints into work orders."
       - id: vendor-hosted-agent-platform
         name: Vendor hosted agent platform
         plain: A vendor hosts the agent's ephemeral development environment while repository instructions shape its work.

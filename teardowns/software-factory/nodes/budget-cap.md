@@ -5,8 +5,8 @@ aka:
   - token budget
   - cost cap
 kind: knob
-plain: A hard limit on model spend for an organization or a project. When spend reaches it, the provider refuses new requests until someone raises or removes the limit or the next monthly cycle resets it, so a runaway loop stops instead of running up a bill. Set it low while you learn what a run costs, and raise it with evidence.
-does: Puts a ceiling on what a flood of triggers or a looping run can cost.
+plain: A hard limit on model spend for an organization, a project or an API key. When spend reaches it, the provider refuses new requests until someone raises or removes the limit or the next monthly cycle resets it, so a runaway loop stops instead of running up a bill. Set it low while you learn what a run costs, and raise it with evidence.
+does: Limits the cost of a flood of triggers or a looping run. Enforcement can lag, so recorded spend can slightly exceed the cap.
 ask: What happens to runs in flight when the cap is hit, and who may raise it?
 cues:
   - A hard spend limit in the model provider's project settings
@@ -20,10 +20,10 @@ links:
 sources:
   - work: openai-spend-limits
     page: Spend limits
-    quote: "To stop traffic after tracked spend reaches a configured amount, enforce a hard spend limit for your organization or an individual project."
+    quote: "enforce a hard spend limit for your organization, an individual project, or an API key."
   - work: openai-spend-limits
     page: Spend limits
-    quote: "Hard spend limits can interrupt production traffic."
+    quote: "Enforcement is not instantaneous, so recorded spend can slightly exceed the configured amount."
   - work: openai-spend-limits
     page: Spend limits
     quote: "Reaching a project hard limit returns a 429 error … Raising or removing the reached limit allows traffic to resume after the update propagates. Otherwise, the limit resets with the next monthly cycle."

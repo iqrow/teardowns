@@ -5,18 +5,22 @@ aka:
   - agent context
   - AGENTS.md
 kind: part
-plain: The durable guidance an agent receives about the repository, task boundaries, checks, style, and safety. It may live in AGENTS.md, CLAUDE.md, repository prompts, or equivalent configuration. Keep the root file a short map that points to deeper docs, and write down the "no" decisions so agents stop proposing them again.
+plain: The durable guidance an agent receives about the repository, task boundaries, checks, style, and safety. It may live in AGENTS.md, CLAUDE.md, repository prompts, or equivalent configuration. Keep the root file a short map that points to deeper docs, and write down the "no" decisions so agents stop proposing them again. When a rule can become a check, try breaking it on purpose. Keep the written safeguard until the check actually catches the violation.
 does: Supplies context the agent cannot infer reliably from the ticket or source tree alone.
-ask: Which instructions are always needed, which are local to a path, and which can the agent verify?
+ask: Which rule could a test enforce, and what breaks if you remove the remaining guidance?
 cues:
   - An AGENTS.md or CLAUDE.md file near the repository root
   - A run log showing loaded instruction files
   - A pull request that reports the checks and conventions it followed
 at: [-0.7, 1.25, 0.08]
 links:
+  - {to: factory-evals, rel: see also}
   - {to: agent-harness, rel: see also}
   - {to: improvement-loop, rel: see also}
 sources:
+  - work: lauren-tan-no-prose
+    page: "2. Enforce first and delete dead prose"
+    quote: "Keep operational, risk, and policy guardrails until real enforcing code exists and passes verification."
   - work: agentsmd-agents-md
     page: Why AGENTS.md?
     quote: "Think of AGENTS.md as a README for agents: a dedicated, predictable place to provide the context and instructions to help AI coding agents work on your project."

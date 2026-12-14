@@ -18,7 +18,7 @@ links:
 sources:
   - work: anthropic-claude-code-best-practices
     page: Give Claude a check to run
-    quote: "reviews the diff in a fresh subagent that never saw your conversation. It isn't swayed by the reasoning that produced the code."
+    quote: "/code-review reviews the diff in a fresh subagent that hasn’t seen your conversation."
   - work: addy-osmani-agentic-code-review
     page: The tools are good, but not always for the reason they advertise
     quote: "A second model with different priors genuinely catches real bugs, and it catches a lot of them"
