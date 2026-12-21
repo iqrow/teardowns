@@ -1,0 +1,15 @@
+{
+  "look": {
+    "parts": [
+      {"shape":"box","size":[3.9,2.7,0.1],"radius":0.09,"color":"#395930"},
+      {
+        "shape": "plane",
+        "size": [3.8,2.6],
+        "pos": [0,0,0.056],
+        "material": "screen",
+        "slot": "sheet",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"760\" height=\"520\" viewBox=\"0 0 760 520\"><rect x=\"0\" y=\"0\" width=\"760\" height=\"520\" rx=\"7\" fill=\"#fffaf0\"/><rect x=\"0\" y=\"0\" width=\"760\" height=\"94\" rx=\"7\" fill=\"#395930\"/><text x=\"32\" y=\"61\" fill=\"white\" font-family=\"Arial,sans-serif\" font-weight=\"bold\" font-size=\"40\">Accessibility evaluation</text><rect x=\"28\" y=\"110\" width=\"52\" height=\"39\" rx=\"7\" fill=\"#395930\"/><text x=\"40\" y=\"139\" fill=\"white\" font-family=\"Arial,sans-serif\" font-weight=\"bold\" font-size=\"23\">01</text><text x=\"100\" y=\"139\" fill=\"#19283a\" font-family=\"Arial,sans-serif\" font-weight=\"bold\" font-size=\"26\">Keyboard focus</text><text x=\"695\" y=\"139\" fill=\"#395930\" font-family=\"Arial,sans-serif\" font-weight=\"bold\" font-size=\"31\">›</text><rect x=\"28\" y=\"159\" width=\"52\" height=\"39\" rx=\"7\" fill=\"#395930\"/><text x=\"40\" y=\"188\" fill=\"white\" font-family=\"Arial,sans-serif\" font-weight=\"bold\" font-size=\"23\">02</text><text x=\"100\" y=\"188\" fill=\"#19283a\" font-family=\"Arial,sans-serif\" font-weight=\"bold\" font-size=\"26\">Text contrast</text><text x=\"695\" y=\"188\" fill=\"#395930\" font-family=\"Arial,sans-serif\" font-weight=\"bold\" font-size=\"31\">›</text><rect x=\"28\" y=\"208\" width=\"52\" height=\"39\" rx=\"7\" fill=\"#395930\"/><text x=\"40\" y=\"237\" fill=\"white\" font-family=\"Arial,sans-serif\" font-weight=\"bold\" font-size=\"23\">03</text><text x=\"100\" y=\"237\" fill=\"#19283a\" font-family=\"Arial,sans-serif\" font-weight=\"bold\" font-size=\"26\">Accessible semantics</text><text x=\"695\" y=\"237\" fill=\"#395930\" font-family=\"Arial,sans-serif\" font-weight=\"bold\" font-size=\"31\">›</text><rect x=\"28\" y=\"257\" width=\"52\" height=\"39\" rx=\"7\" fill=\"#395930\"/><text x=\"40\" y=\"286\" fill=\"white\" font-family=\"Arial,sans-serif\" font-weight=\"bold\" font-size=\"23\">04</text><text x=\"100\" y=\"286\" fill=\"#19283a\" font-family=\"Arial,sans-serif\" font-weight=\"bold\" font-size=\"26\">Error identification</text><text x=\"695\" y=\"286\" fill=\"#395930\" font-family=\"Arial,sans-serif\" font-weight=\"bold\" font-size=\"31\">›</text><rect x=\"28\" y=\"306\" width=\"52\" height=\"39\" rx=\"7\" fill=\"#395930\"/><text x=\"40\" y=\"335\" fill=\"white\" font-family=\"Arial,sans-serif\" font-weight=\"bold\" font-size=\"23\">05</text><text x=\"100\" y=\"335\" fill=\"#19283a\" font-family=\"Arial,sans-serif\" font-weight=\"bold\" font-size=\"26\">Usability evidence</text><text x=\"695\" y=\"335\" fill=\"#395930\" font-family=\"Arial,sans-serif\" font-weight=\"bold\" font-size=\"31\">›</text></svg>"
+      }
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "look": {
+    "parts": [
+      {"shape":"box","size":[3.9,2.7,0.1],"radius":0.09,"color":"#284878"},
+      {
+        "shape": "plane",
+        "size": [3.8,2.6],
+        "pos": [0,0,0.056],
+        "material": "screen",
+        "slot": "sheet",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"760\" height=\"520\" viewBox=\"0 0 760 520\"><rect x=\"0\" y=\"0\" width=\"760\" height=\"520\" rx=\"7\" fill=\"#fffaf0\"/><rect x=\"0\" y=\"0\" width=\"760\" height=\"94\" rx=\"7\" fill=\"#284878\"/><text x=\"32\" y=\"61\" fill=\"white\" font-family=\"Arial,sans-serif\" font-weight=\"bold\" font-size=\"40\">Component specification</text><rect x=\"30\" y=\"125\" width=\"700\" height=\"166\" rx=\"7\" fill=\"#edeae3\"/><text x=\"58\" y=\"178\" fill=\"#19283a\" font-family=\"Arial,sans-serif\" font-weight=\"bold\" font-size=\"32\">Button · submit</text><rect x=\"48\" y=\"194\" width=\"309\" height=\"84\" rx=\"7\" fill=\"#ffbf36\"/><rect x=\"57\" y=\"203\" width=\"291\" height=\"66\" rx=\"7\" fill=\"#284878\"/><text x=\"80\" y=\"247\" fill=\"white\" font-family=\"Arial,sans-serif\" font-weight=\"bold\" font-size=\"26\">Pay</text><rect x=\"30\" y=\"321\" width=\"700\" height=\"166\" rx=\"7\" fill=\"#edeae3\"/><text x=\"58\" y=\"374\" fill=\"#19283a\" font-family=\"Arial,sans-serif\" font-weight=\"bold\" font-size=\"32\">Pending and retry stories</text><rect x=\"57\" y=\"399\" width=\"291\" height=\"66\" rx=\"7\" fill=\"#293743\"/><text x=\"80\" y=\"443\" fill=\"white\" font-family=\"Arial,sans-serif\" font-weight=\"bold\" font-size=\"26\">Retry</text></svg>"
+      }
+    ]
+  }
+}
