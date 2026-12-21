@@ -1,0 +1,15 @@
+{
+  "look": {
+    "parts": [
+      {"shape":"box","size":[3.9,2.7,0.1],"radius":0.09,"color":"#284878"},
+      {
+        "shape": "plane",
+        "size": [3.8,2.6],
+        "pos": [0,0,0.056],
+        "material": "screen",
+        "slot": "sheet",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"760\" height=\"520\" viewBox=\"0 0 760 520\"><rect x=\"0\" y=\"0\" width=\"760\" height=\"520\" rx=\"7\" fill=\"#fffaf0\"/><rect x=\"0\" y=\"0\" width=\"760\" height=\"94\" rx=\"7\" fill=\"#284878\"/><text x=\"32\" y=\"61\" fill=\"white\" font-family=\"Arial,sans-serif\" font-weight=\"bold\" font-size=\"40\">Design principles</text><rect x=\"30\" y=\"125\" width=\"700\" height=\"166\" rx=\"7\" fill=\"#edeae3\"/><text x=\"58\" y=\"178\" fill=\"#19283a\" font-family=\"Arial,sans-serif\" font-weight=\"bold\" font-size=\"32\">Principle and rationale</text><rect x=\"58\" y=\"203\" width=\"38\" height=\"38\" rx=\"7\" fill=\"#284878\"/><text x=\"66\" y=\"232\" fill=\"white\" font-family=\"Arial,sans-serif\" font-weight=\"bold\" font-size=\"26\">1</text><rect x=\"120\" y=\"203\" width=\"435\" height=\"15\" rx=\"7\" fill=\"#708090\"/><rect x=\"120\" y=\"231\" width=\"321\" height=\"12\" rx=\"7\" fill=\"#acb6bb\"/><rect x=\"30\" y=\"321\" width=\"700\" height=\"166\" rx=\"7\" fill=\"#edeae3\"/><text x=\"58\" y=\"374\" fill=\"#19283a\" font-family=\"Arial,sans-serif\" font-weight=\"bold\" font-size=\"32\">Counterexample beside it</text><rect x=\"58\" y=\"399\" width=\"38\" height=\"38\" rx=\"7\" fill=\"#284878\"/><text x=\"66\" y=\"428\" fill=\"white\" font-family=\"Arial,sans-serif\" font-weight=\"bold\" font-size=\"26\">2</text><rect x=\"120\" y=\"399\" width=\"345\" height=\"15\" rx=\"7\" fill=\"#708090\"/><rect x=\"120\" y=\"427\" width=\"411\" height=\"12\" rx=\"7\" fill=\"#acb6bb\"/></svg>"
+      }
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "look": {
+    "parts": [
+      {"shape":"box","size":[3.9,2.7,0.1],"radius":0.09,"color":"#9a3449"},
+      {
+        "shape": "plane",
+        "size": [3.8,2.6],
+        "pos": [0,0,0.056],
+        "material": "screen",
+        "slot": "sheet",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"760\" height=\"520\" viewBox=\"0 0 760 520\"><rect x=\"0\" y=\"0\" width=\"760\" height=\"520\" rx=\"7\" fill=\"#fffaf0\"/><rect x=\"0\" y=\"0\" width=\"760\" height=\"94\" rx=\"7\" fill=\"#9a3449\"/><text x=\"32\" y=\"61\" fill=\"white\" font-family=\"Arial,sans-serif\" font-weight=\"bold\" font-size=\"40\">Adoption measurement</text><rect x=\"30\" y=\"125\" width=\"700\" height=\"166\" rx=\"7\" fill=\"#edeae3\"/><text x=\"58\" y=\"178\" fill=\"#19283a\" font-family=\"Arial,sans-serif\" font-weight=\"bold\" font-size=\"32\">12 / 18 supported</text><rect x=\"56\" y=\"210\" width=\"44\" height=\"43\" rx=\"7\" fill=\"#9a3449\"/><rect x=\"108\" y=\"210\" width=\"44\" height=\"43\" rx=\"7\" fill=\"#9a3449\"/><rect x=\"160\" y=\"210\" width=\"44\" height=\"43\" rx=\"7\" fill=\"#9a3449\"/><rect x=\"212\" y=\"210\" width=\"44\" height=\"43\" rx=\"7\" fill=\"#9a3449\"/><rect x=\"264\" y=\"210\" width=\"44\" height=\"43\" rx=\"7\" fill=\"#9a3449\"/><rect x=\"316\" y=\"210\" width=\"44\" height=\"43\" rx=\"7\" fill=\"#9a3449\"/><rect x=\"368\" y=\"210\" width=\"44\" height=\"43\" rx=\"7\" fill=\"#9a3449\"/><rect x=\"420\" y=\"210\" width=\"44\" height=\"43\" rx=\"7\" fill=\"#9a3449\"/><rect x=\"472\" y=\"210\" width=\"44\" height=\"43\" rx=\"7\" fill=\"#9a3449\"/><rect x=\"524\" y=\"210\" width=\"44\" height=\"43\" rx=\"7\" fill=\"#c7c7c4\"/><rect x=\"576\" y=\"210\" width=\"44\" height=\"43\" rx=\"7\" fill=\"#c7c7c4\"/><rect x=\"628\" y=\"210\" width=\"44\" height=\"43\" rx=\"7\" fill=\"#c7c7c4\"/><rect x=\"30\" y=\"321\" width=\"700\" height=\"166\" rx=\"7\" fill=\"#edeae3\"/><text x=\"58\" y=\"374\" fill=\"#19283a\" font-family=\"Arial,sans-serif\" font-weight=\"bold\" font-size=\"32\">Task errors alongside</text><rect x=\"56\" y=\"406\" width=\"44\" height=\"43\" rx=\"7\" fill=\"#9a3449\"/><rect x=\"108\" y=\"406\" width=\"44\" height=\"43\" rx=\"7\" fill=\"#9a3449\"/><rect x=\"160\" y=\"406\" width=\"44\" height=\"43\" rx=\"7\" fill=\"#9a3449\"/><rect x=\"212\" y=\"406\" width=\"44\" height=\"43\" rx=\"7\" fill=\"#c7c7c4\"/><rect x=\"264\" y=\"406\" width=\"44\" height=\"43\" rx=\"7\" fill=\"#c7c7c4\"/><rect x=\"316\" y=\"406\" width=\"44\" height=\"43\" rx=\"7\" fill=\"#c7c7c4\"/><rect x=\"368\" y=\"406\" width=\"44\" height=\"43\" rx=\"7\" fill=\"#c7c7c4\"/><rect x=\"420\" y=\"406\" width=\"44\" height=\"43\" rx=\"7\" fill=\"#c7c7c4\"/><rect x=\"472\" y=\"406\" width=\"44\" height=\"43\" rx=\"7\" fill=\"#c7c7c4\"/><rect x=\"524\" y=\"406\" width=\"44\" height=\"43\" rx=\"7\" fill=\"#c7c7c4\"/><rect x=\"576\" y=\"406\" width=\"44\" height=\"43\" rx=\"7\" fill=\"#c7c7c4\"/><rect x=\"628\" y=\"406\" width=\"44\" height=\"43\" rx=\"7\" fill=\"#c7c7c4\"/></svg>"
+      }
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "look": {
+    "parts": [
+      {"shape":"box","size":[3.9,2.7,0.1],"radius":0.09,"color":"#284878"},
+      {
+        "shape": "plane",
+        "size": [3.8,2.6],
+        "pos": [0,0,0.056],
+        "material": "screen",
+        "slot": "sheet",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"760\" height=\"520\" viewBox=\"0 0 760 520\"><rect x=\"0\" y=\"0\" width=\"760\" height=\"520\" rx=\"7\" fill=\"#fffaf0\"/><rect x=\"0\" y=\"0\" width=\"760\" height=\"94\" rx=\"7\" fill=\"#284878\"/><text x=\"32\" y=\"61\" fill=\"white\" font-family=\"Arial,sans-serif\" font-weight=\"bold\" font-size=\"40\">Semantic aliases</text><rect x=\"30\" y=\"125\" width=\"700\" height=\"166\" rx=\"7\" fill=\"#edeae3\"/><text x=\"58\" y=\"178\" fill=\"#19283a\" font-family=\"Arial,sans-serif\" font-weight=\"bold\" font-size=\"32\">action → blue.7</text><rect x=\"58\" y=\"203\" width=\"116\" height=\"60\" rx=\"7\" fill=\"#122b55\"/><rect x=\"183\" y=\"203\" width=\"116\" height=\"60\" rx=\"7\" fill=\"#2259a6\"/><rect x=\"308\" y=\"203\" width=\"116\" height=\"60\" rx=\"7\" fill=\"#346edb\"/><rect x=\"433\" y=\"203\" width=\"116\" height=\"60\" rx=\"7\" fill=\"#6e95ef\"/><rect x=\"558\" y=\"203\" width=\"116\" height=\"60\" rx=\"7\" fill=\"#a1c6ff\"/><rect x=\"30\" y=\"321\" width=\"700\" height=\"166\" rx=\"7\" fill=\"#edeae3\"/><text x=\"58\" y=\"374\" fill=\"#19283a\" font-family=\"Arial,sans-serif\" font-weight=\"bold\" font-size=\"32\">danger → red.7</text><rect x=\"58\" y=\"399\" width=\"116\" height=\"60\" rx=\"7\" fill=\"#14675f\"/><rect x=\"183\" y=\"399\" width=\"116\" height=\"60\" rx=\"7\" fill=\"#8d4432\"/><rect x=\"308\" y=\"399\" width=\"116\" height=\"60\" rx=\"7\" fill=\"#284878\"/><rect x=\"433\" y=\"399\" width=\"116\" height=\"60\" rx=\"7\" fill=\"#713763\"/><rect x=\"558\" y=\"399\" width=\"116\" height=\"60\" rx=\"7\" fill=\"#395930\"/></svg>"
+      }
+    ]
+  }
+}
