@@ -1,13 +1,14 @@
 ---
-term: Pattern families
-kind: process
-plain: Groups of examples that serve the same user intent.
-does: Cluster by job first. Split submit, navigate and open dialog even when every control is blue. Retain local names as aliases.
-ask: Do two similar controls cause different outcomes?
-cues: [Next · Continue · Pay, Grouped by outcome]
+term: "Pattern families"
+aka: ["flow libraries", "real product examples", "interaction inventory"]
+kind: "part"
+plain: "Examples grouped by the job a person wants to finish. Each illustration summarises a published path."
+does: "Record product, platform, capture date if known, access limits and the path you inspected. Compare the same task across products and a contrasting case. Separate what occurred from what worked for users. Use research before adopting a convention."
+ask: "Which steps serve the same intent, and what alternative or failure path remains unseen?"
+cues: ["Ordered actions and visible outcomes", "Same intent across different products"]
 at: [-1.71, 0.405, 0.07]
-sources:
-  - work: brad-frost-conducting-an-interface-inventory
-    quote: document, name, and categorize unique UI patterns across the entire experience
-    flag: The excerpt supports the underlying practice. Examples, proposed fields and workflows are illustrative.
+children: ["first-use", "guided-practice", "preferences", "invitation", "output", "publish", "deletion-scope", "restore", "paywall"]
+variants: [{"label": "Evidence type", "items": [{"id": "still", "name": "Screenshot", "plain": "Compare layout, copy and visible controls. Keep the path to this state unknown.", "sources": [{"work": "observed-pt", "quote": "curated collection of the best in-production app interfaces and screenshots", "flag": "Public index, description or guide only. No gated playback. Examples show selected paths. The review questions are suggestions."}]}, {"id": "sequence", "name": "Ordered screens", "plain": "Trace the published steps. Check for jumps and skipped branches before inferring an interaction.", "sources": [{"work": "observed-saas", "quote": "4 real screens captured from the live product", "flag": "Public index, description or guide only. No gated playback. Examples show selected paths. The review questions are suggestions."}]}, {"id": "recording", "name": "Recording", "plain": "Replay timing and transitions where accessible. A chapter list only establishes the indexed path.", "sources": [{"work": "observed-page", "quote": "Watch detailed screen recordings with step-by-step annotations highlighting key UI/UX design elements", "flag": "Public index, description or guide only. No gated playback. Examples show selected paths. The review questions are suggestions."}]}, {"id": "chapters", "name": "Chapter index", "plain": "Locate tasks such as customising a timer. Distinguish timestamps from task completion measurements.", "sources": [{"work": "observed-screen", "quote": "Using the Timer 00:23 - 00:57 Customizing Timer Settings 01:09 - 01:40", "flag": "Public index, description or guide only. No gated playback. Examples show selected paths. The review questions are suggestions."}]}, {"id": "instructions", "name": "Product guide", "plain": "Compare an intended route with observed behaviour. A tutorial selects a particular path.", "sources": [{"work": "observed-github", "quote": "By the end of this guide, you'll have used GitHub Desktop to create a repository", "flag": "Public index, description or guide only. No gated playback. Examples show selected paths. The review questions are suggestions."}]}]}]
+sources: [{"work": "brad-frost-conducting-an-interface-inventory", "quote": "document, name, and categorize unique UI patterns across the entire experience"}]
+links: [{"to": "patterns", "rel": "see also"}, {"to": "research", "rel": "see also"}]
 ---
