@@ -1,0 +1,31 @@
+{
+  "look": {
+    "parts": [
+      {
+        "shape": "box",
+        "size": [
+          3.9,
+          2.7,
+          0.1
+        ],
+        "radius": 0.09,
+        "color": "#284878"
+      },
+      {
+        "shape": "plane",
+        "size": [
+          3.8,
+          2.6
+        ],
+        "pos": [
+          0,
+          0,
+          0.056
+        ],
+        "material": "screen",
+        "slot": "sheet",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"760\" height=\"520\" viewBox=\"0 0 760 520\"><rect x=\"0\" y=\"0\" width=\"760\" height=\"520\" rx=\"8\" fill=\"#f7f8f4\"/><rect x=\"0\" y=\"0\" width=\"760\" height=\"80\" rx=\"8\" fill=\"#284878\"/><text x=\"28\" y=\"52\" fill=\"white\" font-family=\"Arial,sans-serif\" font-size=\"36\" font-weight=\"bold\">Supporting pane</text><rect x=\"18\" y=\"100\" width=\"455\" height=\"395\" rx=\"8\" fill=\"#e3ecf5\"/><text x=\"33\" y=\"144\" fill=\"#173450\" font-family=\"Arial,sans-serif\" font-size=\"26\" font-weight=\"bold\">Article</text><rect x=\"30\" y=\"166\" width=\"431\" height=\"310\" rx=\"8\" fill=\"white\"/><text x=\"40\" y=\"217\" fill=\"#173450\" font-family=\"Arial,sans-serif\" font-size=\"30\" font-weight=\"bold\">Draft</text><rect x=\"41\" y=\"243\" width=\"400\" height=\"10\" rx=\"8\" fill=\"#90a4b6\"/><rect x=\"41\" y=\"273\" width=\"375\" height=\"10\" rx=\"8\" fill=\"#90a4b6\"/><rect x=\"41\" y=\"303\" width=\"350\" height=\"10\" rx=\"8\" fill=\"#90a4b6\"/><rect x=\"41\" y=\"333\" width=\"400\" height=\"10\" rx=\"8\" fill=\"#90a4b6\"/><rect x=\"41\" y=\"363\" width=\"375\" height=\"10\" rx=\"8\" fill=\"#90a4b6\"/><rect x=\"41\" y=\"393\" width=\"350\" height=\"10\" rx=\"8\" fill=\"#90a4b6\"/><rect x=\"486\" y=\"100\" width=\"257\" height=\"395\" rx=\"8\" fill=\"#e3ecf5\"/><text x=\"501\" y=\"144\" fill=\"#173450\" font-family=\"Arial,sans-serif\" font-size=\"26\" font-weight=\"bold\">Comments</text><rect x=\"496\" y=\"174\" width=\"237\" height=\"58\" rx=\"8\" fill=\"white\"/><text x=\"510\" y=\"212\" fill=\"#284878\" font-family=\"Arial,sans-serif\" font-size=\"22\" font-weight=\"bold\">Item 1</text><rect x=\"496\" y=\"247\" width=\"237\" height=\"58\" rx=\"8\" fill=\"#12675b\"/><text x=\"510\" y=\"285\" fill=\"white\" font-family=\"Arial,sans-serif\" font-size=\"22\" font-weight=\"bold\">Item 2</text><rect x=\"496\" y=\"320\" width=\"237\" height=\"58\" rx=\"8\" fill=\"white\"/><text x=\"510\" y=\"358\" fill=\"#284878\" font-family=\"Arial,sans-serif\" font-size=\"22\" font-weight=\"bold\">Item 3</text><rect x=\"496\" y=\"393\" width=\"237\" height=\"58\" rx=\"8\" fill=\"white\"/><text x=\"510\" y=\"431\" fill=\"#284878\" font-family=\"Arial,sans-serif\" font-size=\"22\" font-weight=\"bold\">Item 4</text></svg>"
+      }
+    ]
+  }
+}
