@@ -1,0 +1,31 @@
+{
+  "look": {
+    "parts": [
+      {
+        "shape": "box",
+        "size": [
+          3.9,
+          2.7,
+          0.1
+        ],
+        "radius": 0.09,
+        "color": "#284878"
+      },
+      {
+        "shape": "plane",
+        "size": [
+          3.8,
+          2.6
+        ],
+        "pos": [
+          0,
+          0,
+          0.056
+        ],
+        "material": "screen",
+        "slot": "sheet",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"760\" height=\"520\" viewBox=\"0 0 760 520\"><rect x=\"0\" y=\"0\" width=\"760\" height=\"520\" rx=\"10\" fill=\"#fffaf2\"/><rect x=\"0\" y=\"0\" width=\"760\" height=\"78\" rx=\"10\" fill=\"#614072\"/><text x=\"28\" y=\"51\" font-family=\"Arial,sans-serif\" font-size=\"32\" font-weight=\"bold\" fill=\"white\">Permission-dependent flows</text><rect x=\"60\" y=\"103\" width=\"640\" height=\"70\" rx=\"10\" fill=\"#e3ebe9\"/><text x=\"85\" y=\"148\" font-family=\"Arial,sans-serif\" font-size=\"26\" font-weight=\"bold\" fill=\"#614072\">1</text><text x=\"142\" y=\"148\" font-family=\"Arial,sans-serif\" font-size=\"28\" font-weight=\"bold\" fill=\"#15364a\">Viewer reads</text><text x=\"85\" y=\"195\" font-family=\"Arial,sans-serif\" font-size=\"24\" font-weight=\"bold\" fill=\"#614072\">↓</text><rect x=\"60\" y=\"201\" width=\"640\" height=\"70\" rx=\"10\" fill=\"#e3ebe9\"/><text x=\"85\" y=\"246\" font-family=\"Arial,sans-serif\" font-size=\"26\" font-weight=\"bold\" fill=\"#614072\">2</text><text x=\"142\" y=\"246\" font-family=\"Arial,sans-serif\" font-size=\"28\" font-weight=\"bold\" fill=\"#15364a\">Editor changes</text><text x=\"85\" y=\"293\" font-family=\"Arial,sans-serif\" font-size=\"24\" font-weight=\"bold\" fill=\"#614072\">↓</text><rect x=\"60\" y=\"299\" width=\"640\" height=\"70\" rx=\"10\" fill=\"#e3ebe9\"/><text x=\"85\" y=\"344\" font-family=\"Arial,sans-serif\" font-size=\"26\" font-weight=\"bold\" fill=\"#614072\">3</text><text x=\"142\" y=\"344\" font-family=\"Arial,sans-serif\" font-size=\"28\" font-weight=\"bold\" fill=\"#15364a\">Reviewer decides</text><text x=\"85\" y=\"391\" font-family=\"Arial,sans-serif\" font-size=\"24\" font-weight=\"bold\" fill=\"#614072\">↓</text><rect x=\"60\" y=\"397\" width=\"640\" height=\"70\" rx=\"10\" fill=\"#614072\"/><text x=\"85\" y=\"442\" font-family=\"Arial,sans-serif\" font-size=\"26\" font-weight=\"bold\" fill=\"white\">4</text><text x=\"142\" y=\"442\" font-family=\"Arial,sans-serif\" font-size=\"28\" font-weight=\"bold\" fill=\"white\">Owner revokes</text></svg>"
+      }
+    ]
+  }
+}
