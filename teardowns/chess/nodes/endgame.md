@@ -14,6 +14,8 @@ cues:
 children:
   - king-activity
   - passed-pawn
+  - conversion
+  - zugzwang
   - opposition
   - theoretical-position
   - tablebase

@@ -8,8 +8,8 @@ assembly:
     adds: [chunk, puzzle-training, master-game-study, game-analysis, chess-engine, rating]
     makes: improvement
   - title: Learn the rules
-    text: How each piece moves, check and checkmate, castling, en passant and promotion, and the ways a game is drawn.
-    adds: [piece-moves, check-and-mate, special-moves, draw-rules]
+    text: How each piece moves, check and checkmate, castling, en passant and promotion, the ways a game is drawn, and which of them you must claim.
+    adds: [piece-moves, check-and-mate, special-moves, draw-rules, claims]
     makes: rules
   - title: Prepare an opening
     text: Follow the opening principles, pick a small repertoire of opening systems and learn the plans behind their moves.
@@ -20,8 +20,8 @@ assembly:
     adds: [material, pawn-structure, king-safety, piece-activity, space, initiative]
     makes: position
   - title: Make a plan
-    text: Choose a plan that fits the pawn structure, stop the opponent's plan, improve your worst piece and decide which pieces to exchange.
-    adds: [plan, prophylaxis, worst-piece, king-attack, exchanges]
+    text: Choose a plan that fits the pawn structure, stop the opponent's plan, improve your worst piece and decide which pieces to exchange. If you stand worse, decide whether to hold tight or stir things up.
+    adds: [plan, prophylaxis, worst-piece, king-attack, exchanges, defending-worse, tournament-situation]
     makes: middlegame
   - title: Calculate the move
     text: List the candidate moves, look at every check, capture and threat, follow each line to a quiet position, then check the chosen move for a blunder.
@@ -29,7 +29,7 @@ assembly:
     makes: calculation
   - title: Play the endgame
     text: Bring the king into play, push passed pawns and steer for a known winning position, or a known draw.
-    adds: [king-activity, passed-pawn, opposition, theoretical-position]
+    adds: [king-activity, passed-pawn, conversion, zugzwang, opposition, theoretical-position]
     makes: endgame
   - title: Play the game
     text: Under the clock, open, plan, calculate and convert, move after move, until checkmate, resignation, a draw or a flag fall.

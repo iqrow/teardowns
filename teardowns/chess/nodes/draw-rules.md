@@ -4,7 +4,7 @@ aka:
   - drawn game
   - ways a game is drawn
 kind: concept
-plain: Chess can end without a winner by stalemate, dead position, agreement, repetition, or the move-count rules for positions without pawn moves or captures.
+plain: Chess can end without a winner by stalemate, dead position, agreement, repetition, or the move-count rules for positions without pawn moves or captures. Threefold repetition and the 50-move rule need a claim. Stalemate, a dead position, fivefold repetition and the 75-move rule end the game by themselves.
 does: Stops a game when checkmate cannot be produced or when a defined draw condition is met.
 ask: Is the position a dead position, a stalemate, a repetition, an agreed draw, or a 50/75-move case?
 at: [0.02, -0.02, 0.04]

@@ -48,6 +48,10 @@ lists:
     label: Jeremy Kane, The Best Chess Books For Improving Your Game
     url: https://www.chess.com/article/view/the-best-chess-books-for-improving-your-game
     kind: community
+  - id: listudy-endgame-books
+    label: Listudy, The Best Endgame Books
+    url: https://listudy.org/en/books/list/endgame-books
+    kind: community
 voices:
   - name: Daniel Naroditsky
     known: Grandmaster and Chess.com author whose public writing teaches practical time management and decision-making.

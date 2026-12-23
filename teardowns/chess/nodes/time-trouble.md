@@ -6,11 +6,14 @@ aka:
 kind: concept
 plain: Time trouble is pressure created when the remaining clock is too small for comfortable decisions, so calculation and execution must be compressed before the flag falls.
 does: Turns the clock into an immediate tactical constraint and can decide a game even when the board position is playable.
-ask: What is the simplest legal, safe move before the flag falls?
+ask: What is the simplest legal, safe move before the flag falls, or the most awkward one for the opponent if I am losing anyway?
 cues:
   - Small remaining clock
   - Flag close while the position remains playable
 at: [0.28, -0.18, 0.04]
+links:
+  - {to: defending-worse, rel: see also}
+  - {to: claims, rel: see also}
 sources:
   - work: jeremy-silman-time-trouble-blues
     page: Introduction

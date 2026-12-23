@@ -2,6 +2,7 @@
 term: Exchanges
 aka:
   - trades
+  - liquidation
   - simplification
 kind: concept
 plain: "A capture or trade that changes which pieces, lines, pawn structure, king-safety resources, and endgame remain."
@@ -18,6 +19,40 @@ links:
   - {to: material, rel: see also}
   - {to: king-safety, rel: controls}
   - {to: space, rel: controls}
+  - {to: theoretical-position, rel: controls}
+  - {to: endgame, rel: controls}
+variants:
+  - label: When to trade
+    items:
+      - id: trade-ahead
+        name: "Ahead in material"
+        plain: "Trade pieces and keep pawns. There are exceptions. With two rooks each, keep both. With opposite-coloured bishops, keep the other pieces. With all the pawns on one wing, trade pawns to make a passed pawn."
+        sources:
+          - work: wikipedia-chess-endgame
+            page: "General considerations"
+            quote: "Generally, the player having a material advantage tries to exchange pieces but avoids exchanging pawns in the endgame."
+          - work: wikipedia-chess-endgame
+            page: "General considerations"
+            quote: "Endings in which both sides have bishops on opposite colors with other pieces – the stronger side should avoid exchanging the other pieces"
+      - id: trade-behind
+        name: "Behind in material"
+        plain: "Trade pawns and keep pieces, unless giving up a piece reaches a known draw. In the drawing Black draws only by taking the g-pawn. In a 2016 title playoff Karjakin did the opposite and gave his rook for a bishop, because the ending left was a fortress."
+        why: "The count of material decides it. A player who is behind but attacking may need the pawns to stay."
+        sources:
+          - work: wikipedia-chess-endgame
+            page: "General considerations"
+            quote: "the player having a material advantage tries to exchange pieces but avoids exchanging pawns"
+            flag: "States the stronger side’s rule. The advice for the weaker side is its mirror image."
+          - work: wikipedia-wcc-2016
+            page: "Tie-break games"
+            quote: "He then exchanged his rook for one of the bishops, ensuring the draw."
+      - id: trade-opposite-bishops
+        name: "Into opposite-coloured bishops"
+        plain: "The defender a pawn down offers to trade everything else. The attacker should decline and keep the rooks or queens on."
+        sources:
+          - work: wikipedia-opposite-bishops
+            page: "introduction"
+            quote: "These endgames are normally drawn when one side has a one-pawn advantage."
 sources:
   - work: chess-com-naeem-exchanges
     page: "When to Trade Pieces in Chess: 7 Questions Before You Exchange"
