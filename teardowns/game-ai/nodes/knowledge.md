@@ -11,7 +11,7 @@ children: [sensing, memory, blackboard, terrain-analysis, information-access]
 at: [0.18, 0.98, 0.04]
 sources:
   - work: dill-what-is-game-ai
-    page: "p. 1"
+    page: "p. 3"
     quote: "a system that perceives its environment and takes actions that maximize its chances of success"
   - work: epic-unreal-ai-perception
     page: "Perception Function Calls"

@@ -6,7 +6,7 @@ plain: "The middle-horizon part that turns strategic intent into positions, targ
 does: "Makes a plan work in the current terrain and fight, while feeding new evidence back to the strategic layer."
 ask: "Where should this group stand and act so the current plan gains advantage without throwing away the force?"
 cues: ["Groups form fronts or roles instead of moving as loose individuals", "Targets and positions change as the fight develops", "A retreat or flank order propagates across several units"]
-children: [influence-map, position-evaluation, target-selection, squad-coordination, retreat]
+children: [influence-map, position-evaluation, target-selection, squad-coordination, retreat, attack-slots, aiming]
 pattern: pattern-hierarchical-control
 at: [0.0, 0.83, 0.04]
 sources:
