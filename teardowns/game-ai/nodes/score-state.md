@@ -18,7 +18,7 @@ variants:
     items:
       - id: state-protect
         name: "Protect the lead"
-        plain: "Defend what you hold and avoid unclear fights. Choose it when you win if nothing changes. The score alone does not say so: Killzone 3 asks for a lead and for two of the three areas before it only defends."
+        plain: "Defend what you hold and avoid unclear fights. Choose it when you win if nothing changes. The score alone does not say so: in its Capture and Hold mode, Killzone 3 asks for a lead and for two of the three areas before it only defends."
         sources:
           - work: straatman-killzone-3-bots
             page: "Section 29.6.1, p. 387"
@@ -29,11 +29,11 @@ variants:
             flag: "The page cited is a 2011 draft. A later version appeared in ICGA Journal 34(3)."
       - id: state-press
         name: "Press for what you need"
-        plain: "Go for the objective that would change the result. Choose it when you lose if nothing changes, for example when the clock favours the other side. Killzone 3's commander starts with orders to capture all three areas. It may drop to defence alone once it is ahead and holds two of them."
+        plain: "Go for the objective that would change the result. Choose it when you lose if nothing changes, for example when the clock favours the other side. In Killzone 3's Capture and Hold mode, the commander starts with orders to capture all three areas. It may drop to defence alone once it is ahead and holds two of them."
         sources:
           - work: straatman-killzone-3-bots
             page: "Section 29.6.1, p. 387"
-            quote: "Initial objectives will be created to capture all three areas, but if a faction is ahead in score and owns two of the three areas, it can decide to only generate defend objectives"
+            quote: "the class for the Capture and Hold mode needs objectives for attacking or defending the three conquerable areas. Initial objectives will be created to capture all three areas, but if a faction is ahead in score and owns two of the three areas, it can decide to only generate defend objectives"
             flag: "The source describes Killzone 3's rule. The general condition is this map's inference."
       - id: state-wait
         name: "Wait for mistakes"

@@ -18,7 +18,7 @@ variants:
     items:
       - id: interrupt-rechoose
         name: "Choose again"
-        plain: "Drop the task and switch at once when a better option opens up. A behaviour tree works this way when it checks a priority list again on every update, as Halo 2's usually does. An errand with several steps then needs its progress stored outside the behaviour, because a dropped behaviour loses its state."
+        plain: "Drop the task and switch at once when a better option opens up. A behaviour tree works this way when it checks a priority list again on every update, as Halo 2's usually does. An errand with several steps then needs its progress stored outside the behaviour, because behaviours store no state."
         sources:
           - work: isla-halo-2-ai
             page: "prioritized-list"
