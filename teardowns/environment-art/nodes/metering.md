@@ -26,17 +26,21 @@ variants:
             quote: "Auto Exposure Histogram mode provides finer control over auto exposure with advanced settings constructed from a 64-bin histogram."
       - id: basic
         name: Basic average
-        plain: "Uses a fast downsampled or average log-luminance value."
+        plain: "Uses a fast downsampled or average log-luminance value. Choose it when speed matters more than control. It has fewer settings for keeping a bright sky or a dark corner out of the average."
         why: "It counts as basic metering because one reduced luminance value drives the target."
         sources:
+          - work: epic-games-auto-exposure
+            quote: "Auto Exposure Basic mode provides fewer settings, but is a faster method that computes single values by downsampling exposure."
           - work: epic-games-auto-exposure
             page: "Histogram and Basic Algorithm"
             quote: "The Auto Exposure Basic algorithm uses the average of the log luminance of the scene to determine the target exposure value."
       - id: manual
         name: Manual
-        plain: "Uses a fixed exposure value instead of scene luminance."
+        plain: "Uses a fixed exposure value instead of scene luminance. Choose it for a fixed shot, or while you light, so the picture does not shift under you. It fails when the player walks from a dark room into daylight, because nothing adapts."
         why: "It counts as manual metering because the artist or camera supplies the exposure rather than a luminance calculation."
         sources:
+          - work: estelle-cozot-times-of-day
+            quote: "To maintain full control over the final look, I switch the exposure to manual."
           - work: epic-games-auto-exposure
             page: "Manual Algorithm"
             quote: "The Manual metering mode allows the user to select a single, fixed exposure value that is unaffected by the luminance in the scene."

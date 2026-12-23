@@ -6,7 +6,7 @@ plain: "One round of play: the player gives orders, ends the turn, and the world
 does: Is the unit of decision; the game's pace is how much each turn holds.
 ask: How long does a turn take, and how many of its clicks are real decisions?
 cues: [An End Turn button, A turn counter or calendar date]
-children: [interesting-decisions, turn-order, micromanagement, events, one-more-turn]
+children: [interesting-decisions, turn-order, micromanagement, events, one-more-turn, double-moves]
 sources:
   - work: endless-legend-manual
     page: Progressing in the game

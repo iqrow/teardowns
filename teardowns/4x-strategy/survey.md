@@ -96,6 +96,10 @@ lists:
     label: "Escape Studios EXGD5002, Applied Games Design indicative reading list"
     url: "https://a.storyblok.com/f/181110/x/216d741c57/exgd5002-applied-games-design.pdf"
     kind: course
+  - id: skeleton-code-machine-kingmaking
+    label: "Skeleton Code Machine, kingmaking series: what to read and watch"
+    url: "https://www.skeletoncodemachine.com/p/kingmaking"
+    kind: practitioner
 voices:
   - name: "Soren Johnson"
     known: "Lead designer on Civilization IV and designer of Offworld Trading Company and Old World; he writes and interviews strategy designers about decisions, economies, and AI."

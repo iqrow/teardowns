@@ -29,7 +29,7 @@ variants:
             quote: "Algorithms like minimax might result in under or overestimating the value of positions, and several solutions have been proposed … However, we noticed that this had a very small effect on the practical performance of our algorithm in RTS games, so we have not incorporated any of these techniques"
       - id: sm-matrix-solve
         name: Matrix solve (SMAB / double-oracle)
-        plain: "Build the payoff matrix at each state, solve its zero-sum game by linear programming, and propagate the value backwards; SMAB and double-oracle variants prune work."
+        plain: "Build the payoff matrix at each state, solve its zero-sum game by linear programming, and propagate the value backwards; SMAB and double-oracle variants prune work. Choose it for small games that can be solved completely. Larger games are out of reach without a good evaluation function."
         why: "It is matrix solving because the equilibrium comes from the joint-outcome table, not because the table has a fixed size or resembles a spreadsheet."
         sources:
           - work: bosansky-simultaneous-move-games
@@ -44,9 +44,12 @@ variants:
           - work: bosansky-simultaneous-move-games
             page: "Section 4.3, p. 19"
             quote: "The computational complexity of solving a matrix game by linear programming can be reduced by their incremental construction using the iterative double-oracle algorithm."
+          - work: bosansky-simultaneous-move-games
+            page: "Conclusion"
+            quote: "the sizes of the games used for online experiments are too large for exact algorithms to be applicable without a domain-specific evaluation function."
       - id: sm-mcts
         name: Simultaneous-move MCTS
-        plain: "Grow sampled joint-action states and use a simultaneous-move selection policy such as decoupled UCT, Exp3 or regret matching."
+        plain: "Grow sampled joint-action states and use a simultaneous-move selection policy such as decoupled UCT, Exp3 or regret matching. Choose it when the game is too large to solve and you have no accurate evaluation function. A policy that converges well offline can still play badly within a time limit."
         why: "It is not ordinary UCT merely because it grows a tree. The selection and update policy must account for both actions being chosen without observing the other."
         sources:
           - work: tak-mcts-simultaneous-move
@@ -55,6 +58,12 @@ variants:
           - work: tak-mcts-simultaneous-move
             page: "Abstract, p. 1"
             quote: "The results indicate that the relative performance of each variant depends strongly on the game and the opponent."
+          - work: bosansky-simultaneous-move-games
+            page: "Conclusion"
+            quote: "The success in the offline equilibrium computation is, however, not a very good indicator of the game playing performance in the online setting of head-to-head matches."
+          - work: bosansky-simultaneous-move-games
+            page: "Conclusion"
+            quote: "Performance of the representative of the exact algorithms, DO αβ, depends heavily on the accuracy of the used evaluation function."
       - id: sm-regret-matching
         name: One-turn regret matching
         plain: "Sample candidate orders, update each order's cumulative regret, and use the resulting policy for the current turn."
@@ -70,7 +79,7 @@ variants:
             url: "https://arxiv.org/pdf/2010.02923"
       - id: sm-best-response
         name: Best response
-        plain: "Choose the candidate plan with the greatest expected outcome against a fixed or predicted distribution of opponent plans."
+        plain: "Choose the candidate plan with the greatest expected outcome against a fixed or predicted distribution of opponent plans. Choose it when you have a good model of the opponent. It is only as good as that model, because it assumes the others keep to it."
         why: "It is a best response because the opponent distribution is held fixed. It is not an equilibrium until both sides' policies answer each other."
         sources:
           - work: gray-no-press-diplomacy
@@ -80,6 +89,10 @@ variants:
           - work: bosansky-simultaneous-move-games
             page: "Definition 2.2, p. 7"
             quote: "Note that a best response can be a mixed strategy, but a pure best response always exists [9] and it is often easier to compute."
+          - work: gray-no-press-diplomacy
+            page: "Section 4.2, p. 6"
+            url: "https://arxiv.org/pdf/2010.02923"
+            quote: "it plays the action that yields the greatest reward assuming other powers play the blueprint policy."
 sources:
   - work: bosansky-simultaneous-move-games
     page: "Abstract, p. 1"

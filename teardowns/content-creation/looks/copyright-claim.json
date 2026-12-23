@@ -1,0 +1,57 @@
+{
+ "look": {
+  "parts": [
+   {
+    "shape": "box",
+    "size": [
+     1.4,
+     0.8909,
+     0.014
+    ],
+    "pos": [
+     0,
+     0,
+     -0.009
+    ],
+    "color": "#20242c",
+    "material": "matte"
+   },
+   {
+    "slot": "card",
+    "shape": "plane",
+    "size": [
+     1.4,
+     0.8909
+    ],
+    "pos": [
+     0,
+     0,
+     0
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 280\"><rect x=\"0\" y=\"0\" width=\"440\" height=\"280\" fill=\"#141922\" rx=\"14\"/><text x=\"20\" y=\"34\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"18\" fill=\"#ffffff\" font-weight=\"800\" letter-spacing=\"1\">COPYRIGHT CLAIM</text><text x=\"20\" y=\"58\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"14\" fill=\"#8a8f99\">Song, 0:42–1:10 · claimed by its owner</text><rect x=\"30\" y=\"78\" width=\"380\" height=\"34\" fill=\"#3a5a8c\" rx=\"4\"/><rect x=\"170\" y=\"78\" width=\"108\" height=\"34\" fill=\"#e0a33a\"/><text x=\"224.0\" y=\"100\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"13\" fill=\"#17171c\" font-weight=\"800\" text-anchor=\"middle\">claimed</text><rect x=\"60\" y=\"150\" width=\"130\" height=\"74\" fill=\"#2f6f8f\" rx=\"5\"/><path d=\"M94.6 223.1 C94.6 201.8 109.8 196.5 125.0 196.5 C140.2 196.5 155.4 201.8 155.4 223.1 Z\" fill=\"#1f1f26\" /><rect x=\"119.7\" y=\"186.6\" width=\"10.6\" height=\"13.7\" fill=\"#e0b48f\"/><ellipse cx=\"125\" cy=\"176\" rx=\"15.2\" ry=\"17.5\" fill=\"#e0b48f\"/><path d=\"M109.0 174.5 C108.3 151.7 141.7 151.7 141.0 174.5 C135.6 163.8 117.4 163.1 109.0 174.5 Z\" fill=\"#3a2a20\" /><circle cx=\"119.5\" cy=\"176\" r=\"1.5\" fill=\"#1b1b1f\" /><circle cx=\"130.5\" cy=\"176\" r=\"1.5\" fill=\"#1b1b1f\" /><text x=\"125\" y=\"244\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"14\" fill=\"#ffffff\" font-weight=\"700\" text-anchor=\"middle\">video plays, if the</text><text x=\"125\" y=\"262\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"14\" fill=\"#ffffff\" font-weight=\"700\" text-anchor=\"middle\">owner allows it</text><path d=\"M206 187 L250 187 M242 179 L252 187 L242 195\" fill=\"none\" stroke=\"#e0a33a\" stroke-width=\"3\" /><circle cx=\"320\" cy=\"187\" r=\"30\" fill=\"#e0a33a\" /><text x=\"320\" y=\"196\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"26\" fill=\"#17171c\" font-weight=\"800\" text-anchor=\"middle\">£</text><text x=\"320\" y=\"244\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"14\" fill=\"#ffffff\" font-weight=\"700\" text-anchor=\"middle\">advert money may</text><text x=\"320\" y=\"262\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"14\" fill=\"#ffffff\" font-weight=\"700\" text-anchor=\"middle\">go to the owner</text></svg>"
+   }
+  ]
+ },
+ "items": {
+  "claim-leave": {
+   "svg": {
+    "card": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 280\"><rect x=\"0\" y=\"0\" width=\"440\" height=\"280\" fill=\"#141922\" rx=\"14\"/><text x=\"20\" y=\"34\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"18\" fill=\"#ffffff\" font-weight=\"800\" letter-spacing=\"1\">COPYRIGHT CLAIM</text><text x=\"20\" y=\"58\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"14\" fill=\"#8a8f99\">Song, 0:42–1:10 · claimed by its owner</text><rect x=\"30\" y=\"78\" width=\"380\" height=\"34\" fill=\"#3a5a8c\" rx=\"4\"/><rect x=\"170\" y=\"78\" width=\"108\" height=\"34\" fill=\"#e0a33a\"/><text x=\"224.0\" y=\"100\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"13\" fill=\"#17171c\" font-weight=\"800\" text-anchor=\"middle\">claimed</text><rect x=\"60\" y=\"150\" width=\"130\" height=\"74\" fill=\"#2f6f8f\" rx=\"5\"/><path d=\"M94.6 223.1 C94.6 201.8 109.8 196.5 125.0 196.5 C140.2 196.5 155.4 201.8 155.4 223.1 Z\" fill=\"#1f1f26\" /><rect x=\"119.7\" y=\"186.6\" width=\"10.6\" height=\"13.7\" fill=\"#e0b48f\"/><ellipse cx=\"125\" cy=\"176\" rx=\"15.2\" ry=\"17.5\" fill=\"#e0b48f\"/><path d=\"M109.0 174.5 C108.3 151.7 141.7 151.7 141.0 174.5 C135.6 163.8 117.4 163.1 109.0 174.5 Z\" fill=\"#3a2a20\" /><circle cx=\"119.5\" cy=\"176\" r=\"1.5\" fill=\"#1b1b1f\" /><circle cx=\"130.5\" cy=\"176\" r=\"1.5\" fill=\"#1b1b1f\" /><text x=\"125\" y=\"244\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"14\" fill=\"#ffffff\" font-weight=\"700\" text-anchor=\"middle\">video plays, if the</text><text x=\"125\" y=\"262\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"14\" fill=\"#ffffff\" font-weight=\"700\" text-anchor=\"middle\">owner allows it</text><path d=\"M206 187 L250 187 M242 179 L252 187 L242 195\" fill=\"none\" stroke=\"#e0a33a\" stroke-width=\"3\" /><circle cx=\"320\" cy=\"187\" r=\"30\" fill=\"#e0a33a\" /><text x=\"320\" y=\"196\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"26\" fill=\"#17171c\" font-weight=\"800\" text-anchor=\"middle\">£</text><text x=\"320\" y=\"244\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"14\" fill=\"#ffffff\" font-weight=\"700\" text-anchor=\"middle\">advert money may</text><text x=\"320\" y=\"262\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"14\" fill=\"#ffffff\" font-weight=\"700\" text-anchor=\"middle\">go to the owner</text></svg>"
+   }
+  },
+  "claim-remove": {
+   "svg": {
+    "card": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 280\"><rect x=\"0\" y=\"0\" width=\"440\" height=\"280\" fill=\"#141922\" rx=\"14\"/><text x=\"20\" y=\"34\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"18\" fill=\"#ffffff\" font-weight=\"800\" letter-spacing=\"1\">COPYRIGHT CLAIM</text><text x=\"20\" y=\"58\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"14\" fill=\"#8a8f99\">Song, 0:42–1:10 · claimed by its owner</text><rect x=\"30\" y=\"78\" width=\"380\" height=\"34\" fill=\"#3a5a8c\" rx=\"4\"/><rect x=\"170\" y=\"78\" width=\"108\" height=\"34\" fill=\"#141922\"/><rect x=\"170\" y=\"78\" width=\"108\" height=\"34\" fill=\"none\" stroke=\"#8a8f99\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><text x=\"224.0\" y=\"100\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"13\" fill=\"#ffffff\" font-weight=\"800\" text-anchor=\"middle\">muted</text><path d=\"M196 176 l12.8 16.0 l25.6 -35.2\" fill=\"none\" stroke=\"#4b9a4f\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"220\" y=\"226\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"16\" fill=\"#ffffff\" font-weight=\"700\" text-anchor=\"middle\">claim lifted · same link</text><text x=\"220\" y=\"250\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"13\" fill=\"#8a8f99\" text-anchor=\"middle\">no undo after you save</text></svg>"
+   }
+  },
+  "claim-share": {
+   "svg": {
+    "card": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 280\"><rect x=\"0\" y=\"0\" width=\"440\" height=\"280\" fill=\"#141922\" rx=\"14\"/><text x=\"20\" y=\"34\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"18\" fill=\"#ffffff\" font-weight=\"800\" letter-spacing=\"1\">COPYRIGHT CLAIM</text><text x=\"20\" y=\"58\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"14\" fill=\"#8a8f99\">Song, 0:42–1:10 · claimed by its owner</text><rect x=\"30\" y=\"78\" width=\"380\" height=\"34\" fill=\"#3a5a8c\" rx=\"4\"/><rect x=\"170\" y=\"78\" width=\"108\" height=\"34\" fill=\"#e0a33a\"/><text x=\"224.0\" y=\"100\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"13\" fill=\"#17171c\" font-weight=\"800\" text-anchor=\"middle\">claimed</text><text x=\"220\" y=\"150\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"13\" fill=\"#8a8f99\" text-anchor=\"middle\">advert money</text><rect x=\"70\" y=\"162\" width=\"150\" height=\"44\" fill=\"#4b9a4f\" rx=\"4\"/><rect x=\"222\" y=\"162\" width=\"148\" height=\"44\" fill=\"#e0a33a\" rx=\"4\"/><text x=\"145\" y=\"190\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"16\" fill=\"#ffffff\" font-weight=\"800\" text-anchor=\"middle\">you</text><text x=\"296\" y=\"190\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"16\" fill=\"#17171c\" font-weight=\"800\" text-anchor=\"middle\">publisher</text><text x=\"220\" y=\"238\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"15\" fill=\"#ffffff\" font-weight=\"700\" text-anchor=\"middle\">only a song you cover yourself</text><text x=\"220\" y=\"260\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"13\" fill=\"#8a8f99\" text-anchor=\"middle\">in the Partner Program · the split varies</text></svg>"
+   }
+  },
+  "claim-dispute": {
+   "svg": {
+    "card": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 280\"><rect x=\"0\" y=\"0\" width=\"440\" height=\"280\" fill=\"#141922\" rx=\"14\"/><text x=\"20\" y=\"34\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"18\" fill=\"#ffffff\" font-weight=\"800\" letter-spacing=\"1\">COPYRIGHT CLAIM</text><text x=\"20\" y=\"58\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"14\" fill=\"#8a8f99\">Song, 0:42–1:10 · claimed by its owner</text><rect x=\"30\" y=\"78\" width=\"380\" height=\"34\" fill=\"#3a5a8c\" rx=\"4\"/><rect x=\"170\" y=\"78\" width=\"108\" height=\"34\" fill=\"#e0a33a\"/><text x=\"224.0\" y=\"100\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"13\" fill=\"#17171c\" font-weight=\"800\" text-anchor=\"middle\">claimed</text><rect x=\"26\" y=\"142\" width=\"124\" height=\"84\" fill=\"#f6f1e7\" rx=\"4\"/><text x=\"88\" y=\"162\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"12\" fill=\"#17171c\" font-weight=\"800\" text-anchor=\"middle\">MY REASON</text><text x=\"36\" y=\"182\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"12\" fill=\"#17171c\">I hold the rights,</text><text x=\"36\" y=\"198\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"12\" fill=\"#17171c\">fair use, or a</text><text x=\"36\" y=\"214\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"12\" fill=\"#17171c\">wrong match</text><path d=\"M158 184 L186 184 M178 176 L188 184 L178 192\" fill=\"none\" stroke=\"#e0a33a\" stroke-width=\"3\" /><text x=\"200\" y=\"146\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"13\" fill=\"#ffffff\">owner agrees</text><text x=\"424\" y=\"146\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"13\" fill=\"#7fd08a\" font-weight=\"800\" text-anchor=\"end\">claim lifted</text><text x=\"200\" y=\"174\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"13\" fill=\"#ffffff\">30 days, no answer</text><text x=\"424\" y=\"174\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"13\" fill=\"#7fd08a\" font-weight=\"800\" text-anchor=\"end\">claim expires</text><text x=\"200\" y=\"202\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"13\" fill=\"#ffffff\">owner rejects it</text><text x=\"424\" y=\"202\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"13\" fill=\"#ffd23f\" font-weight=\"800\" text-anchor=\"end\">claim stays</text><text x=\"200\" y=\"230\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"13\" fill=\"#ffffff\">valid removal request</text><text x=\"424\" y=\"230\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"13\" fill=\"#ff8f80\" font-weight=\"800\" text-anchor=\"end\">strike</text></svg>"
+   }
+  }
+ }
+}

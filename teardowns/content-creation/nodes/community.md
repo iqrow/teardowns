@@ -21,6 +21,8 @@ at:
 links:
   - to: ideation
     rel: raises
+  - to: correction
+    rel: raises
 sources:
   - work: youtube-help-create-a-post
     page: Post types, mentions and scheduling

@@ -23,39 +23,53 @@ variants:
     items:
       - id: baked-lightmaps
         name: Baked lightmaps
-        plain: "Indirect lighting for contributing static objects is included during baking or precomputing."
+        plain: "Indirect lighting for contributing static objects is included during baking or precomputing. Choose it when lights and buildings stay put, since the work is done before play. It fails when the sun moves or walls break, and every edit needs a new bake."
         sources:
+          - work: robert-yang-the-level-design-book
+            url: https://book.leveldesignbook.com/process/lighting
+            page: "Static vs dynamic"
+            quote: "Static lighting is almost always better for framerate because the engine can \"bake\" lighting data like lightmaps and reflections -- but rebaking constantly gets annoying, and lighting data can consume a lot of memory."
           - work: unity-lightmapping
             page: "Static versus Dynamic"
             quote: "Unity will only consider objects that are marked as ‘Contribute GI’ during the baking/precomputing of the lighting."
       - id: light-probes
         name: Light probes
-        plain: "Baked samples in empty space that approximate indirect light on moving objects and LOD scenery."
+        plain: "Baked samples in empty space that approximate indirect light on moving objects and LOD scenery. Add them wherever things move through a baked scene. They do that job beside lightmaps, which still light the fixed walls and ground."
         sources:
+          - work: unity-light-probes
+            quote: "The primary use of light probes is to provide high quality lighting (including indirect bounced light) on moving objects in your scene."
           - work: unity-light-probes
             page: "Light Probes"
             quote: "At runtime, the indirect light that hits dynamic GameObjects is approximated using the values from the nearest Light Probes to that object."
       - id: real-time-gi
         name: Real-time GI
-        plain: "A runtime solution that updates indirect light as sources and geometry change."
+        plain: "A runtime solution that updates indirect light as sources and geometry change. Choose it when the sun, lamps or walls change during play and the target hardware is strong. A big change, such as switching off the sun, can still take seconds to settle."
         sources:
+          - work: epic-games-lumen-global-illumination
+            quote: "Lumen is Unreal Engine's fully dynamic global illumination and reflections system that is designed for next-generation consoles"
+          - work: epic-games-lumen-global-illumination
+            page: "Lumen Lighting Update Speed"
+            quote: "global lighting changes, like disabling the Sun, can take multiple seconds to propagate"
           - work: epic-games-lumen-global-illumination
             page: "Lumen Global Illumination"
             quote: "Lumen is Unreal Engine's fully dynamic global illumination and reflections system"
       - id: flat-ambient
         name: Flat ambient
-        plain: "A constant ambient-light term: one colour for all ambient light in the scene, useful for lifting overall brightness without adjusting individual lights."
+        plain: "A constant ambient-light term: one colour for all ambient light in the scene, useful for lifting overall brightness without adjusting individual lights. Choose it for a bright style without dark shadows, or when light is painted into the textures. It adds the same light in a cave as in the open."
         sources:
           - work: unity-ambient-light
             page: Lighting window, Environment Lighting
-            url: https://docs.unity3d.com/ru/2020.1/Manual/lighting-window.html
+            url: https://docs.unity3d.com/2020.1/Documentation/Manual/lighting-window.html
             quote: "Color: Use a flat color for all ambient light."
           - work: unity-ambient-light
             page: Ambient light
-            quote: "Ambient light, also known as diffuse environmental light, is light that is present all around the Scene and doesn’t come from any specific source object."
+            quote: "Ambient light, also known as diffuse environmental light, is light that is present all around the Scene"
           - work: unity-ambient-light
             page: Ambient light
-            quote: "Ambient light can also be useful if you need to increase the overall brightness of a scene without adjusting individual lights."
+            quote: "Ambient light … can also be useful if you need to increase the overall brightness of a scene without adjusting individual lights."
+          - work: unity-ambient-light
+            page: "Ambient light"
+            quote: "An example would be bright, cartoon-style rendering … where dark shadows may be undesirable or where lighting is perhaps hand-painted into textures."
 sources:
   - work: epic-games-lumen-global-illumination
     page: "Lumen Global Illumination"

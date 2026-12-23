@@ -7,7 +7,7 @@ does: Use that sentence to cut panels. Move the monthly staffing trend to a staf
 ask: Which real decision would become harder if this page disappeared?
 cues: [Shift handover, Assign next case]
 trouble: The brief names a department and a list of fields.
-children: [audience, triage, analysis, review, research, iteration]
+children: [audience, triage, analysis, review, research, iteration, metric-review]
 at: [-2.3, 1.9, 0.14]
 sources:
   - work: tableau-best-practices-for-effective-dashboards

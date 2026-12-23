@@ -9,7 +9,7 @@ aka:
   - animated graphics
 kind: part
 plain: "Motion graphics are graphics with movement: text and design elements set in motion."
-does: Turns a static design into a short piece of animation that entertains or informs.
+does: Puts information on screen in a short form that suits the video.
 ask: What is moving, why does it move, and what motion pattern would make this maker recognisable?
 cues:
   - "Text, shapes or logos entering, changing or leaving over footage"
@@ -76,12 +76,9 @@ variants:
             quote: "The Texturize effect gives a layer the appearance of having the texture of another layer."
       - id: style-screen-capture-callouts
         name: Screen capture with callouts
-        plain: A screen recording annotated with callouts and cursor effects, breaking a complex process into simple steps.
+        plain: A screen recording with callouts, annotations and cursor effects laid over it. Common in tutorials and walkthroughs.
         why: The defining feature is animated annotation used to explain a process, not the software or subject being demonstrated.
         sources:
-          - work: adobe-motion-graphics-definition
-            page: The advertising and social media age
-            quote: "Creative agencies began to employ talented designers to create short, animated (and often annotated) graphics to advertise their client’s products and services — often to break down complex processes into simple steps."
           - work: techsmith-camtasia-custom-cursor
             page: Custom cursor effects
             quote: "Add cinematic flair to your tutorials, walkthroughs, and explainer videos with custom cursor effects in Camtasia Editor."
@@ -92,10 +89,8 @@ variants:
             page: Cursor elevation effect
             quote: "Cursor elevation lets you lift your pointer above callouts, annotations, and effects, ensuring it never gets lost in the visuals."
 sources:
-  - work: adobe-motion-graphics-definition
-    page: What are motion graphics?
-    quote: "Motion graphics are essentially ‘graphics with movement’."
-  - work: adobe-motion-graphics-definition
-    page: What are motion graphics?
-    quote: "Motion graphics animation doesn’t mean a full-blown animated film, like a Disney film with defined characters, plot and narrative arc. Instead, it generally refers to shorter pieces of animation that entertain or impart information."
+  - work: studiobinder-what-is-motion-graphics
+    quote: "Motion graphics refers to animated graphic design. A motion graphics artist uses text, images, and animation to convey information in a concise way that complements the video style."
+  - work: wikipedia-motion-graphics
+    quote: "The term distinguishes static graphics from those with a transforming appearance over time, without over-specifying the form."
 ---

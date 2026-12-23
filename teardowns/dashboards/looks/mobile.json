@@ -55,6 +55,20 @@
           }
         ]
       }
+    },
+    "wall": {
+      "look": {
+        "parts": [
+          {"shape":"box","size":[8.3,4.8,0.2],"pos":[0,0.4,0],"color":"#29465b","radius":0.08,"slot":"case"},
+          {
+            "shape": "plane",
+            "slot": "screen",
+            "size": [8,4.5],
+            "pos": [0,0.4,0.12],
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 960 540\" font-family=\"Arial, sans-serif\"><rect x=\"0\" y=\"0\" width=\"960\" height=\"540\" rx=\"0\" fill=\"#142d44\"/><text x=\"50\" y=\"86\" font-size=\"52\" font-weight=\"700\" fill=\"#dce5e8\" text-anchor=\"start\">Overdue replies</text><text x=\"38\" y=\"350\" font-size=\"280\" font-weight=\"700\" fill=\"#f0a899\" text-anchor=\"start\">12</text><text x=\"430\" y=\"232\" font-size=\"46\" font-weight=\"500\" fill=\"#9eb2be\" text-anchor=\"start\">Longest wait</text><text x=\"430\" y=\"322\" font-size=\"92\" font-weight=\"700\" fill=\"#ffffff\" text-anchor=\"start\">58 min</text><text x=\"50\" y=\"470\" font-size=\"46\" font-weight=\"700\" fill=\"#ffffff\" text-anchor=\"start\">Email 7   Chat 3   Phone 2</text><text x=\"910\" y=\"470\" font-size=\"40\" font-weight=\"500\" fill=\"#9eb2be\" text-anchor=\"end\">Data at 09:42</text></svg>"
+          }
+        ]
+      }
     }
   }
 }

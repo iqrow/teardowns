@@ -6,12 +6,14 @@ aka:
   - production day
 kind: process
 plain: "Recording the takes: set the light, frame and sound, then record several
-  takes of each line, often read from a teleprompter."
+  takes of each line, often read from a teleprompter. An event that happens
+  once gives you no second take."
 does: Captures the raw material; problems here are expensive to fix later.
 ask: Do I have a clean take of every line, with clean sound?
 trouble: Footage with bad audio or a missing line, found while editing.
 children:
   - teleprompter
+  - coverage
   - footage
 at:
   - -0.141

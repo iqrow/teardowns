@@ -6,7 +6,7 @@ plain: The flows of food, production, money, research and culture that cities ma
 does: Turns land into capability. Most turn decisions are about where these flows go.
 ask: Where does each yield come from, and what is it competing to buy?
 cues: [Per-turn totals with + numbers in the top bar, A city screen with each tile's output]
-children: [yields, city-growth, tile-improvement, build-queue, strategic-resources, upkeep, snowball]
+children: [yields, city-growth, tile-improvement, build-queue, strategic-resources, upkeep, snowball, hurry-production, government]
 sources:
   - work: 2k-civ4-manual
     page: City Commerce

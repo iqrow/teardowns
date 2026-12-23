@@ -52,9 +52,29 @@ variants:
           - work: aseajournal-the-unseen-plane-crash-psychic-distance
             page: Gardner examples
             quote: "Snow. Under your collar, down inside your shoes, freezing and plugging up your miserable soul…"
+  - label: "Thought on the page"
+    items:
+      - id: thought-quoted
+        name: "Quoted thought"
+        plain: "The character’s own words, in the tense she would think them, often with “she thought”: “She thought, he’s lying!” The step from the narrator to the character is sudden."
+        sources:
+          - work: emma-darwin-free-indirect-style
+            quote: "She put down her coffee and thought, he's a bastard! He's obviously lying!"
+          - work: emma-darwin-free-indirect-style
+            flag: "said of free indirect style, in contrast with quoted thought"
+            quote: "there's no abrupt jump from narrator' consciousness to Emily's consciousness; instead there's a slide"
+      - id: thought-free-indirect
+        name: "Free indirect style"
+        plain: "The narration keeps its own tense and person and takes on the character’s voice: “He was obviously lying.” Choose it to slide into a mind without “she thought”. It has less room to work when the book is in the present tense."
+        sources:
+          - work: emma-darwin-free-indirect-style
+            quote: "the clue is that the tenses fit with the normal narrative tense, but the voice is the character's"
+          - work: emma-darwin-free-indirect-style
+            quote: "once we're in free indirect style, we lose the need for a \"she ... thought\""
+          - work: emma-darwin-free-indirect-style
+            quote: "notice, also, how much less scope there is to work this way if your narrative is already in present tense"
 sources:
   - work: aseajournal-the-unseen-plane-crash-psychic-distance
     page: Gardner definition
     quote: "By psychic distance we mean the distance the reader feels between himself and the events in the story."
-deeper: "Free indirect style: third-person narration that slips into the character’s own words."
 ---

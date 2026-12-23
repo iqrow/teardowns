@@ -13,21 +13,30 @@ variants:
     items:
       - id: poolish
         name: Poolish
-        plain: A liquid preferment made with equal weights of flour and water and a small amount of yeast.
+        plain: "A liquid preferment made with equal weights of flour and water and a small amount of yeast. Choose it when the dough must stretch easily, as for baguettes."
         sources:
           - work: king-arthur-baking-preferment
             page: "Preferment"
             quote: "It is by definition made with equal weights of flour and water (that is, it is 100% hydration), and a small portion of yeast."
+          - work: martin-philip-baking-with-preferments
+            page: "Baking with preferments"
+            quote: "poolish can make baguette doughs easier to handle – the preferment boosts extensibility (the ability for dough to stretch)"
       - id: biga
         name: Biga
-        plain: A stiff yeasted preferment.
+        plain: "An Italian yeasted preferment without salt, usually stiff. Choose it for ciabatta and other Italian breads and for its aroma. It has to be mixed for the purpose, unlike old dough."
         sources:
           - work: martin-philip-baking-with-preferments
             page: "Baking with preferments"
             quote: "Stiff Yeasted - Biga - Pâte Fermentée … The stiff yeasted preferment (bottom right of the table) perfumes the finished loaf with floral, aromatic qualities that are unrivaled."
+          - work: martin-philip-baking-with-preferments
+            page: "Baking with preferments"
+            quote: "perfumes the finished loaf with floral, aromatic qualities that are unrivaled. If Ciabatta is made with anything other than a biga, I can always smell the change."
+          - work: king-arthur-baking-preferment
+            page: "Preferment"
+            quote: "the biga, lacking salt, is made as a separate step in production"
       - id: pate-fermentee
         name: Pâte fermentée
-        plain: A piece of finished, salted dough saved and added to the next batch.
+        plain: "A piece of finished, salted dough saved and added to the next batch. It suits someone who bakes most days: old dough does not keep for a week as a sourdough does."
         why: It counts by being complete dough with salt.
         sources:
           - work: king-arthur-baking-preferment
@@ -36,6 +45,9 @@ variants:
           - work: king-arthur-baking-preferment
             page: "Preferment"
             quote: "If one were to mix a batch of French bread, and once mixed a portion were removed, and added in to a new batch of dough being mixed the next day, the portion that was removed would be the pâte fermentée."
+          - work: king-arthur-baking-preferment
+            page: "Preferment"
+            quote: "We could not, for example, go on vacation for a week and come back to a healthy pâte fermentée, whereas we could leave our sourdough or levain culture for a week or more"
       - id: sponge
         name: Sponge
         plain: A liquid yeasted preferment.

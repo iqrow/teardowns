@@ -6,7 +6,7 @@ plain: "Write the first draft, then rewrite it rather than polishing each page."
 does: Produces the raw material; you cannot revise a blank page.
 ask: Am I writing forward, or rewriting chapter one again?
 trouble: Stopping to edit each page and never reaching the end.
-children: [first-draft, daily-word-target]
+children: [first-draft, daily-word-target, stalled-draft]
 at: [0.25, 0.3657, -0.1546]
 sources:
   - work: anne-lamott-bird-by-bird

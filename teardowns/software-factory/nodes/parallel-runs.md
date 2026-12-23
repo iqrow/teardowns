@@ -8,7 +8,7 @@ aka:
   - shared context
   - coordinator and subagents
 kind: concept
-plain: Several runs work at once, each in its own worktree or runner, so they do not fight over files, ports or build output. A coordinator run can split a job, hand the parts to subagents and write no code itself. Each subagent works in its own context window and reports back one result. Teams can share a plan while each worker keeps its own conversation. Cursor Projects links each task to its owner, active agents and pull request. Watch the review queue as more workers start opening changes.
+plain: Several runs work at once, each in its own worktree or runner, so they do not fight over files. A worktree keeps only files apart. Runs on one machine still share its ports, so two runs that need the same port need separate runners. A coordinator run can split a job, hand the parts to subagents and write no code itself. Each subagent works in its own context window and reports back one result. Teams can share a plan while each worker keeps its own conversation. Cursor Projects links each task to its owner, active agents and pull request. Split only work that touches different code. In one preprint, about one in five sampled pairs of open pull requests from the same agent product conflicted when the authors replayed the merge. Watch the review queue as more workers start opening changes.
 does: Multiplies how much work the factory attempts at once, while each attempt stays isolated.
 ask: Does each run get its own worktree or runner, and who will review everything they produce?
 cues:
@@ -20,6 +20,7 @@ links:
   - {to: work-claim, rel: see also}
   - {to: review-queue, rel: raises}
   - {to: concurrency-limit, rel: controls}
+  - {to: merge-queue, rel: see also}
 pattern: pattern-kitchen-brigade
 sources:
   - work: cursor-projects-multiplayer
@@ -72,4 +73,10 @@ sources:
   - work: aws-scaling-agentic-coding
     page: Scaling agentic coding past the human bottleneck
     quote: "each agent you add makes one review queue longer."
+  - work: xu-agent-merge-conflicts
+    page: "Abstract"
+    quote: "the percentage of textual conflict encountered was significantly higher for cross-agent pairs compared to intra-agent pairs: 41.7% vs. 19.8%"
+  - work: adam-tornhill-merge-conflicts
+    page: "The secret to parallelizing work"
+    quote: "to be effectively parallelizable, those tasks typically have to be independent at the level of the problem domain"
 ---

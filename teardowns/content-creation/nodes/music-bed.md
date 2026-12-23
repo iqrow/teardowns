@@ -23,6 +23,9 @@ at:
   - 0.22
   - 0.2
   - -0.338
+links:
+  - {to: rights-clearance, rel: see also}
+  - {to: copyright-claim, rel: see also}
 sources:
   - work: adobe-audition-auto-ducking
     page: Auto-Ducking under dialogue
