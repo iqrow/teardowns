@@ -63,12 +63,12 @@ variants:
             quote: There’s no explanation or instruction needed because the position and motion of the input device correlates exactly to the position and motion of the thing being controlled in the game.
       - id: feel-response
         name: How the game answers
-        plain: "How a press becomes movement: speed that builds, or a longer press that jumps higher. Look here when movement feels stiff or sluggish: slow build-up makes controls lag."
+        plain: "How a press becomes movement: speed that builds, or a longer press that jumps higher. Look here when movement feels stiff, because speed is only on or off, or sluggish, because it builds too slowly."
         sources:
           - work: steve-swink-game-feel-the-secret-ingredient
             page: 2. Response
             quote: Mario sped up gradually from rest to his maximum speed, and slowed gradually back down again … The result of all these kinds of nuanced reactions to input was a highly fluid motion
-            flag: stiff and sluggish are an inference
+            flag: stiff, sluggish and their causes are an inference
       - id: feel-context
         name: The space around it
         plain: "How far apart things stand for the speed the character moves. Look here when moving feels clumsy, because things are packed too close, or dull, because they are too far apart."
@@ -101,7 +101,8 @@ variants:
         sources:
           - work: steve-swink-game-feel-the-secret-ingredient
             page: 6. Rules
-            quote: You need to build in some longer period goals to find out whether or not this motion you’ve created has depth.
+            quote: 'Race from point A to point B, scale this tall mountain, rescue five wayward puppies. These kinds of higher order goals define game feel at a different level: sustainability.'
+            flag: when to look here is an inference
 sources:
   - work: steve-swink-game-feel-the-secret-ingredient
     quote: It’s mostly subconscious, a combination of sights, sounds, and instant response to action.

@@ -30,7 +30,7 @@ variants:
             quote: Fan introduced players to money by dropping a coin on the field with a giant arrow over it.
       - id: teach-safe-then-harder
         name: Safe place first, then harder
-        plain: "Hand over the new tool where nothing can go wrong, ask for a simple use, then mix it with older challenges. Choose it for a skill that later levels build on."
+        plain: "Hand over the new tool where nothing can go wrong, ask for a simple use, then set a harder challenge that mixes it with what the player already does. Choose it for a skill that later levels build on."
         sources:
           - work: ian-schreiber-level-7-advancement-progression-and
             quote: give the player some new weapon or tool or toy in a safe area where they can just play around with it, then introduce them immediately to a relatively easy area where they are given a series of simple challenges … and then you give them a harder challenge where they have to integrate the new toy into their existing play style

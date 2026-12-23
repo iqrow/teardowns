@@ -8,7 +8,7 @@ ask: "Does chance act before the player decides or after, and how long do they h
 cues:
   - Dice, a shuffled deck or a hit percentage on screen
   - A map or a row of cards that differs every game
-range: "From no chance at all, as in chess, to nothing but chance, as in snakes and ladders. More chance does not always mean less skill: each hand of poker is highly random, and skill still decides over many hands. Early luck feels fairer than late luck."
+range: "From no chance at all, as in chess, to nothing but chance, as in snakes and ladders. More chance does not always mean less skill: each hand of poker is highly random, yet we still think of it as a game of skill. Early luck feels fairer than late luck."
 trouble: "A player makes the best choice, loses to one roll and feels cheated. Or there is so much noise that nobody can tell what worked."
 links:
   - {to: choice-risk-stakes, rel: controls}
@@ -64,10 +64,11 @@ variants:
             quote: The Random Generator generates a sequence of all seven tetrominoes (I, J, L, O, S, T, Z) in a random order, as if the pieces were drawn from a bag.
       - id: draw-adjusted
         name: Odds that bend after failure (pity timer)
-        plain: "Each failure raises the chance of success next time, so long losing streaks become rare. They must end only if the chance reaches 100%. Choose it when a long run of bad luck would spoil the game. Some designers object, because it teaches players a false idea of chance."
+        plain: "Each failure raises the chance of success next time, so long losing streaks become rare. A streak is certain to end only if the chance climbs to 100%. Choose it when a long run of bad luck would spoil the game. Some designers object, because it teaches players a false idea of chance."
         sources:
           - work: ian-schreiber-level-5-probability-and-randomness
             quote: If the player gets a failure, we can make the next failure less likely, cumulatively; this makes long streaks of losses unlikely, and super-long streaks impossible.
+            flag: the 100% condition is our arithmetic
           - work: ian-schreiber-level-5-probability-and-randomness
             page: A Question of Professional Ethics
             quote: If we bend the rules of probability in our games to reinforce players’ flawed understanding of how probability works, are we not doing a disservice to our players?

@@ -19,7 +19,7 @@ variants:
     items:
       - id: choice-visible-fact
         name: Explicit
-        plain: "Show the fact directly, such as ammunition, legal moves or the odds of a hit. Choose it when a loss should feel like the player's own fault, or when people judge the fact badly on their own. Too many markers at once cannot be read, so show who is doing what. Slay the Spire began with hidden enemy moves and changed to showing them, because hiding them sat badly with losing the whole run."
+        plain: "Show the fact directly, such as ammunition, legal moves or the odds of a hit. Choose it when a loss should feel like the player's own fault, or when people judge the fact badly on their own. A map full of markers can confuse a new player, so show who is doing what. Slay the Spire began with hidden enemy moves and changed to showing them, because hiding them sat badly with losing the whole run."
         sources:
           - work: daniel-cook-building-tight-game-systems-of-cause
             page: "Hidden information: visible sequences and Triple Town movement opportunities"
@@ -30,7 +30,7 @@ variants:
           - work: game-developer-road-to-the-igf-into-the-breach
             quote: We wanted to make something where every death felt like your own fault. This lead us to use of telegraphed enemy attacks as a core mechanic.
           - work: game-developer-into-the-breach-ui-design
-            quote: it was very clear, as soon as we handed it to someone else, that we needed to make it very clear who was doing what
+            quote: You could just see all these damage indicators all over the map … it was very clear, as soon as we handed it to someone else, that we needed to make it very clear who was doing what
           - work: soren-johnson-playing-the-odds
             page: Showing the Odds
             quote: Because humans have such a hard time estimating probability accurately, helping them make a smart decision can improve the experience immensely.

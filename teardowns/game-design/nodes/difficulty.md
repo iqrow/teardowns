@@ -68,7 +68,7 @@ variants:
             quote: I think it's a great idea for simple, abstract casual games like the aforementioned Astrosmash, but the more heterogeneous a game's challenges are, the more difficult it is to create a DDA system that covers them all.
             flag: one designer's opinion; larger action games have shipped it
           - work: wikipedia-dynamic-game-difficulty-balancing
-            quote: This system grades the player's performance on a number scale from 1 to 10 and adjusts both enemy behavior/attacks used and enemy damage/resistance based on the player's performance … The selected difficulty levels lock players at a certain number
+            quote: "This system grades the player's performance on a number scale from 1 to 10 and adjusts both enemy behavior/attacks used and enemy damage/resistance based on the player's performance … on Normal difficulty, one starts at Grade 4, can move down to Grade 2 if doing poorly, or up to Grade 7 if doing well"
           - work: ernest-adams-difficulty-modes-and-dynamic
             quote: Players can learn to exploit DDA by pretending to be worse than they are.
           - work: ernest-adams-difficulty-modes-and-dynamic

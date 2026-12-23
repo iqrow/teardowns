@@ -54,7 +54,8 @@ variants:
           - work: game-developer-reimagining-failure-into-the-breach
             quote: So when a mech is destroyed its pilot dies, taking with them their bonuses, but the mech will return for the next battle with an AI pilot which can’t earn XP. … you’ll likely be able to buy or find a new pilot anyway.
           - work: wikipedia-permadeath
-            quote: to minimize the risk to characters which they have bonded with
+            quote: When their actions have repercussions, they must make more strategic and tactical decisions.
+            flag: when to choose it is an inference
       - id: failure-takes-run
         name: The whole run
         plain: "The player starts again from the beginning, often called permadeath too. Choose it when every run plays differently, so a new start brings new choices. It fits badly with a fixed story, and games with strong stories often avoid it. Hades gets round that by moving its story on after each death. In Slay the Spire, failed runs still earn points towards new cards."
