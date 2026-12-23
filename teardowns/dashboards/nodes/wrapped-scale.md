@@ -11,6 +11,10 @@ at: [2.53, -1.4, 0.075]
 links:
   - {to: bars, rel: see also}
 sources:
-  - work: jason-forrest-exploring-the-craft-and-design-of
-    quote: Du Bois uses a “snake” to wrap the largest bar
+  - work: karduni-et-al-du-bois-wrapped-bar-chart
+    page: p. 1
+    quote: "His work for the 1900 Exposition Universelle in Paris … he introduced an innovative solution to his bar charts: to wrap the tallest bars around themselves"
+  - work: karduni-et-al-du-bois-wrapped-bar-chart
+    page: p. 2
+    quote: the Du Bois wrapped bar chart wraps disproportionately large bars so that small values are discernible
 ---

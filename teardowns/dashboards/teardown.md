@@ -5,19 +5,19 @@ root: dashboard
 assembly:
   - title: Choose one decision
     text: Start with a real shift handover. Write who needs to decide what and when. For an existing page, ask a user to show the last decision they made with it. Move panels that served another task to a separate view.
-    adds: [audience, triage, analysis, review]
+    adds: [audience, triage, analysis, review, metric-review]
     makes: decision
   - title: Define the headline
-    text: Write down the unit, inclusion rule, period, source and comparison. Recalculate one result by hand. Try a case exactly at the deadline and one still waiting.
-    adds: [rate, baseline, period, segment, source, freshness]
+    text: Write down the unit, inclusion rule, period, source and comparison. Recalculate one result by hand. Try a case exactly at the deadline and one still waiting. Come back a week later and see whether yesterday’s figure has moved.
+    adds: [rate, baseline, period, segment, source, freshness, reporting-lag, percentile, small-numbers]
     makes: metrics
   - title: Sketch the reading path
     text: Draw the first screen in grey. Place the decision first, its evidence close by and the affected cases below. Fold the sketch to phone width and keep the task intact.
     adds: [order, grouping, density, mobile]
     makes: layout
   - title: Choose the evidence
-    text: Write the question above each mark. Match a rank to bars, a change to a time series and a lookup to a table. Give the marks units and label missing observations.
-    adds: [bars, line, table, labels, annotation]
+    text: Write the question above each mark. Match a rank to bars, a change to a time series and a lookup to a table. Check that a change is bigger than the usual swings before you point at it. Give the marks units and label missing observations.
+    adds: [bars, line, table, labels, annotation, control-chart, headline-tile, map]
     makes: charts
   - title: Set the state rules
     text: For each status write its trigger, words, symbol, owner and response. Remove colour and check whether the response is still clear. Decide what justifies interrupting someone.

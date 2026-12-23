@@ -10,5 +10,4 @@ trouble: You need names, subplots or “and then” to explain the book.
 at: [-0.26, 0.169, 0.012]
 sources:
   - {work: randy-ingermanson-the-snowflake-method-for, page: Step 1, quote: "Step 1) Take an hour and write a one-sentence summary of your novel."}
-deeper: "Pitches and query letters: where the logline becomes the first lines an agent reads."
 ---

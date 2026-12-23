@@ -7,6 +7,7 @@ does: Uses the loaf's crumb and crust as evidence for the next controlled bake.
 ask: What does this loaf say about fermentation, and which one variable should change next time?
 cues: ["A built loaf is compared with its crumb and crust", "A bake log records one changed variable for the next cycle"]
 at: [-1.35, 0.3, 0]
+children: [bread-faults]
 pattern: pattern-build-test-learn
 loop:
   type: balancing

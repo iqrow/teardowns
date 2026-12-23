@@ -10,6 +10,7 @@ at: [1, 1.44, 0.09]
 links:
   - {to: refresh, rel: see also}
   - {to: failure, rel: see also}
+  - {to: reporting-lag, rel: see also}
 pattern: context
 sources:
   - work: bach-et-al-dashboard-design-patterns

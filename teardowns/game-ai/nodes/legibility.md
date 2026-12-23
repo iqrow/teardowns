@@ -14,6 +14,6 @@ sources:
     page: "p. 11, Making the AI Intelligible"
     quote: "Making the AI Intelligible: Discarded: Hidden States; Inform the Player: Language, Posture, Gesture; Focus of Attention"
   - work: dill-what-is-game-ai
-    page: "p. 1"
+    page: "p. 4"
     quote: "We use the term game AI to describe AI, which is focused on creating the appearance of intelligence, and on creating a particular experience for the viewer"
 ---
