@@ -15,6 +15,7 @@ trouble: Memes date quickly, and a meme that many channels use earns a laugh wit
 links:
   - {to: "pattern-interrupt", rel: "raises"}
   - {to: "distinctiveness", rel: "see also"}
+  - {to: "rights-clearance", rel: "see also"}
 sources:
   - work: air-media-tech-editing-tricks-funny-videos
     page: "4. Visual Gags and Jump Scares"

@@ -18,6 +18,7 @@ trouble: "Retention slides steadily: points follow each other with no question
   pulling the viewer on."
 children:
   - script
+  - research
   - but-therefore
   - foil
   - open-loop
