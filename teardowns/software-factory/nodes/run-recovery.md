@@ -29,7 +29,7 @@ variants:
     items:
       - id: recover-retry
         name: "Retry the step"
-        plain: "The orchestrator runs the failed step again. A workflow engine can retry one step by itself. A simple retry may run the whole prompt again. Choose it for a short outside fault, such as a model provider that stops answering. If the step already pushed or sent something, first make sure a repeat does no harm."
+        plain: "The orchestrator runs the failed step again. A workflow engine can retry just that step. A simple retry may run the whole prompt again. Choose it for a short outside fault, such as a model provider that stops answering. If the step already pushed or sent something, first make sure a repeat does no harm."
         sources:
           - work: cursor-cloud-agent-lessons
             page: "Long-running agents need durable execution"

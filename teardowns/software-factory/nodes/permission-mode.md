@@ -84,7 +84,7 @@ variants:
             quote: "auto | Everything, with background safety checks | Long tasks, reducing prompt fatigue"
           - work: claude-code-permission-modes
             page: "Common setups"
-            quote: "a sandbox or container adds defense in depth"
+            quote: "None; a sandbox or container adds defense in depth"
       - id: mode-full-auto
         name: "Full-auto"
         plain: "Nothing asks. Choose it for unattended runs inside a sandbox. Stripe runs its agents this way because a mistake stays inside one throwaway machine. It is wrong on a machine that holds your own credentials."

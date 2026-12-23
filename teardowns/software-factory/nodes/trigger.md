@@ -110,7 +110,7 @@ variants:
             quote: "Permission to trigger a workflow is neither human approval through a protected environment nor proof that a comment, dispatch payload, or selected PR revision is safe."
           - work: claude-code-action-security
             page: "Access Control"
-            quote: "This is a significant security risk and should only be used for workflows with extremely limited permissions"
+            quote: "parameter allows bypassing the write permission requirement. … This is a significant security risk and should only be used for workflows with extremely limited permissions"
       - id: start-maintainer-label
         name: "A maintainer’s label"
         plain: "Anyone may file the ticket, and it waits until a maintainer labels or assigns it. Choose it for a public repository that takes requests from strangers. It protects you only if the maintainer reads the ticket first, because the agent will read all of it."

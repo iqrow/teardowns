@@ -11,7 +11,7 @@ cues:
   - Green or red check dots on a pull request
   - A check name, command, duration, and artifact on a run page
   - A required status check blocking the merge control
-trouble: "A flaky check fails at random and can block a good change. One team barely notices, but it slows a large-scale change badly. Google’s tooling for such changes ignores tests that were recently flaky."
+trouble: "A flaky check fails at random and can block a good change. It has little effect on one team, but it can slow a large-scale change badly. Google’s tooling for such changes ignores tests that were recently flaky."
 at: [-0.58, 0.9, 0.12]
 pattern: pattern-defense-in-depth
 links:
