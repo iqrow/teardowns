@@ -8,24 +8,24 @@ assembly:
     adds: [sensing, memory, blackboard, terrain-analysis, information-access]
     makes: knowledge
   - title: Lay the paths
-    text: Build a navigation graph of the map, find routes with A*, price routes by distance, terrain and danger, and steer single units and groups along them.
-    adds: [navigation-graph, pathfinding, path-cost, steering, group-movement]
+    text: Build a navigation graph of the map, find routes with A*, price routes by distance, terrain and danger, and steer single units and groups along them. Decide what an agent does when its way is blocked.
+    adds: [navigation-graph, pathfinding, path-cost, steering, group-movement, blocked-paths]
     makes: movement
   - title: Plan against hidden orders
     text: "Where both sides order at once, list a few whole plans for each side, predict the opponent's likely orders, score every pairing in a payoff table, and search for a mix of plans the opponent cannot easily exploit. Keep the mix close to human play where people must read it, then roll for this turn's plan."
     adds: [candidate-orders, order-prediction, payoff-matrix, equilibrium-search, mixed-strategy, prediction-layers, human-regularisation]
     makes: simultaneous-moves
   - title: Choose how it decides
-    text: Pick a decision architecture, write the scores and curves it chooses with, and give search a fast copy of the rules to try orders on. Then set how often it decides again, how long it sticks with a choice, how much chance it uses, how far it looks ahead and how much time it may spend, and add the simultaneous-move planner where both sides order at once.
-    adds: [evaluation-function, forward-model, transposition-table, response-curves, decision-frequency, commitment, randomness, planning-horizon, ai-budget, simultaneous-moves]
+    text: Pick a decision architecture, write the scores and curves it chooses with, and give search a fast copy of the rules to try orders on. Then set how often it decides again, how long it sticks with a choice, what it does after an interruption, how much chance it uses, how far it looks ahead and how much time it may spend, and add the simultaneous-move planner where both sides order at once.
+    adds: [evaluation-function, forward-model, transposition-table, response-curves, decision-frequency, commitment, randomness, planning-horizon, ai-budget, simultaneous-moves, interruptions]
     makes: decision-core
   - title: Fight the battles
-    text: Map where each side is strong, score places to stand, choose targets, give squads roles, and set when they pull back.
-    adds: [influence-map, position-evaluation, target-selection, squad-coordination, retreat]
+    text: Map where each side is strong, score places to stand, choose targets, give squads roles, set how they aim and how many may attack at once, and set when they pull back.
+    adds: [influence-map, position-evaluation, target-selection, squad-coordination, retreat, attack-slots, aiming]
     makes: tactical-layer
   - title: Plan the war
-    text: Choose goals and an opening, split income between economy and army, build an army that counters what scouts have seen, judge each threat, and pick the moment to attack.
-    adds: [goal-selection, build-order, resource-allocation, army-composition, scouting, threat-assessment, attack-timing]
+    text: Choose goals and an opening, split income between economy and army, build an army that counters what scouts have seen, judge each threat, pick the moment to attack, and settle how the AI plays when it is far ahead or far behind.
+    adds: [goal-selection, build-order, resource-allocation, army-composition, scouting, threat-assessment, attack-timing, score-state]
     makes: strategic-layer
   - title: Give it a character
     text: Write styles of play, bias the shared decision code toward each one, and vary the strategy from match to match so the player can plan against it but not script a win.

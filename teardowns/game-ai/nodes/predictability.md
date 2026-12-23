@@ -12,7 +12,7 @@ links:
   - {to: prediction-layers, rel: see also}
 sources:
   - work: dill-what-is-game-ai
-    page: "p. 4"
+    page: "p. 6"
     quote: "For many games, we want to add a certain amount of randomness to our characters, so that they won't be predictable (and quite possible exploitable) by the player."
   - work: 2k-civ4-manual
     page: "Leaders"
