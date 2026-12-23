@@ -12,16 +12,16 @@ assembly:
     adds: [settler, city-site, territory, border-growth-trigger, expansion-brake, tall-vs-wide, empire-size-loop]
     makes: expansion
   - title: Wire the economy
-    text: Give tiles yields, let cities grow and build, add improvements, scarce resources and upkeep, and check how fast the snowball rolls.
-    adds: [yields, city-growth, tile-improvement, build-queue, strategic-resources, upkeep, snowball]
+    text: Give tiles yields, let cities grow and build, add improvements, scarce resources and upkeep. Price a way to hurry production and a way to change government. Then check how fast the snowball rolls.
+    adds: [yields, city-growth, tile-improvement, build-queue, strategic-resources, upkeep, snowball, hurry-production, government]
     makes: economy
   - title: Draw the tech tree
     text: Lay out technologies in eras, attach unlocks, set costs and choose how research is offered.
     adds: [tech-cost, research-model, eras, unlocks, beeline]
     makes: tech-tree
   - title: Add war
-    text: Define units, the combat model and its preview, then movement, supply and war weariness.
-    adds: [units, combat-model, combat-odds, supply, war-weariness]
+    text: Define units, the combat model and its preview, then movement, supply and war weariness. Decide what a winner can do with a captured city, and check when each attack beats its defence.
+    adds: [units, combat-model, combat-odds, supply, war-weariness, war-timing, captured-city]
     makes: military
   - title: Build an AI opponent
     text: Give each AI leader a personality, then set the bonuses each difficulty level adds.
@@ -32,8 +32,8 @@ assembly:
     adds: [relation-modifiers, deal-table, diplomatic-messaging, message-audience, negotiation-window, agreement-enforcement, strategy-grounded-dialogue, conversation-memory, message-attention, communication-controls]
     makes: diplomacy
   - title: Seat the rivals
-    text: Put AI and human rivals on the map with diplomacy between them.
-    adds: [ai-opponent, diplomacy]
+    text: Put AI and human rivals on the map with diplomacy between them. Decide who plays an empire whose player is away.
+    adds: [ai-opponent, diplomacy, absent-players]
     makes: rivals
   - title: Make factions differ
     text: Give each faction traits, then hunt for dominant strategies and read the win rates.
@@ -44,16 +44,16 @@ assembly:
     adds: [overlapping-goals]
     makes: one-more-turn
   - title: Shape the turn
-    text: Fill each turn with interesting decisions, choose the turn order, add events and cut the busywork.
-    adds: [interesting-decisions, turn-order, micromanagement, events, one-more-turn]
+    text: Fill each turn with interesting decisions, choose the turn order and a rule for double moves, add events and cut the busywork.
+    adds: [interesting-decisions, turn-order, double-moves, micromanagement, events, one-more-turn]
     makes: turn
   - title: Show the empire
     text: Add notifications, tooltips, an overview screen and map overlays.
     adds: [notifications, tooltips, empire-overview, map-overlays]
     makes: interface
   - title: Close the game
-    text: "Set the victory conditions, then test the last third: catch-up rules, a crisis, and the game's length."
-    adds: [victory-conditions, late-game, catch-up, endgame-crisis, game-length]
+    text: "Set the victory conditions, then test the last third: catch-up rules, kingmaking, a crisis, the game's length, and a way to stop once the result is clear."
+    adds: [victory-conditions, late-game, catch-up, kingmaking, endgame-crisis, game-length, conceding]
     makes: victory
   - title: Play the whole game
     text: Explore, expand, exploit and exterminate, turn by turn, until one empire wins.
