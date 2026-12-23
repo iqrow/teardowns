@@ -8,12 +8,12 @@ assembly:
     adds: [logline, dramatic-question, stakes, promise-payoff]
     makes: premise
   - title: Plan the story
-    text: Grow the premise into people, a place and a chain of events. Put the scenes on cards and arrange them, as much or as little as suits you.
-    adds: [premise, characters, setting, plot-structure, planning]
+    text: Grow the premise into people, a place and a chain of events. Put the scenes on cards and arrange them, as much or as little as suits you. Decide the order you will tell it in, how it ends, and whether it is one book or several, or leave these open if you discover the story as you write.
+    adds: [premise, characters, setting, plot-structure, narrative-order, ending, series, planning]
     makes: outline
   - title: Draft
-    text: Choose who tells the story and how close we stand, then write it through to the end at a steady daily pace. Do not stop to polish.
-    adds: [outline, narration, prose, drafting, daily-word-target]
+    text: Choose who tells the story and how close we stand, then write it through to the end at a steady daily pace. Do not stop to polish. If the draft stalls, find where it last worked.
+    adds: [outline, narration, prose, drafting, daily-word-target, stalled-draft]
     makes: first-draft
   - title: Revise
     text: Read the draft as a reader, test it on beta readers, find the theme you actually wrote, and cut it to length. Repeat until the big problems are gone.
@@ -24,8 +24,8 @@ assembly:
     adds: [revised-draft, editing-levels]
     makes: final-manuscript
   - title: Publish
-    text: Choose a path to readers. The manuscript becomes a paperback, a hardback, an e-book or an audiobook.
-    adds: [final-manuscript, publishing-path]
+    text: Choose a path to readers. For a large traditional publisher, query agents and read what their answers tell you. Smaller presses rarely need an agent. The manuscript becomes a paperback, a hardback, an e-book or an audiobook.
+    adds: [final-manuscript, publishing-path, querying]
     makes: novel
 ---
 

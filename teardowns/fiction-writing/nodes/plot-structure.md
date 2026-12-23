@@ -9,7 +9,7 @@ cues:
   - "Why links between events rather than only and then"
   - "Tension building toward the climax"
 trouble: "A saggy middle: events follow “and then” instead of “therefore” or “but”."
-children: [mice-threads, turning-points, try-fail-loop, story-shape, scenes, structure-models, subplots, causality]
+children: [mice-threads, turning-points, try-fail-loop, story-shape, scenes, chapters, structure-models, narrative-order, subplots, causality, ending, series]
 at: [0.459, -0.1, 0.1854]
 links:
   - {to: reverse-outline, rel: measured by}

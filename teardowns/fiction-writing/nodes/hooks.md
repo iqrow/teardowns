@@ -9,7 +9,7 @@ cues:
   - "A first line making a promise"
   - "A chapter ending that satisfies without satiating"
   - "A gap between chapters that pulls to the next page"
-trouble: Chapters end at natural rest points, so readers rest.
+trouble: Chapters end at natural rest points and promise nothing more, so readers rest.
 at: [0.2553, -0.267, 0.2247]
 links:
   - {to: dramatic-question, rel: see also}
