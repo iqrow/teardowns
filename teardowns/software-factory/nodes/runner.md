@@ -18,20 +18,27 @@ variants:
     items:
       - id: ci-runner
         name: CI runner
-        plain: A hosted CI service runs each job on a fresh instance of a runner image.
+        plain: "A hosted CI service runs each job on a fresh instance of a runner image. Choose it when repository events start the work and a job fits the time limit, which is six hours on GitHub’s hosted runners."
         why: The CI provider hosts the worker and starts a new one for every job.
         sources:
           - work: github-actions-runner
             page: Choosing GitHub-hosted runners
             quote: "If you use a GitHub-hosted runner, each job runs in a fresh instance of a runner image specified by `runs-on`."
+          - work: github-actions-limits
+            page: "Existing system limits"
+            quote: "Each job in a workflow can run for up to 6 hours of execution time."
+            flag: "When to choose it is an inference."
       - id: microvm-sandbox-api
         name: MicroVM sandbox API
-        plain: An API creates a strong isolation boundary for code, then destroys or pauses the sandbox by policy.
+        plain: "An API creates a strong isolation boundary for code, then destroys or pauses the sandbox by policy. Choose it to run code you do not trust. The wall around the machine is only half the job: you still decide which sites and credentials it may use."
         why: The service exposes a sandbox boundary as an API call.
         sources:
           - work: e2b-security
             page: Isolation and tenancy
             quote: "Every E2B sandbox runs in its own Firecracker microVM with its own kernel. Isolation is at the hypervisor boundary, not the container or process boundary"
+          - work: vercel-sandbox
+            page: "Vercel Sandbox"
+            quote: "Before running untrusted code, decide which network destinations and managed credentials the task needs."
       - id: bundled-agent-platform
         name: Bundled agent platform
         plain: The agent service provisions a Linux workspace, runs the task, and returns its artifacts through one product surface.
@@ -42,15 +49,22 @@ variants:
             quote: "An OpenAI-hosted sandbox gives your agent a Linux workspace with Python, Node.js, and command-line tools. OpenAI provisions and connects it; your application supplies the task and retrieves the results."
       - id: bring-your-own-worker
         name: Bring-your-own worker
-        plain: You register a machine you operate as a self-hosted runner and choose its labels, image, and cleanup.
+        plain: "You register a machine you operate as a self-hosted runner and choose its labels, image, and cleanup. Choose it when the checks need hardware or software that hosted runners do not offer. Avoid it for a public repository, where anyone can open a pull request that takes over the machine."
         why: The operator supplies the host while the orchestrator still assigns jobs.
         sources:
           - work: github-self-hosted-runners
             page: Requirements for self-hosted runner machines
             quote: "You can use a machine as a self-hosted runner as long as it meets these requirements"
+          - work: github-actions-secure-use
+            page: "Hardening for self-hosted runners"
+            quote: "self-hosted runners should almost never be used for public repositories on GitHub, because any user can open pull requests against the repository and compromise the environment"
+          - work: github-self-hosted-runners
+            page: "Self-hosted runners"
+            url: https://docs.github.com/en/actions/concepts/runners/self-hosted-runners
+            quote: "Give you more control of hardware, operating system, and software tools than GitHub-hosted runners provide."
       - id: own-vps-containers
         name: Own container cluster
-        plain: You run ephemeral runners on a container cluster you operate. A controller such as Actions Runner Controller creates a runner for each job and cleans it up afterwards.
+        plain: You run ephemeral runners on a container cluster you operate. A controller such as Actions Runner Controller creates a runner for each job and cleans it up afterwards. Choose it when many runs start at once and you already operate a cluster, as Spotify does.
         why: The operator owns the cluster that hosts the runners, and automation gives each job a clean environment.
         sources:
           - work: github-self-hosted-runners
@@ -59,9 +73,12 @@ variants:
           - work: github-self-hosted-runners
             page: Ephemeral runners for autoscaling
             quote: "This approach allows you to manage your runners as ephemeral systems, since you can use automation to provide a clean environment for each job."
+          - work: spotify-coding-no-longer-constraint
+            page: "Meet Honk, our background coding agent"
+            quote: "deployed in Kubernetes pods so we can schedule many sessions concurrently across our cloud environment"
       - id: local-worktree
         name: Local worktree
-        plain: The run works in its own git worktree on a developer's machine, with its own files and branch. Files are isolated, while the machine, its ports and its credentials stay shared, so a laptop holds only a few runs at once.
+        plain: The run works in its own git worktree on a developer's machine, with its own files and branch. Files are isolated, while the machine, its ports and its credentials stay shared, so a laptop holds only a few runs at once. Choose it for a few runs you watch yourself. It is a weak base for unattended work, because it does not limit what the agent can do on your machine.
         why: The worktree isolates the working copy, and nothing else.
         sources:
           - work: claude-code-worktrees
@@ -71,6 +88,9 @@ variants:
             page: Give parallel work its own machine
             url: https://raw.githubusercontent.com/cursor/plugins/9580c23696ac8d7abed0c166f2f9918800afb819/pstack/docs/guide/02-poteto-mode.md
             quote: "Worktrees cost disk and machine resources, so a laptop runs only a handful at once."
+          - work: stripe-minions-part-2
+            page: "Devboxes, hot and ready"
+            quote: "Containerization or git worktrees can help, but they’re hard to combine and it’s fundamentally difficult to build local agents that have all the power of a developer’s shell but are appropriately constrained."
 sources:
   - work: github-actions-runner
     page: Choosing GitHub-hosted runners
@@ -85,11 +105,12 @@ sources:
     page: Isolation
     quote: "Daytona sandboxes are isolated by default. Code running in a sandbox cannot read another sandbox’s filesystem or memory, is not on a shared network with other sandboxes, and its credentials and API access are scoped to its own organization."
   - work: modal-sandboxes
-    page: Sandboxes
+    page: Timeouts
+    url: https://modal.com/docs/guide/sandbox-lifecycle
     quote: "Sandboxes have a default maximum lifetime of 5 minutes. You can change this by passing a `timeout` of up to 24 hours to the `Sandbox.create(...)` function."
   - work: vercel-sandbox
     page: Vercel Sandbox
-    quote: "Vercel Sandbox is an AI sandbox that runs untrusted or agent-generated code in isolated Linux microVMs."
+    quote: "Vercel Sandbox gives you an isolated Linux microVM in the cloud, separate from your local machine. Use it to test untrusted code, run builds, or give a coding agent its own workspace."
   - work: matt-pocock-ralph-tips
     page: 9. Use Docker Sandboxes
     quote: "This runs Claude Code inside a container. Your current directory is mounted, but nothing else."

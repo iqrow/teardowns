@@ -1,6 +1,6 @@
 ---
 term: Trigger
-aka: [event, start condition, hook]
+aka: [event, start condition, hook, who may start a run]
 kind: part
 plain: The event that starts a run. It carries enough identity and context for the orchestrator to choose a task.
 does: Converts a change in a tracker, git host, clock, monitor, or prior run into one dispatch decision.
@@ -96,6 +96,53 @@ variants:
           - work: github-actions-events
             page: workflow_dispatch
             quote: To enable a workflow to be triggered manually, you need to configure the `workflow_dispatch` event.
+  - label: "Who may start it"
+    items:
+      - id: start-write-access
+        name: "People with write access"
+        plain: "The run starts only if the person behind the event can already change the repository. Choose it for any run that can push code or reach secrets. The check covers the person and not the text, so a trusted click can still feed the agent a stranger’s words."
+        sources:
+          - work: claude-code-action-security
+            page: "Access Control"
+            quote: "The action can only be triggered by users with write access to the repository."
+          - work: github-agentic-workflows-triggers
+            page: "Filtering by Repository Access Roles"
+            quote: "Permission to trigger a workflow is neither human approval through a protected environment nor proof that a comment, dispatch payload, or selected PR revision is safe."
+          - work: claude-code-action-security
+            page: "Access Control"
+            quote: "This is a significant security risk and should only be used for workflows with extremely limited permissions"
+      - id: start-maintainer-label
+        name: "A maintainer’s label"
+        plain: "Anyone may file the ticket, and it waits until a maintainer labels or assigns it. Choose it for a public repository that takes requests from strangers. It protects you only if the maintainer reads the ticket first, because the agent will read all of it."
+        sources:
+          - work: claude-code-action-security
+            page: "Access Control"
+            quote: "When a maintainer labels or assigns another person's issue, slash commands in its body do not run, but Claude still reads the body to understand the task, so review it first."
+            flag: "When to choose it is an inference."
+      - id: start-anyone
+        name: "Anyone"
+        plain: "A stranger’s ticket starts the run by itself. Choose it only when the run can do very little, such as add a label. The Cline project let any new issue start an agent with shell access, and an issue title was enough to reach its release credentials."
+        sources:
+          - work: claude-code-action-security
+            page: "Access Control"
+            quote: "should only be used for workflows with extremely limited permissions** (e.g., issue labeling workflows that only have `issues: write` permission)"
+          - work: adnan-khan-clinejection
+            page: "The Vulnerable Workflow"
+            quote: "meaning anyone with a GitHub account can trigger it simply by opening an issue"
+          - work: adnan-khan-clinejection
+            page: "Overview"
+            quote: "allowed any attacker with a GitHub account to compromise production Cline releases"
+      - id: start-named-bots
+        name: "Named bots"
+        plain: "Listed bots may start a run, such as one that opens dependency updates. Choose it when one automation should hand work to another. Name each bot. With a wildcard, any app that can post on a public repository can start the agent."
+        sources:
+          - work: claude-code-action-security
+            page: "Access Control"
+            quote: "By default, GitHub Apps and bots cannot trigger this action for security reasons."
+            flag: "When to choose it is an inference."
+          - work: claude-code-action-security
+            page: "Access Control"
+            quote: "If your workflow listens on those events and `allowed_bots` is set to `'*'`, any such App can invoke this action with a prompt it controls"
 sources:
   - work: github-actions-events
     page: About events that trigger workflows
