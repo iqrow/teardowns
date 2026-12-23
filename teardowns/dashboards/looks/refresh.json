@@ -10,5 +10,17 @@
         "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 360\" font-family=\"Arial, sans-serif\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"360\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"600\" height=\"74\" rx=\"0\" fill=\"#e9f3f2\"/><text x=\"28\" y=\"48\" font-size=\"26\" font-weight=\"700\" fill=\"#006d68\" text-anchor=\"start\">Queue   /   live updates</text><text x=\"25\" y=\"171\" font-size=\"68\" font-weight=\"700\" fill=\"#142d44\" text-anchor=\"start\">Every 5 min</text><text x=\"29\" y=\"221\" font-size=\"26\" font-weight=\"500\" fill=\"#485f72\" text-anchor=\"start\">Next refresh at 09:50 BST</text><rect x=\"29\" y=\"267\" width=\"150\" height=\"48\" rx=\"8\" fill=\"#006d68\"/><text x=\"104.0\" y=\"299\" font-size=\"21\" font-weight=\"700\" fill=\"#ffffff\" text-anchor=\"middle\">Refresh now</text></svg>"
       }
     ]
+  },
+  "items": {
+    "rhythm-set": {
+      "svg": {
+        "screen": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 360\" font-family=\"Arial, sans-serif\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"360\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"600\" height=\"74\" rx=\"0\" fill=\"#e9f3f2\"/><text x=\"28\" y=\"48\" font-size=\"26\" font-weight=\"700\" fill=\"#006d68\" text-anchor=\"start\">Daily figures</text><text x=\"25\" y=\"171\" font-size=\"68\" font-weight=\"700\" fill=\"#142d44\" text-anchor=\"start\">Out at 16:00</text><text x=\"29\" y=\"221\" font-size=\"26\" font-weight=\"500\" fill=\"#485f72\" text-anchor=\"start\">Same figures for everyone until then</text></svg>"
+      }
+    },
+    "rhythm-slow": {
+      "svg": {
+        "screen": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 360\" font-family=\"Arial, sans-serif\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"360\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"600\" height=\"74\" rx=\"0\" fill=\"#e9f3f2\"/><text x=\"28\" y=\"48\" font-size=\"26\" font-weight=\"700\" fill=\"#006d68\" text-anchor=\"start\">Quarterly promise</text><text x=\"25\" y=\"171\" font-size=\"68\" font-weight=\"700\" fill=\"#142d44\" text-anchor=\"start\">Wednesdays</text><text x=\"29\" y=\"221\" font-size=\"26\" font-weight=\"500\" fill=\"#485f72\" text-anchor=\"start\">Checked once a week</text></svg>"
+      }
+    }
   }
 }

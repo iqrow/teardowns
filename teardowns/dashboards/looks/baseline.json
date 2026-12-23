@@ -10,5 +10,22 @@
         "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 360\" font-family=\"Arial, sans-serif\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"360\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"600\" height=\"74\" rx=\"0\" fill=\"#e9f3f2\"/><text x=\"28\" y=\"48\" font-size=\"26\" font-weight=\"700\" fill=\"#006d68\" text-anchor=\"start\">Share of late replies</text><text x=\"25\" y=\"171\" font-size=\"68\" font-weight=\"700\" fill=\"#142d44\" text-anchor=\"start\">10%</text><text x=\"29\" y=\"221\" font-size=\"26\" font-weight=\"500\" fill=\"#485f72\" text-anchor=\"start\">Up 2 percentage points from 8%</text><rect x=\"29\" y=\"267\" width=\"150\" height=\"48\" rx=\"8\" fill=\"#006d68\"/><text x=\"104.0\" y=\"299\" font-size=\"21\" font-weight=\"700\" fill=\"#ffffff\" text-anchor=\"middle\">Compare</text></svg>"
       }
     ]
+  },
+  "items": {
+    "with-season": {
+      "svg": {
+        "screen": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 360\" font-family=\"Arial, sans-serif\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"360\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"600\" height=\"74\" rx=\"0\" fill=\"#e9f3f2\"/><text x=\"28\" y=\"48\" font-size=\"26\" font-weight=\"700\" fill=\"#006d68\" text-anchor=\"start\">Share of late replies</text><text x=\"25\" y=\"171\" font-size=\"68\" font-weight=\"700\" fill=\"#142d44\" text-anchor=\"start\">10%</text><text x=\"29\" y=\"221\" font-size=\"26\" font-weight=\"500\" fill=\"#485f72\" text-anchor=\"start\">Down 3 points from 13% a year ago</text><rect x=\"29\" y=\"267\" width=\"115\" height=\"48\" rx=\"8\" fill=\"#006d68\"/><text x=\"86.5\" y=\"299\" font-size=\"21\" font-weight=\"700\" fill=\"#ffffff\" text-anchor=\"middle\">Compare</text></svg>"
+      }
+    },
+    "with-target": {
+      "svg": {
+        "screen": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 360\" font-family=\"Arial, sans-serif\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"360\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"600\" height=\"74\" rx=\"0\" fill=\"#e9f3f2\"/><text x=\"28\" y=\"48\" font-size=\"26\" font-weight=\"700\" fill=\"#006d68\" text-anchor=\"start\">Share of late replies</text><text x=\"25\" y=\"171\" font-size=\"68\" font-weight=\"700\" fill=\"#142d44\" text-anchor=\"start\">10%</text><text x=\"29\" y=\"221\" font-size=\"26\" font-weight=\"500\" fill=\"#485f72\" text-anchor=\"start\">Twice the 5% target</text><rect x=\"29\" y=\"267\" width=\"115\" height=\"48\" rx=\"8\" fill=\"#006d68\"/><text x=\"86.5\" y=\"299\" font-size=\"21\" font-weight=\"700\" fill=\"#ffffff\" text-anchor=\"middle\">Compare</text></svg>"
+      }
+    },
+    "with-peers": {
+      "svg": {
+        "screen": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 360\" font-family=\"Arial, sans-serif\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"360\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"600\" height=\"74\" rx=\"0\" fill=\"#e9f3f2\"/><text x=\"28\" y=\"48\" font-size=\"26\" font-weight=\"700\" fill=\"#006d68\" text-anchor=\"start\">Share of late replies</text><text x=\"25\" y=\"171\" font-size=\"68\" font-weight=\"700\" fill=\"#142d44\" text-anchor=\"start\">10%</text><text x=\"29\" y=\"221\" font-size=\"26\" font-weight=\"500\" fill=\"#485f72\" text-anchor=\"start\">Limits at 225 replies: 4% to 16%</text><rect x=\"29\" y=\"267\" width=\"115\" height=\"48\" rx=\"8\" fill=\"#006d68\"/><text x=\"86.5\" y=\"299\" font-size=\"21\" font-weight=\"700\" fill=\"#ffffff\" text-anchor=\"middle\">Compare</text></svg>"
+      }
+    }
   }
 }
