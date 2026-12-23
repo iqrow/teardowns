@@ -1,10 +1,91 @@
 {
-  "look": {
-    "parts": [
-      {"slot":"review-card","shape":"box","size":[1.38,0.9,0.06],"pos":[0,0.54,0],"radius":0.05,"color":"#f3efe4","material":"matte"},
-      {"slot":"review-face","shape":"plane","size":[1.28,0.8],"pos":[0,0.57,0.04],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 160\"><rect width=\"256\" height=\"160\" rx=\"8\" fill=\"#fffdf8\"/><text x=\"16\" y=\"26\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#3a3426\">COLD REVIEW</text><circle cx=\"24\" cy=\"58\" r=\"7\" fill=\"#c8432f\"/><text x=\"40\" y=\"63\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"12\" fill=\"#555\">bug risk</text><circle cx=\"24\" cy=\"88\" r=\"7\" fill=\"#e0a526\"/><text x=\"40\" y=\"93\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"12\" fill=\"#555\">missing test</text><circle cx=\"24\" cy=\"118\" r=\"7\" fill=\"#2e9b4f\"/><text x=\"40\" y=\"123\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"12\" fill=\"#555\">looks sound</text></svg>"},
-      {"slot":"lens","shape":"torus","radius":0.22,"tube":0.035,"pos":[-0.58,0.12,0.1],"rot":[90,0,0],"color":"#3b6ea8","material":"metal"},
-      {"slot":"lens-handle","shape":"cylinder","radiusTop":0.04,"radiusBottom":0.04,"height":0.3,"pos":[-0.42,0.0,0.1],"rot":[0,0,-45],"color":"#3b6ea8","material":"metal"}
-    ]
+ "look": {
+  "parts": [
+   {
+    "slot": "review-card",
+    "shape": "box",
+    "size": [
+     1.38,
+     0.9,
+     0.06
+    ],
+    "pos": [
+     0,
+     0.54,
+     0
+    ],
+    "radius": 0.05,
+    "color": "#f3efe4",
+    "material": "matte"
+   },
+   {
+    "slot": "review-face",
+    "shape": "plane",
+    "size": [
+     1.28,
+     0.8
+    ],
+    "pos": [
+     0,
+     0.57,
+     0.04
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 160\"><rect width=\"256\" height=\"160\" rx=\"8\" fill=\"#fffdf8\"/><g font-family=\"Liberation Sans, Arial, sans-serif\"><text x=\"14\" y=\"24\" font-size=\"13\" font-weight=\"700\" fill=\"#3a3426\">SCOPE JUDGE</text><rect x=\"14\" y=\"38\" width=\"92\" height=\"60\" rx=\"5\" fill=\"#f3efe4\" stroke=\"#b8ad8f\" stroke-width=\"2\"/><text x=\"24\" y=\"56\" font-size=\"11\" fill=\"#6c624e\">request:</text><text x=\"24\" y=\"72\" font-size=\"11\" font-weight=\"700\" fill=\"#3a3426\">swap old( )</text><text x=\"24\" y=\"88\" font-size=\"11\" font-weight=\"700\" fill=\"#3a3426\">for new( )</text><rect x=\"124\" y=\"38\" width=\"118\" height=\"60\" rx=\"5\" fill=\"#fff\" stroke=\"#b8ad8f\" stroke-width=\"2\"/><path d=\"M134 52H184\" stroke=\"#2e9b4f\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"192\" y=\"56\" font-size=\"10.5\" font-weight=\"700\" fill=\"#2e9b4f\">asked</text><path d=\"M134 68H174\" stroke=\"#2e9b4f\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"192\" y=\"72\" font-size=\"10.5\" font-weight=\"700\" fill=\"#2e9b4f\">asked</text><path d=\"M134 84H184\" stroke=\"#c8432f\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"192\" y=\"88\" font-size=\"10.5\" font-weight=\"700\" fill=\"#c8432f\">extra</text><rect x=\"124\" y=\"110\" width=\"118\" height=\"32\" rx=\"6\" fill=\"#c8432f\"/><text x=\"183\" y=\"131\" font-size=\"13\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#fff\">sent back</text><text x=\"14\" y=\"124\" font-size=\"11\" fill=\"#6c624e\">the diff held</text><text x=\"14\" y=\"138\" font-size=\"11\" fill=\"#6c624e\">to the request</text></g></svg>"
+   },
+   {
+    "slot": "lens",
+    "shape": "torus",
+    "radius": 0.22,
+    "tube": 0.035,
+    "pos": [
+     -0.58,
+     0.12,
+     0.1
+    ],
+    "rot": [
+     90,
+     0,
+     0
+    ],
+    "color": "#3b6ea8",
+    "material": "metal"
+   },
+   {
+    "slot": "lens-handle",
+    "shape": "cylinder",
+    "radiusTop": 0.04,
+    "radiusBottom": 0.04,
+    "height": 0.3,
+    "pos": [
+     -0.42,
+     0.0,
+     0.1
+    ],
+    "rot": [
+     0,
+     0,
+     -45
+    ],
+    "color": "#3b6ea8",
+    "material": "metal"
+   }
+  ]
+ },
+ "items": {
+  "review-scope-judge": {
+   "svg": {
+    "review-face": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 160\"><rect width=\"256\" height=\"160\" rx=\"8\" fill=\"#fffdf8\"/><g font-family=\"Liberation Sans, Arial, sans-serif\"><text x=\"14\" y=\"24\" font-size=\"13\" font-weight=\"700\" fill=\"#3a3426\">SCOPE JUDGE</text><rect x=\"14\" y=\"38\" width=\"92\" height=\"60\" rx=\"5\" fill=\"#f3efe4\" stroke=\"#b8ad8f\" stroke-width=\"2\"/><text x=\"24\" y=\"56\" font-size=\"11\" fill=\"#6c624e\">request:</text><text x=\"24\" y=\"72\" font-size=\"11\" font-weight=\"700\" fill=\"#3a3426\">swap old( )</text><text x=\"24\" y=\"88\" font-size=\"11\" font-weight=\"700\" fill=\"#3a3426\">for new( )</text><rect x=\"124\" y=\"38\" width=\"118\" height=\"60\" rx=\"5\" fill=\"#fff\" stroke=\"#b8ad8f\" stroke-width=\"2\"/><path d=\"M134 52H184\" stroke=\"#2e9b4f\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"192\" y=\"56\" font-size=\"10.5\" font-weight=\"700\" fill=\"#2e9b4f\">asked</text><path d=\"M134 68H174\" stroke=\"#2e9b4f\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"192\" y=\"72\" font-size=\"10.5\" font-weight=\"700\" fill=\"#2e9b4f\">asked</text><path d=\"M134 84H184\" stroke=\"#c8432f\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"192\" y=\"88\" font-size=\"10.5\" font-weight=\"700\" fill=\"#c8432f\">extra</text><rect x=\"124\" y=\"110\" width=\"118\" height=\"32\" rx=\"6\" fill=\"#c8432f\"/><text x=\"183\" y=\"131\" font-size=\"13\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#fff\">sent back</text><text x=\"14\" y=\"124\" font-size=\"11\" fill=\"#6c624e\">the diff held</text><text x=\"14\" y=\"138\" font-size=\"11\" fill=\"#6c624e\">to the request</text></g></svg>"
+   }
+  },
+  "review-generalist": {
+   "svg": {
+    "review-face": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 160\"><rect width=\"256\" height=\"160\" rx=\"8\" fill=\"#fffdf8\"/><g font-family=\"Liberation Sans, Arial, sans-serif\"><text x=\"14\" y=\"24\" font-size=\"13\" font-weight=\"700\" fill=\"#3a3426\">ONE GENERAL REVIEWER</text><rect x=\"29.0\" y=\"70.8\" width=\"38.0\" height=\"32.3\" rx=\"7.6\" fill=\"#6b5bd2\"/><circle cx=\"40.4\" cy=\"86\" r=\"4.18\" fill=\"#fff\"/><circle cx=\"55.6\" cy=\"86\" r=\"4.18\" fill=\"#fff\"/><path d=\"M48 70.8V61.3\" stroke=\"#6b5bd2\" stroke-width=\"3.8\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"48\" cy=\"59.400000000000006\" r=\"3.8\" fill=\"#6b5bd2\"/><path d=\"M78 84H100M94 79L100 84L94 89\" stroke=\"#6c624e\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"108\" y=\"38\" width=\"134\" height=\"82\" rx=\"5\" fill=\"#fff\" stroke=\"#b8ad8f\" stroke-width=\"2\"/><path d=\"M120 54H210\" stroke=\"#c9c2ae\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M120 70H190\" stroke=\"#c9c2ae\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M120 86H218\" stroke=\"#c9c2ae\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M120 102H180\" stroke=\"#c9c2ae\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"114\" y=\"46\" width=\"122\" height=\"66\" rx=\"4\" fill=\"none\" stroke=\"#6b5bd2\" stroke-width=\"2.5\" stroke-dasharray=\"6 5\"/><text x=\"14\" y=\"146\" font-size=\"11.5\" fill=\"#6c624e\">one reader for the whole small diff</text></g></svg>"
+   }
+  },
+  "review-specialists": {
+   "svg": {
+    "review-face": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 160\"><rect width=\"256\" height=\"160\" rx=\"8\" fill=\"#fffdf8\"/><g font-family=\"Liberation Sans, Arial, sans-serif\"><text x=\"14\" y=\"24\" font-size=\"13\" font-weight=\"700\" fill=\"#3a3426\">A TEAM OF SPECIALISTS</text><rect x=\"14\" y=\"44\" width=\"76\" height=\"22\" rx=\"5\" fill=\"#fff\" stroke=\"#c8432f\" stroke-width=\"2.5\"/><text x=\"52\" y=\"59\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#3a3426\">security</text><path d=\"M94 55L118 85\" stroke=\"#6c624e\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"14\" y=\"74\" width=\"76\" height=\"22\" rx=\"5\" fill=\"#fff\" stroke=\"#e0a526\" stroke-width=\"2.5\"/><text x=\"52\" y=\"89\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#3a3426\">speed</text><path d=\"M94 85L118 85\" stroke=\"#6c624e\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"14\" y=\"104\" width=\"76\" height=\"22\" rx=\"5\" fill=\"#fff\" stroke=\"#3b6ea8\" stroke-width=\"2.5\"/><text x=\"52\" y=\"119\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#3a3426\">docs</text><path d=\"M94 115L118 85\" stroke=\"#6c624e\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"122.0\" y=\"75.8\" width=\"28.0\" height=\"23.799999999999997\" rx=\"5.6\" fill=\"#6b5bd2\"/><circle cx=\"130.4\" cy=\"87\" r=\"3.08\" fill=\"#fff\"/><circle cx=\"141.6\" cy=\"87\" r=\"3.08\" fill=\"#fff\"/><path d=\"M136 75.8V68.8\" stroke=\"#6b5bd2\" stroke-width=\"2.8\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"136\" cy=\"67.4\" r=\"2.8\" fill=\"#6b5bd2\"/><text x=\"136\" y=\"116\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#6c624e\">coordinator</text><path d=\"M156 85H176M170 80L176 85L170 90\" stroke=\"#6c624e\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"182\" y=\"60\" width=\"60\" height=\"50\" rx=\"5\" fill=\"#fff\" stroke=\"#6b5bd2\" stroke-width=\"2.5\"/><text x=\"212\" y=\"82\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#3a3426\">one</text><text x=\"212\" y=\"97\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#3a3426\">comment</text><text x=\"14\" y=\"150\" font-size=\"11.5\" fill=\"#6c624e\">each looks for one kind of fault</text></g></svg>"
+   }
   }
+ }
 }

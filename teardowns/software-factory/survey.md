@@ -148,6 +148,14 @@ lists:
     label: BrinhoSa, Awesome AI security
     url: https://github.com/BrinhoSa/awesome-ai-security
     kind: community
+  - id: understand-legacy-code-bookshelf
+    label: Nicolas Carlo, Understand Legacy Code bookshelf
+    url: https://understandlegacycode.com/bookshelf
+    kind: practitioner
+  - id: pragmatic-engineer-book-recommendations
+    label: Gergely Orosz, holiday book recommendations for software engineers and managers
+    url: https://blog.pragmaticengineer.com/holiday-tech-book-recommendations/
+    kind: practitioner
 voices:
   - name: Simon Willison
     known: Simon Willison created Datasette and publishes hands-on writing about data tools, language models, coding agents, and open source software.

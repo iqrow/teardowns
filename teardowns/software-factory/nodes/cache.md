@@ -2,7 +2,7 @@
 term: Cache
 aka: [dependency cache, reusable build cache]
 kind: part
-plain: An optional store for dependencies or intermediate files that a run can regenerate. It speeds later runs without becoming their source of truth.
+plain: An optional store for dependencies or intermediate files that a run can regenerate. It speeds later runs without becoming their source of truth. A run that reads strangers’ text should not share a cache with the job that makes releases, because what the first one stores, the second one may run. By default, GitHub now lets a run started by a comment read the main cache but not write to it. A workflow can turn that protection off. A scheduled run can still write to it, so an agent that reads tickets on a timer is still a risk.
 does: Cuts repeated downloads and setup time while leaving a clean run able to recover from a miss.
 ask: Can this run recreate the files when the cache is empty or poisoned?
 cues:
@@ -24,4 +24,20 @@ sources:
   - work: github-actions-cache
     page: Cache security
     quote: "Any run that can read a cache restores its contents as-is, so you should treat restored files as untrusted input and never store secrets or other sensitive data in a cache."
+  - work: adnan-khan-clinejection
+    page: "The Vulnerable Workflow"
+    quote: "This means the low-privilege triage workflow shares the same cache scope as the high-privilege nightly release workflow."
+  - work: github-actions-cache
+    page: "Cache access for low-trust workflow triggers"
+    url: https://docs.github.com/en/actions/reference/workflows-and-actions/dependency-caching
+    quote: "These runs can restore existing caches but cannot create or overwrite them. This includes triggers whose payload or initiating actor can be influenced by someone outside the repository, such as pull_request_target, issue_comment, and workflow_run."
+  - work: github-actions-cache
+    page: "Cache access for low-trust workflow triggers"
+    url: https://docs.github.com/en/actions/reference/workflows-and-actions/dependency-caching
+    quote: "only these workflow triggers can create or overwrite caches in the default branch’s scope: push workflow_dispatch repository_dispatch delete registry_package page_build schedule"
+    flag: "The risk of an agent on a timer is an inference from this list."
+  - work: github-actions-cache
+    page: "Cache access for low-trust workflow triggers"
+    url: https://docs.github.com/en/actions/reference/workflows-and-actions/dependency-caching
+    quote: "A repository can opt out of this restriction for a specific workflow or job by explicitly declaring a write-capable cache-mode"
 ---
