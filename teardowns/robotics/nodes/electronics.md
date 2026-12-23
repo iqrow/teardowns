@@ -9,7 +9,7 @@ cues:
   - Battery, controller, computer and links
   - Energy and data moving through the robot
   - Peak load or computation deadline status
-children: [battery, onboard-computer, fieldbus]
+children: [battery, onboard-computer, fieldbus, link-loss]
 at: [-0.17, 0.39, -0.06]
 sources:
   - work: clearpath-robotics-jackal-user-manual

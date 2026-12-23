@@ -28,12 +28,12 @@ assembly:
     adds: [gear-ratio]
     makes: gearbox
   - title: Build the actuators
-    text: Pair each joint’s motor with its gearbox and a motor driver that closes the current loop.
-    adds: [electric-motor, gearbox, motor-driver]
+    text: Pair each joint’s motor with its gearbox and a motor driver that closes the current loop. Check the heat over a whole task as well as the peak torque.
+    adds: [electric-motor, gearbox, motor-driver, thermal-limit]
     makes: actuation
   - title: Power and wire it
-    text: Fit the battery, the real-time controllers and the main computer, and connect the drives on a fieldbus.
-    adds: [battery, onboard-computer, fieldbus]
+    text: Fit the battery, the real-time controllers and the main computer, and connect the drives on a fieldbus. Decide what the robot does when its link to the operators drops.
+    adds: [battery, onboard-computer, fieldbus, link-loss]
     makes: electronics
   - title: Give it body sense
     text: Fit joint encoders, an IMU and, where contact matters, a force-torque sensor.
@@ -48,8 +48,8 @@ assembly:
     adds: [reprojection-error]
     makes: calibration
   - title: Fit the sensors
-    text: The robot can now measure itself and the world in one frame.
-    adds: [proprioceptive-sensors, exteroceptive-sensors, calibration]
+    text: Calibrate them and give them one clock. The robot can now measure itself and the world in one frame and on one time line.
+    adds: [proprioceptive-sensors, exteroceptive-sensors, calibration, time-synchronisation]
     makes: sensing
   - title: Tune the joint controller
     text: Set PID gains on each joint while watching a step response.
@@ -64,8 +64,8 @@ assembly:
     adds: [stiffness]
     makes: interaction-control
   - title: Control the whole body
-    text: Add a dynamics model for feedforward torque, interaction control and, where needed, model predictive control.
-    adds: [control-loop, robot-dynamics, interaction-control, model-predictive-control]
+    text: Add a dynamics model for feedforward torque, interaction control and, where needed, model predictive control. A robot on legs also needs balance.
+    adds: [control-loop, robot-dynamics, interaction-control, model-predictive-control, balance]
     makes: control
   - title: Build the filter
     text: Write the prediction and update steps and tune the noise covariances.
@@ -100,24 +100,24 @@ assembly:
     adds: [demonstrations, data-flywheel]
     makes: learned-policy
   - title: Decide what to do
-    text: Sequence skills in a task executive, plan motions, time them, and use a learned policy where hand-written skills fail.
-    adds: [task-planning, motion-planning, trajectory-generation, learned-policy]
+    text: Sequence skills in a task executive, plan motions, react to obstacles on the way, time the motions, and use a learned policy where hand-written skills fail. Settle which decisions an operator keeps.
+    adds: [task-planning, motion-planning, local-planning, trajectory-generation, learned-policy, operator-control]
     makes: planning
   - title: Make it safe
     text: "Risk assessment starts on day one; here its outcome is built in: emergency stop, collaborative mode with contact limits, and safety functions at the required performance level."
     adds: [contact-force-limit]
     makes: collaborative-operation
   - title: Validate safety
-    text: Check every safety function against the risk assessment.
-    adds: [risk-assessment, emergency-stop, collaborative-operation, performance-level]
+    text: Check every safety function against the risk assessment, including how people get into the cell and out again.
+    adds: [risk-assessment, safeguarding, emergency-stop, collaborative-operation, performance-level]
     makes: safety
   - title: Bridge sim and reality
     text: Randomise the simulator so behaviour transfers to hardware.
     adds: [sim-to-real]
     makes: simulation
   - title: Integrate and test
-    text: Connect everything over middleware from one robot description, run the sense–plan–act loop, test in simulation and in the field, log every run and iterate.
-    adds: [middleware, robot-description, sense-plan-act, simulation, field-testing, logging-and-replay, development-cycle]
+    text: Connect everything over middleware from one robot description, run the sense–plan–act loop, test in simulation and in the field, log every run and iterate. Rehearse likely faults and check what the robot does first.
+    adds: [middleware, robot-description, sense-plan-act, simulation, field-testing, logging-and-replay, development-cycle, fault-recovery]
     makes: software-stack
   - title: Ship the robot
     text: Body, actuators, sensors, power, perception, estimation, planning, control, software and safety now work as one machine.

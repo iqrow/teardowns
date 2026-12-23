@@ -1,0 +1,164 @@
+{
+  "look": {
+    "parts": [
+      {
+        "shape": "cylinder",
+        "radiusTop": 0.42,
+        "radiusBottom": 0.42,
+        "height": 0.62,
+        "pos": [-0.35,0.36,0],
+        "color": "#3a3f47",
+        "material": "matte",
+        "cut": 120
+      },
+      {
+        "shape": "box",
+        "size": [0.08,0.46,0.09],
+        "pos": [-0.05,0.36,0],
+        "rot": [0,0,0],
+        "color": "#d9512c",
+        "material": "glow"
+      },
+      {
+        "shape": "box",
+        "size": [0.08,0.46,0.09],
+        "pos": [-0.0902,0.36,-0.15],
+        "rot": [0,30,0],
+        "color": "#d9512c",
+        "material": "glow"
+      },
+      {
+        "shape": "box",
+        "size": [0.08,0.46,0.09],
+        "pos": [-0.2,0.36,-0.2598],
+        "rot": [0,60,0],
+        "color": "#d9512c",
+        "material": "glow"
+      },
+      {
+        "shape": "box",
+        "size": [0.08,0.46,0.09],
+        "pos": [-0.35,0.36,-0.3],
+        "rot": [0,90,0],
+        "color": "#d9512c",
+        "material": "glow"
+      },
+      {
+        "shape": "box",
+        "size": [0.08,0.46,0.09],
+        "pos": [-0.5,0.36,-0.2598],
+        "rot": [0,120,0],
+        "color": "#d9512c",
+        "material": "glow"
+      },
+      {
+        "shape": "box",
+        "size": [0.08,0.46,0.09],
+        "pos": [-0.6098,0.36,-0.15],
+        "rot": [0,150,0],
+        "color": "#d9512c",
+        "material": "glow"
+      },
+      {
+        "shape": "box",
+        "size": [0.08,0.46,0.09],
+        "pos": [-0.65,0.36,0],
+        "rot": [0,180,0],
+        "color": "#d9512c",
+        "material": "glow"
+      },
+      {
+        "shape": "box",
+        "size": [0.08,0.46,0.09],
+        "pos": [-0.6098,0.36,0.15],
+        "rot": [0,210,0],
+        "color": "#d9512c",
+        "material": "glow"
+      },
+      {
+        "shape": "box",
+        "size": [0.08,0.46,0.09],
+        "pos": [-0.5,0.36,0.2598],
+        "rot": [0,240,0],
+        "color": "#d9512c",
+        "material": "glow"
+      },
+      {
+        "shape": "box",
+        "size": [0.08,0.46,0.09],
+        "pos": [-0.35,0.36,0.3],
+        "rot": [0,270,0],
+        "color": "#d9512c",
+        "material": "glow"
+      },
+      {
+        "shape": "box",
+        "size": [0.08,0.46,0.09],
+        "pos": [-0.2,0.36,0.2598],
+        "rot": [0,300,0],
+        "color": "#d9512c",
+        "material": "glow"
+      },
+      {
+        "shape": "box",
+        "size": [0.08,0.46,0.09],
+        "pos": [-0.0902,0.36,0.15],
+        "rot": [0,330,0],
+        "color": "#d9512c",
+        "material": "glow"
+      },
+      {
+        "shape": "cylinder",
+        "radiusTop": 0.2,
+        "radiusBottom": 0.2,
+        "height": 0.46,
+        "pos": [-0.35,0.36,0],
+        "color": "#5b616b",
+        "material": "metal"
+      },
+      {
+        "shape": "cylinder",
+        "radiusTop": 0.045,
+        "radiusBottom": 0.045,
+        "height": 0.98,
+        "pos": [-0.35,0.5,0],
+        "color": "#c9ccd2",
+        "material": "metal",
+        "motion": "spin"
+      },
+      {"shape":"box","size":[0.72,0.98,0.03],"pos":[0.56,0.5,-0.02],"color":"#cfccc2","material":"matte"},
+      {
+        "shape": "plane",
+        "size": [0.72,0.9818],
+        "pos": [0.56,0.5,0],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 300\"><rect x=\"0\" y=\"0\" width=\"220\" height=\"300\" rx=\"10\" fill=\"#f6f4ef\" stroke=\"#1f2430\" stroke-width=\"3\"/><text x=\"110\" y=\"34\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"18\" fill=\"#1f2430\" font-weight=\"700\" text-anchor=\"middle\">Winding</text><text x=\"110\" y=\"54\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"13\" fill=\"#7a7f8c\" text-anchor=\"middle\">temperature</text><rect x=\"96\" y=\"72\" width=\"28\" height=\"160\" rx=\"14\" fill=\"#fff\" stroke=\"#1f2430\" stroke-width=\"2.5\"/><circle cx=\"110\" cy=\"246\" r=\"24\" fill=\"#c8463d\" stroke=\"#1f2430\" stroke-width=\"2.5\"/><rect x=\"102\" y=\"128\" width=\"16\" height=\"112\" rx=\"4\" fill=\"#c8463d\" stroke=\"none\" stroke-width=\"0\"/><path d=\"M130 84 L138 84\" stroke=\"#5a6070\" stroke-width=\"1.5\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M130 98 L138 98\" stroke=\"#5a6070\" stroke-width=\"1.5\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M130 112 L138 112\" stroke=\"#5a6070\" stroke-width=\"1.5\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M130 126 L138 126\" stroke=\"#5a6070\" stroke-width=\"1.5\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M130 140 L138 140\" stroke=\"#5a6070\" stroke-width=\"1.5\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M130 154 L138 154\" stroke=\"#5a6070\" stroke-width=\"1.5\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M130 168 L138 168\" stroke=\"#5a6070\" stroke-width=\"1.5\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M130 182 L138 182\" stroke=\"#5a6070\" stroke-width=\"1.5\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M130 196 L138 196\" stroke=\"#5a6070\" stroke-width=\"1.5\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M130 210 L138 210\" stroke=\"#5a6070\" stroke-width=\"1.5\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M84 106 L146 106\" stroke=\"#c8463d\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-dasharray=\"6 4\"/><text x=\"80\" y=\"102\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"13\" fill=\"#c8463d\" font-weight=\"700\" text-anchor=\"end\">limit</text><text x=\"150\" y=\"181\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"13\" fill=\"#c8463d\" font-weight=\"700\">rising</text><path d=\"M166 166 L166 149\" stroke=\"#c8463d\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M166 140 L170.9 149 L161.1 149 Z\" stroke=\"#c8463d\" stroke-width=\"1\" fill=\"#c8463d\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"
+      }
+    ]
+  },
+  "plot": {
+    "x": "Time switched on (% of each cycle)",
+    "y": "Current allowed (× continuous)",
+    "series": [
+      {
+        "name": "Same average heat",
+        "points": [
+          [4,5],
+          [6,4.08],
+          [8,3.54],
+          [10,3.16],
+          [15,2.58],
+          [20,2.24],
+          [25,2],
+          [30,1.83],
+          [40,1.58],
+          [50,1.41],
+          [60,1.29],
+          [70,1.2],
+          [80,1.12],
+          [90,1.05],
+          [100,1]
+        ]
+      }
+    ]
+  }
+}

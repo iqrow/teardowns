@@ -9,7 +9,7 @@ cues:
   - Measurements of robot state and world
   - Motion, contact and navigation feedback
   - Noise, rate, delay and frame in readings
-children: [proprioceptive-sensors, exteroceptive-sensors, calibration]
+children: [proprioceptive-sensors, exteroceptive-sensors, calibration, time-synchronisation]
 at: [0, 1.1, -0.12]
 sources:
   - work: david-v-gealy-et-al-quasi-direct-drive-for-low

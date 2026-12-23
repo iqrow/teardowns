@@ -9,7 +9,7 @@ cues:
   - Controlled joint motion
   - Joint torque and speed
   - Heat, compliance or backdrivability changes
-children: [electric-motor, gearbox, motor-driver]
+children: [electric-motor, gearbox, motor-driver, thermal-limit]
 at: [0.17, 0.58, 0.05]
 variants:
   - label: Actuator design
@@ -24,9 +24,6 @@ variants:
             page: Ch. 4 Example 4.5; Ch. 8 §8.9
             quote: "Each joint is directly driven by a brushless motor combined with 100:1 zero-backlash harmonic drive gearing, which greatly increases the torque available at the joint while reducing its maximum speed."
             flag: author preprint
-          - work: harmonic-drive-llc-csg-csf-component-sets
-            page: p. 6, ratios and zero backlash
-            quote: "The high-performance attributes of this gearing technology including, zero-backlash, high-torque-to-weight ratio, compact size, and excellent positional accuracy."
       - id: act-qdd
         name: Quasi-direct drive
         plain: Quasi-direct drive couples a high-torque-density motor to a transmission below 10:1; Blue uses a 7.125:1 belt reduction and emphasizes backdrivability.

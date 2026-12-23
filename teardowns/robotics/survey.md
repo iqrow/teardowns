@@ -124,6 +124,22 @@ lists:
     label: Rao, Peyron, Lilge and Burgner-Kahrs tendon-driven modelling bibliography (includes Walker 2013 and Webster and Jones 2010; shares authors with the continuum primer, not an independent consensus vote)
     url: https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2020.630245/full
     kind: bibliography
+  - id: mit-16-422
+    label: MIT 16.422 Human Supervisory Control of Automated Systems readings (teleoperation & supervisory control)
+    url: https://ocw.mit.edu/courses/16-422-human-supervisory-control-of-automated-systems-spring-2004/pages/readings/
+    kind: course
+  - id: telerobotic-delay-survey-references
+    label: Farajiparvar, Ying and Pandya telerobotic time-delay survey bibliography (teleoperation & supervisory control)
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC7805850/
+    kind: bibliography
+  - id: underactuated-simple-legs-references
+    label: Underactuated Robotics, Simple Models of Walking and Running bibliography (legged locomotion)
+    url: https://underactuated.mit.edu/simple_legs.html
+    kind: bibliography
+  - id: learned-locomotion-survey-references
+    label: Ha et al. learning-based legged locomotion survey bibliography (legged locomotion)
+    url: https://arxiv.org/pdf/2406.01152
+    kind: bibliography
 voices:
   - name: Russ Tedrake
     known: MIT professor who ran the Underactuated Robotics course and publishes executable notes on walking, flying, dynamics, control, and manipulation; practitioners use his notes and lectures to connect theory to working systems.

@@ -17,12 +17,16 @@ variants:
     items:
       - id: gear-strain-wave
         name: Strain wave (harmonic drive)
-        plain: A strain-wave or harmonic reducer uses a wave generator, flexspline and circular spline; Harmonic Drive lists zero backlash and high torque-to-weight ratio.
-        why: A reducer with a wave generator, flexspline and circular spline defines it; Harmonic Drive CSG/CSF is one example.
+        plain: A strain-wave or harmonic reducer uses a wave generator, flexspline and circular spline. Harmonic Drive says its gears have no backlash in the teeth, and are smaller and lighter than conventional types.
+        why: A reducer with a wave generator, flexspline and circular spline defines it; a Harmonic Drive gear is one example.
         sources:
-          - work: harmonic-drive-llc-csg-csf-component-sets
-            page: pp. 3 and 6–7
-            quote: "The high-performance attributes of this gearing technology including, zero-backlash, high-torque-to-weight ratio, compact size, and excellent positional accuracy."
+          - work: harmonic-drive-se-harmonic-drive-gears
+            page: Zero backlash
+            quote: "Due to the permanent preload, Harmonic Drive® Gears have no backlash in the teeth over their entire lifetime."
+            flag: maker's claim
+          - work: harmonic-drive-se-harmonic-drive-gears
+            quote: "With smaller dimensions and a lower weight compared with conventional gear types, they are suitable for use in lighter and more compact applications and systems."
+            flag: maker's claim
       - id: gear-planetary
         name: Planetary
         plain: Modern Robotics shows a planetary gearhead in a brushed-DC motor assembly.
@@ -46,7 +50,4 @@ sources:
     page: Ch. 8 §8.9
     quote: "An ideal gearhead (one that is 100% efficient) with a gear ratio G multiplies the torque at the output of a motor by a factor G and divides the speed by the factor G, leaving the mechanical power unchanged."
     flag: author preprint
-  - work: harmonic-drive-llc-csg-csf-component-sets
-    page: pp. 3, 6–9
-    quote: "The high-performance attributes of this gearing technology including, zero-backlash, high-torque-to-weight ratio, compact size, and excellent positional accuracy."
 ---
