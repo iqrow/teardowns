@@ -5,7 +5,7 @@ kind: part
 plain: The software stack is the set of programs, middleware, robot models and tools that connect sensing, estimation, planning and control.
 does: It integrates the robot into a runnable system and supports simulation, replay and debugging.
 ask: Can the system be replayed, simulated and debugged from the same interfaces?
-children: [middleware, robot-description, sense-plan-act, simulation, field-testing, logging-and-replay, development-cycle]
+children: [middleware, robot-description, sense-plan-act, simulation, field-testing, logging-and-replay, development-cycle, fault-recovery]
 at: [-0.1, 0.42, -0.1]
 sources:
   - work: morgan-quigley-brian-gerkey-and-william-d-smart

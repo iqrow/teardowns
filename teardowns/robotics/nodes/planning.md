@@ -9,7 +9,7 @@ cues:
   - Tasks and collision-free motions
   - Actions and trajectories from a goal
   - Plan changing when the world changes
-children: [task-planning, motion-planning, trajectory-generation, learned-policy]
+children: [task-planning, motion-planning, local-planning, trajectory-generation, learned-policy, operator-control]
 at: [-0.25, 0.42, -0.1]
 sources:
   - work: kevin-m-lynch-and-frank-c-park-modern-robotics

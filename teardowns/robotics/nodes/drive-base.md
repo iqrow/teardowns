@@ -1,14 +1,16 @@
 ---
 term: Drive base
-aka: [wheels, mobile base, locomotion]
+aka: [wheels, tracks, caterpillar tracks, mobile base, locomotion]
 kind: part
-plain: A drive base produces the robot's gross motion with wheels, legs or rotors.
+plain: A drive base produces the robot's gross motion with wheels, tracks, legs or rotors.
 does: It moves the arm and tool to the work area and determines which body motions are direct.
 ask: Which body velocities can the base command without a manoeuvre?
 cues:
-  - Wheels, legs or rotors under the robot
+  - Wheels, tracks, legs or rotors under the robot
   - Gross motion toward the work area
 at: [0.34, 0.1, 0.04]
+links:
+  - {to: balance, rel: see also}
 variants:
   - label: Drive
     items:
@@ -46,12 +48,29 @@ variants:
             flag: author preprint
       - id: drive-legged
         name: Legs
-        plain: Legged bases place feet and shift body balance to cross terrain that wheels may not traverse; Spot is a four-legged example.
+        plain: Legged bases place feet and shift body balance to cross terrain that wheels may not traverse; Spot is a four-legged example. Choose legs for ground that stops wheels, and compare them with tracks there. On flat floors with little debris, robots that combined legs and wheels did well at the DARPA Robotics Challenge. A two-legged robot has a higher centre of mass and smaller support than a wheeled or four-legged one, so a fall is more likely to damage it.
         why: A base that places feet and shifts body balance across terrain wheels may not traverse defines it; Spot is one example.
         sources:
           - work: boston-dynamics-spot
             page: Locomotion and terrain sensing
             quote: "Our agile mobile robot for dynamic sensing and industrial inspection"
+          - work: c-g-atkeson-et-al-what-happened-at-the-darpa
+            page: p. 3
+            quote: "Leg/wheel hybrids were very successful when flat floors and sparse light debris are present."
+          - work: c-g-atkeson-et-al-what-happened-at-the-darpa
+            page: p. 7
+            quote: "Compared to wheeled and quadruped robots, bipedal humanoids usually have higher centers of mass and a smaller support region, which results in a smaller stability margin and a higher risk of hardware damage when falling."
+      - id: drive-tracked
+        name: Tracks
+        plain: A belt runs round the wheels on each side, so the base rests on a long strip of ground. Choose it for stairs and rough ground. Quince, a robot used inside the Fukushima Daiichi reactor buildings, has wide body tracks and four swivelling arms that carry tracks too. Tracks skid when they turn, so counting their turns gives a poor position.
+        sources:
+          - work: nuclear-engineering-international-exploring-inside
+            quote: "is able to navigate rough terrain and climb stairs with wide caterpillar tracks on its body and four independently-adjustable swivelling ‘legs’, which are also mounted with tracks."
+          - work: kevin-m-lynch-and-frank-c-park-modern-robotics
+            url: https://hades.mech.northwestern.edu/images/7/7f/MR.pdf
+            page: Ch. 13
+            quote: "We also assume that the robots roll on hard, flat, horizontal ground without skidding (i.e., tanks and skid-steered vehicles are excluded)."
+            flag: author preprint; the poor-position warning is inferred
 sources:
   - work: kevin-m-lynch-and-frank-c-park-modern-robotics
     url: https://hades.mech.northwestern.edu/images/7/7f/MR.pdf

@@ -10,23 +10,50 @@ cues:
   - Recovery after a skill failure
   - Next skill selected for the robot
 at: [-0.2227, 0.3182, 0.02]
+links:
+  - {to: fault-recovery, rel: see also}
 variants:
   - label: Executive
     items:
       - id: exec-fsm
         name: Finite state machine
-        plain: An explicit set of states and transitions; it is easy to inspect but can become tangled as cases grow.
+        plain: An explicit set of states and transitions; it is easy to inspect but can become tangled as cases grow. Choose it for a short sequence with few branches. It is wrong when the robot must react to many events, because each reaction adds transitions.
         sources:
           - work: nav2-behavior-trees
             page: Behavior Trees
             quote: "This is opposed to a finite state machine (FSM) which may have dozens of states and hundreds of transitions."
+          - work: michele-colledanchise-and-petter-ogren-behavior
+            url: https://arxiv.org/pdf/1709.00084
+            page: PDF p. 30
+            quote: "Intuitive and easy to understand. • Easy to implement."
+            flag: arXiv book text
+          - work: michele-colledanchise-and-petter-ogren-behavior
+            url: https://arxiv.org/pdf/1709.00084
+            page: PDF p. 30
+            quote: "A reactive system needs many transitions, and every transition corresponds to a Goto statement"
+            flag: arXiv book text
       - id: exec-bt
         name: Behavior tree
-        plain: A tree of sequences, fallbacks, and actions is ticked from the root, allowing modular and reactive execution.
+        plain: A tree of sequences, fallbacks, and actions is ticked from the root, allowing modular and reactive execution. Choose it when the robot has to react and you will keep adding or reusing behaviours. The engine is complex to write, so use a ready-made library. Checking every condition can be expensive.
         sources:
           - work: nav2-behavior-trees
             page: Behavior Trees
             quote: "Behavior trees (BT) are becoming increasingly common in complex robotics tasks. They are a tree structure of tasks to be completed."
+          - work: michele-colledanchise-and-petter-ogren-behavior
+            url: https://arxiv.org/pdf/1709.00084
+            page: PDF p. 48
+            quote: "The BT engine can be complex to implement."
+            flag: arXiv book text
+          - work: michele-colledanchise-and-petter-ogren-behavior
+            url: https://arxiv.org/pdf/1709.00084
+            page: PDF p. 48
+            quote: "Checking all the conditions can be expensive."
+            flag: arXiv book text
+          - work: michele-colledanchise-and-petter-ogren-behavior
+            url: https://arxiv.org/pdf/1709.00084
+            page: PDF p. 48
+            quote: "several BT engines are available as off the shelf software libraries."
+            flag: arXiv book text
       - id: exec-pddl
         name: Symbolic planner (PDDL)
         plain: A symbolic planner searches action models with preconditions and effects for a sequence that reaches a goal state.
