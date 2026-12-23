@@ -67,7 +67,7 @@ variants:
             quote: "Edit one mask or slider, and automatically any connected output is re-calculated. No more need to separately author maps such as base color, roughness, normal, etc."
       - id: hand-painted
         name: Hand-painted
-        plain: "Paint the texture by hand, often as a colour map only, with shading, highlights and material cues painted in for one light direction. Choose it for low-polygon styles, where painted detail saves modelling. Strong painted shadows clash with a sun that moves. One way round that is to pair the painted colour with normal, roughness and metallic maps, so the engine still lights it."
+        plain: "Paint the texture by hand, often as a colour map only, with shading, highlights and material cues painted in for one light direction. Choose it for low-polygon styles, where painted detail saves modelling. Strong painted shadows clash with a sun that moves. One artist pairs the painted colour with normal, roughness and metallic maps, so that dynamic light still plays over it."
         why: "The colour is painted by hand, with or without light painted in, whatever the art style or subject."
         sources:
           - work: robert-yang-the-level-design-book
@@ -81,8 +81,10 @@ variants:
             page: Hand-Painted Textures
             quote: "The next step is to start painting the texture, giving gradients to the flat colors and details, always keeping in mind where the light is coming from."
           - work: kostia-perry-harbor-scene
+            quote: "I'm also used to editing the normal maps manually to make them match my paint."
+          - work: kostia-perry-harbor-scene
             quote: "I chose a hand-painted PBR workflow. This allowed me to retain the painterly feel while incorporating dynamic lighting and interesting metallic and roughness values."
-            flag: "Supports the way round. That strong painted shadows clash with a moving sun is an inference: the paint stays where it is."
+            flag: "Supports the pairing. That strong painted shadows clash with a moving sun is an inference: the paint stays where it is."
 sources:
   - work: robert-yang-the-level-design-book
     url: https://book.leveldesignbook.com/process/env-art

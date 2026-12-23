@@ -23,29 +23,6 @@ links:
   - {to: tone-mapping, rel: see also}
   - {to: volumetric-fog, rel: see also}
 variants:
-  - label: Fog falloff
-    items:
-      - id: linear
-        name: Linear
-        plain: "Object colour falls at a fixed rate between start and end distances."
-        sources:
-          - work: docs-gl-glfog
-            page: "Description"
-            quote: "The equation for GL_LINEAR fog is f = end - c end - start"
-      - id: exponential
-        name: Exponential
-        plain: "Object colour falls by uniform attenuation with distance."
-        sources:
-          - work: docs-gl-glfog
-            page: "Description"
-            quote: "The equation for GL_EXP fog is f = e - density · c"
-      - id: exponential-squared
-        name: Exponential squared
-        plain: "Object colour falls more sharply at distance as the density-distance term is squared."
-        sources:
-          - work: docs-gl-glfog
-            page: "Description"
-            quote: "The equation for GL_EXP2 fog is f = e - density · c 2"
   - label: "Fog method"
     items:
       - id: fog-height
@@ -80,6 +57,29 @@ variants:
           - work: epic-games-volumetric-fog
             page: "Performance"
             quote: "At the Low and Medium Shadow levels, Volumetric Fog is turned off."
+  - label: Fog falloff
+    items:
+      - id: linear
+        name: Linear
+        plain: "Object colour falls at a fixed rate between start and end distances."
+        sources:
+          - work: docs-gl-glfog
+            page: "Description"
+            quote: "The equation for GL_LINEAR fog is f = end - c end - start"
+      - id: exponential
+        name: Exponential
+        plain: "Object colour falls by uniform attenuation with distance."
+        sources:
+          - work: docs-gl-glfog
+            page: "Description"
+            quote: "The equation for GL_EXP fog is f = e - density · c"
+      - id: exponential-squared
+        name: Exponential squared
+        plain: "Object colour falls more sharply at distance as the density-distance term is squared."
+        sources:
+          - work: docs-gl-glfog
+            page: "Description"
+            quote: "The equation for GL_EXP2 fog is f = e - density · c 2"
 sources:
   - work: docs-gl-glfog
     page: "Description"

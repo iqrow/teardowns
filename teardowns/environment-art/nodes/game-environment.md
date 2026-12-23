@@ -164,7 +164,7 @@ variants:
       - id: top-down
         name: Top-down
         plain: A high view that looks down on the action, used for strategy, tactics and city building.
-        why: "A top-down camera is farther from assets, so it can use lower texel density than a close camera. When it also hardly turns, meshes reduced by an automatic tool (decimation) show few faults."
+        why: "A top-down camera is farther from assets, so it can use lower texel density than a close camera. When it also hardly turns, meshes reduced by an automatic tool (decimation) can be good enough: one artist met few drawbacks."
         sources:
           - work: maxon-texel-density
             page: Texel density

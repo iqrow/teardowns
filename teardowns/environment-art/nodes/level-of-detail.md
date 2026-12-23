@@ -73,7 +73,7 @@ variants:
             quote: "Nanite supports materials that have their Blend Mode set to Opaque and Masked."
       - id: lod-culling
         name: "Culling"
-        plain: "The object is not drawn at all. Without any setup, Unreal Engine already skips what is outside the camera's view or hidden behind something else. Choose distance culling for props too small to matter from far off. Occlusion culling pays most where walls and gates hide the next room. It helps little on open ground, which is hard to divide."
+        plain: "The object is not drawn at all. Without any setup, Unreal Engine already skips what is outside the camera's view or hidden behind something else. Choose distance culling for props too small to matter from far off. Occlusion culling works better where walls and gates hide the next room than on open ground, which is hard to divide."
         sources:
           - work: epic-games-visibility-culling
             page: "Cull Distance Volumes"

@@ -66,10 +66,10 @@ variants:
             quote: "Ambient light, also known as diffuse environmental light, is light that is present all around the Scene"
           - work: unity-ambient-light
             page: Ambient light
-            quote: "can also be useful if you need to increase the overall brightness of a scene without adjusting individual lights."
+            quote: "Ambient light … can also be useful if you need to increase the overall brightness of a scene without adjusting individual lights."
           - work: unity-ambient-light
             page: "Ambient light"
-            quote: "where dark shadows may be undesirable or where lighting is perhaps hand-painted into textures."
+            quote: "An example would be bright, cartoon-style rendering … where dark shadows may be undesirable or where lighting is perhaps hand-painted into textures."
 sources:
   - work: epic-games-lumen-global-illumination
     page: "Lumen Global Illumination"
