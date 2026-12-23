@@ -12,8 +12,42 @@ cues:
   - Move quota or period
   - Increment after a move
   - Flag condition
-range: [rapid, blitz, bullet]
+range: Classical, rapid, blitz or bullet
 at: [-0.28, -0.06, 0.03]
+variants:
+  - label: Time class
+    items:
+      - id: time-classical
+        name: "Classical"
+        plain: "At least an hour of thinking time each. The Laws call it standard chess. There is time to calculate the critical moves with care."
+        sources:
+          - work: fide-laws-of-chess
+            page: "Glossary, standard chess"
+            quote: "A game where each player’s thinking time is at least 60 minutes."
+            flag: "The source gives only the time limit. The advice is this map’s reading."
+      - id: time-rapid
+        name: "Rapid"
+        plain: "More than 10 and less than 60 minutes each, counting 60 increments. There is time for a plan and one or two long thinks."
+        sources:
+          - work: fide-laws-of-chess
+            page: "Appendix A.1"
+            quote: "more than 10 minutes but less than 60 minutes for each player"
+            flag: "The source gives only the time limit. The advice is this map’s reading."
+      - id: time-blitz
+        name: "Blitz"
+        plain: "Ten minutes or less each. Openings and patterns you know by heart matter most, and a hard-to-meet threat can beat a better quiet move."
+        sources:
+          - work: fide-laws-of-chess
+            page: "Appendix B.1"
+            quote: "all the moves must be completed in a fixed time of 10 minutes or less for each player"
+            flag: "The source gives only the time limit. The advice is this map’s reading."
+      - id: time-bullet
+        name: "Bullet"
+        plain: "Less than three minutes each, counted over 40 moves."
+        sources:
+          - work: chesscom-chess-clocks
+            page: "Bullet"
+            quote: "We define bullet games as those where each player gets less than three minutes total time in a 40-move game."
 sources:
   - work: fide-laws-of-chess
     page: Article 6.3.1

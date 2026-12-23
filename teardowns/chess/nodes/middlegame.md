@@ -13,6 +13,8 @@ children:
   - worst-piece
   - king-attack
   - exchanges
+  - defending-worse
+  - tournament-situation
 at: [0, -0.18, 0]
 links:
   - {to: position, rel: see also}

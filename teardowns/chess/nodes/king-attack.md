@@ -23,11 +23,14 @@ variants:
     items:
       - id: attack-greek-gift
         name: Greek Gift
-        plain: "Sacrifice a bishop on h7 or h2 to expose the enemy king and begin a supported attack."
+        plain: "Sacrifice a bishop on h7 or h2 to expose the enemy king and begin a supported attack. It usually fails when the defender guards h7 or can bring a piece to cover it."
         sources:
           - work: chess-com-greek-gift
             page: What Is The Greek Gift?
             quote: "In chess, the Greek Gift is a common sacrifice designed to expose the enemy king and start a devastating attack."
+          - work: chess-com-greek-gift
+            page: "article"
+            quote: "If Black had the possibility of bringing more pieces to the kingside (especially to cover the h7-square), the Greek Gift wouldn't work."
       - id: attack-pawn-storm
         name: Pawn storm
         plain: "Advance connected pawns repeatedly, usually on a flank, to open lines and attack the opponent."

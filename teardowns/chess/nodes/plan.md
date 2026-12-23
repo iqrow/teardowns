@@ -19,7 +19,7 @@ variants:
     items:
       - id: plan-minority-attack
         name: Minority attack
-        plain: "Use a smaller pawn group against a larger pawn majority to force a favorable structural weakness, classically in the Carlsbad structure."
+        plain: "Use a smaller pawn group against a larger pawn majority to force a favorable structural weakness, classically in the Carlsbad structure. It bites less once the light-squared bishops are gone and a black knight can settle on c4."
         why: A smaller pawn group attacking a larger majority defines it; the Carlsbad structure is only its classic setting.
         sources:
           - work: chess-com-minority-attack
@@ -28,10 +28,16 @@ variants:
           - work: chess-com-minority-attack
             page: What Is A Minority Attack?
             quote: "The purpose of a minority attack is to favorably change the pawn structure with the intention of creating a structural weakness"
+          - work: craze-carlsbad-plans
+            page: "Black's Plan B1"
+            quote: "if the light-squared bishops were traded, the minority attack becomes less effective, as Black can occupy the fresh outpost on c4"
       - id: plan-central-break-e4
         name: Carlsbad e3-e4 central break
-        plain: "Prepare the e3-e4 central break, usually with f3, to gain space in the center."
+        plain: "Prepare the e3-e4 central break, usually with f3, to gain space in the center. Choose it with the king's knight on e2. With that knight on f3 the f-pawn cannot support e4, and White is often left with an isolated pawn."
         sources:
+          - work: craze-carlsbad-plans
+            page: "White's Plan C"
+            quote: "This plan is typically less effective with the knight on f3."
           - work: chess-com-carlsbad-structure
             page: Carlsbad Pawn Structure Plans
             quote: "Another common plan in the Carlsbad pawn structure is to play for the central break with e3-e4, usually with the help of the f-pawn moving to f3 to support the e4-push."

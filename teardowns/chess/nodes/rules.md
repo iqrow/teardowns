@@ -12,6 +12,7 @@ children:
   - check-and-mate
   - special-moves
   - draw-rules
+  - claims
 at: [0, 0.22, 0]
 sources:
   - work: fide-laws-of-chess
