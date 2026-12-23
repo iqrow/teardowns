@@ -7,7 +7,7 @@ does: "Makes good decisions look competent by finding routes, respecting terrain
 ask: "Can the unit reach the chosen place, and does its route still look intentional when the world changes?"
 cues: ["A route line over walkable ground", "Units slowing, separating and turning around obstacles", "A group arriving without collapsing into one point"]
 trouble: "Units get stuck, take absurd detours, collide, bunch up or arrive too late for the decision that sent them."
-children: [pathfinding, navigation-graph, path-cost, steering, group-movement]
+children: [pathfinding, navigation-graph, path-cost, steering, group-movement, blocked-paths]
 pattern: pattern-hierarchical-control
 at: [-0.25, 0.7, 0.04]
 sources:
