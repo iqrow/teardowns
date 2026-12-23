@@ -1,6 +1,6 @@
 ---
 term: Baker's yeast
-aka: [commercial yeast, Saccharomyces cerevisiae, packet yeast]
+aka: [commercial yeast, Saccharomyces cerevisiae, packet yeast, fast-action yeast, rapid-rise yeast, easy-bake yeast]
 kind: part
 plain: A selected strain of the yeast Saccharomyces cerevisiae, sold fresh or dried.
 does: Produces rapid gas and raises dough quickly.
@@ -26,11 +26,24 @@ variants:
             quote: "Active dry yeast, compared to instant yeast, is considered more “moderate.” It gets going more slowly, but eventually catches up to instant … Thus, it’s no longer necessary to dissolve active dry yeast in warm water before using — feel free to mix it with the dry ingredients, just as you do instant yeast."
       - id: instant-yeast
         name: Instant yeast
-        plain: Finer dried yeast that dissolves more quickly and gets going faster than active dry yeast.
+        plain: "Finer dried yeast that dissolves more quickly and gets going faster than active dry yeast. RapidRise, one brand of it, starts faster and gives out sooner, so King Arthur prefers other brands for a long rise."
         sources:
           - work: king-arthur-baking-the-comprehensive-guide-to
             page: "The comprehensive guide to baking with yeast"
             quote: "Instant yeast : This yeast is manufactured to a smaller granule size than active dry. Thus, with more surface area exposed to the liquid in a recipe, it dissolves more quickly, and gets going faster than active dry."
+          - work: king-arthur-baking-the-comprehensive-guide-to
+            page: "RapidRise, instant, bread machine yeast"
+            quote: "We find RapidRise is faster out of the gate than SAF or Red Star, but it gives out sooner. And since we like to give our loaves leisurely rises (a long rise brings out bread’s flavor), we like SAF or Red Star"
+      - id: osmotolerant-yeast
+        name: "Osmotolerant yeast"
+        plain: "Dry yeast bred to work with little free water, sold as SAF Gold. Choose it when sugar is about 10 to 30% of the flour. In a lean dough ordinary instant yeast does the job."
+        sources:
+          - work: king-arthur-baking-the-comprehensive-guide-to
+            page: "What’s gold yeast?"
+            quote: "SAF Gold works best when the amount of sugar is between 10% and 30% of the amount of the flour, by weight"
+          - work: king-arthur-baking-the-comprehensive-guide-to
+            page: "What’s gold yeast?"
+            quote: "The yeast cells in SAF Gold are bred to require less liquid to function, so they’re better able to withstand sugar’s greedy ways with water."
 sources:
   - work: king-arthur-baking-yeast
     page: "Yeast"
