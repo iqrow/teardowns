@@ -14,7 +14,7 @@ variants:
     items:
       - id: limit-happiness
         name: "Happiness"
-        plain: "Each citizen adds unhappiness, and citizens past the limit eat but refuse to work. Fix it first when citizens stand idle: add temples or luxury goods, or station troops under a rule that rewards them. Growing past the limit only adds mouths."
+        plain: "In Civilization IV, each citizen adds unhappiness, and citizens past the limit eat but refuse to work. Fix it first when citizens stand idle: add temples or luxury goods, or station troops under a rule that rewards them. Growing past the limit only adds mouths."
         sources:
           - work: 2k-civ4-manual
             page: "Happiness Display"
@@ -25,20 +25,20 @@ variants:
             url: "https://sullla.com/Civ4/RBPB2-6.html"
       - id: limit-health
         name: "Health"
-        plain: "Each point of ill health past the limit costs one more food. Fix it when the food surplus shrinks as the city grows: fresh water, aqueducts and varied food help. A city pushed too far begins to starve."
+        plain: "In Civilization IV, each point of ill health past the limit costs one more food. Fix it when ill health passes health: fresh water, aqueducts and varied food help. A city pushed too far begins to starve."
         sources:
           - work: 2k-civ4-manual
-            page: "City Health"
+            page: "Health Display"
             quote: "A city with more unhealthiness than health requires one additional food point for each unhealthy face beyond the health limit."
           - work: 2k-civ4-manual
-            page: "City Health"
+            page: "Health Display"
             quote: "Cities receive health from being constructed on fresh water, from certain buildings like aqueducts and hospitals, and from health resources like wheat and cows."
           - work: 2k-civ4-manual
-            page: "City Health"
+            page: "Health Display"
             quote: "cities that are too unhealthy will not have enough food to support them and will begin to starve."
       - id: limit-housing
         name: "Housing"
-        plain: "The city has room for a set number of citizens, and growth slows sharply near it. Fix it when food is plentiful and the city still grows slowly: farms, fresh water and some buildings add room. Extra food is worth less until there is room."
+        plain: "In Civilization VI, the city has room for a set number of citizens, and growth slows sharply near it. Fix it when food is plentiful and the city still grows slowly: farms and some buildings add room, and so does a site on fresh water. Extra food is worth less until there is room."
         sources:
           - work: 2k-civ6-manual
             page: "Housing"

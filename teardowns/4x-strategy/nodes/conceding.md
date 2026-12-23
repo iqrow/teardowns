@@ -1,11 +1,11 @@
 ---
 term: "Calling a decided game"
-aka: ["conceding", "resigning", "mop-up", "winning early"]
+aka: ["conceding", "resigning", "surrender", "mop-up", "winning early"]
 kind: process
 plain: "A way to stop when everyone can see who has won, before the formal victory arrives."
 does: "Cuts the turns that no longer change the result."
 ask: "Once the winner is clear, how many more turns must be played, and who has to agree to stop?"
-trouble: "The result is known, some players want to stop and others do not, and the game ends in an argument."
+trouble: "The result is known, but some players want to go on, so the game drags until something else ends it."
 links:
   - {to: late-game, rel: see also}
   - {to: victory-conditions, rel: see also}
@@ -27,11 +27,15 @@ variants:
             url: "https://sullla.com/Civ4/RBPB2-12.html"
       - id: exit-double
         name: "Runaway lead"
-        plain: "The game ends when the leader's score is twice the next best. Choose it against the computer, where nobody can agree to concede. It is only as good as the score, which must count what wins the game."
+        plain: "The game ends when the leader has twice the score of the next empire and more than half the points needed to win. Choose it against the computer, where nobody can agree to concede. Without the second condition, an early lead of 8 to 4 would end the game."
         sources:
           - work: soren-johnson-old-world-the-end
             quote: "Victory points also handle the opposite situation, where the player starts to dominate, via double victory, which triggers when the player doubles the score of the next closest AI. Double victory helps Old World avoid the worst of a common problem once victory is certain but the player still needs to push End Turn fifty more times."
-            flag: "the warning about the score is inferred"
+            flag: "the advice on when to choose it is inferred"
+          - work: old-world-manual
+            page: "Winning the Game, p. 17"
+            quote: "having more VPs than half the total amount needed, and having twice as many VPs as the Nation in second place (Double Victory)"
+            flag: "the example of 8 to 4 is worked from this rule"
       - id: exit-limit
         name: "Turn limit"
         plain: "The highest score wins on a fixed turn. Choose it when players must know how long the game will take. A known end also lets a player who cannot win choose who does: see Kingmaking."
@@ -46,7 +50,7 @@ variants:
 sources:
   - work: explorminate-end-game-follies
     page: "The End Game and Its Follies"
-    quote: "The tedium of the “mop-up” phase where everything’s a foregone conclusion and you’re in micro-management nightmare land is certainly well known."
+    quote: "most games are decided well before the end game takes place. It’s simply a matter of sticking with it to conclude the game."
   - work: sullla-rbpb2
     page: "Part 13"
     quote: "In retrospect, I wish that we had all accepted Nakor’s proposal to end the game a couple turns earlier."

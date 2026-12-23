@@ -3,7 +3,7 @@ term: "Double move"
 aka: ["turn timer tactics", "playing the clock", "who moves first", "simultaneous turns in a war"]
 kind: concept
 plain: "In simultaneous turns, a player who moves at the end of one turn and at the start of the next gets two moves in a row before the enemy can answer."
-does: "Makes the real clock part of the war. A game with simultaneous turns needs a rule for it before the first war starts."
+does: "Makes the real clock part of the war. People who share one clock need a rule for it before the first war starts, and for a race to settle a city site."
 ask: "When two players are at war, who may move when, and who settles a dispute?"
 trouble: "Players log in for the last minute of a turn, argue over the clock, and ask a referee to rule."
 links:
@@ -14,7 +14,7 @@ variants:
     items:
       - id: double-split
         name: "Split the clock"
-        plain: "Each side at war gets half of the turn timer and moves only in its half. Choose it when a long game already runs on a timer. It needs exact wording: one group's rules passed 2,000 words and players still broke them by accident."
+        plain: "Each side at war gets half of the turn timer and moves its units only in its half. It is a patch for a game already running on a timer. Say whether production may change outside your half, and what a breach costs. In one Civilization IV game players used the first gap, one team broke an obscure rule without knowing it, and the game ended after an argument over a penalty."
         sources:
           - work: sullla-rbpb2
             page: "Part 5"
@@ -22,14 +22,23 @@ variants:
             url: "https://sullla.com/Civ4/RBPB2-5.html"
           - work: sullla-rbpb2
             page: "Part 11"
-            quote: "Now I wouldn’t object to this if the ruleset were easy to understand, however Krill’s list of rules was over 2000 words in length, and becoming increasingly byzantine in complexity."
+            quote: "As it turns out, we had run afoul of one of the more obscure rules written by Krill"
             url: "https://sullla.com/Civ4/RBPB2-11.html"
+          - work: sullla-rbpb2
+            page: "Part 5"
+            quote: "However, those teams would also have the right to whip cities whenever they wished, including when it was not “their turn.”"
+            url: "https://sullla.com/Civ4/RBPB2-5.html"
+          - work: sullla-rbpb2
+            page: "Part 12"
+            quote: "When that vote failed to go through, and with the momentum of this game irretrievably damaged by two weeks of bickering and rules lawyering, we resigned from the game."
+            url: "https://sullla.com/Civ4/RBPB2-12.html"
       - id: double-sequential
         name: "Take turns while at war"
         plain: "Everyone moves together in peace, and players at war move one after another. Choose it when most turns are peaceful and the players are online together. In a long war the waiting comes back."
         sources:
           - work: gamewatcher-civ5-turn-modes
             quote: "turns are simultaneous as they’ve worked in the past, but when wars are declared, any players involved in the wars switch to sequential until the war is resolved. All other uninvolved players still play simultaneous."
+            flag: "the advice on when to choose it is inferred"
           - work: gameskinny-civ6-multiplayer
             quote: "Civilization V‘s ‘Hybrid Mode’ (simultaneous turns during peace) is coming back as Dynamic Moves"
             flag: "a report from a preview stream before release"
@@ -53,5 +62,9 @@ sources:
     page: "Part 12"
     quote: "Nakor had already moved his units before we could play our turn on Turn 220, so we could not attack and declare war on Turn 221 because that would be an illegal double move."
     url: "https://sullla.com/Civ4/RBPB2-12.html"
+  - work: sullla-rbpb2
+    page: "Part 11"
+    quote: "It wasn’t against the rules, which only prohibited that sort of move when at war or when involved in a settling race."
+    url: "https://sullla.com/Civ4/RBPB2-11.html"
 at: [-0.25, 0.42, 0.1]
 ---

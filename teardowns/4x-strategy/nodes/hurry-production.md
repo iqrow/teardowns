@@ -3,13 +3,13 @@ term: "Hurrying production"
 aka: ["rush buying", "whipping", "chopping", "buyout", "finish it now"]
 kind: knob
 plain: "Paying something other than time to finish a unit or building early."
-does: "Lets a city answer a threat or win a race this turn, at a price it feels for many turns after."
+does: "Lets a city answer a threat or win a race at once or by the next turn, at a price it feels later."
 ask: "What does finishing now save, and what does the price take away later?"
 cues: ["A finish-now button with a price beside the item", "City size dropping as a unit appears"]
 trouble: "Every city is whipped small, unhappy citizens stop working, and the emergency is paid for long after it ends."
 links:
   - {to: build-queue, rel: controls}
-  - {to: city-growth, rel: lowers}
+  - {to: city-growth, rel: see also}
 variants:
   - label: "Price"
     items:
@@ -30,7 +30,7 @@ variants:
             url: "https://sullla.com/Civ4/RBPB2-6.html"
       - id: hurry-gold
         name: "Gold"
-        plain: "Pay money to finish the item. Choose it when the treasury is full and the item is nearly done, since the price can fall as the work progresses. The same gold is wanted for research and for the army."
+        plain: "Pay money to finish the item. Choose it when the treasury is full and the item is nearly done: in Endless Legend the price falls as the work progresses. The same gold is wanted for research and for the army."
         sources:
           - work: endless-legend-manual
             page: "Buying out"
@@ -51,7 +51,7 @@ variants:
             quote: "This allowed us to knock out the wonder from start to finish in ten turns, making use of a double-whip and four forest chops."
             url: "https://sullla.com/Civ4/RBPB2-7.html"
           - work: 2k-civ4-manual
-            page: "Worker Actions"
+            page: "Worker Action Icons, Action List"
             quote: "Chop Down a Forest: Remove the forest."
 sources:
   - work: 2k-civ4-manual

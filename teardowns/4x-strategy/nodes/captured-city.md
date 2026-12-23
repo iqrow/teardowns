@@ -25,7 +25,7 @@ variants:
             quote: "You have total control over the city, just as if you had constructed the city yourself."
           - work: sullla-rbpb2
             page: "Part 7"
-            quote: "Rather, we were simply suffering from very high costs as a result of our military expansion. Ideally, we would have increased in size gradually, rather than making this abrupt leap from five to eight cities."
+            quote: "On Turn 124, we were making a mere 11 gold/turn at 0% science! … Rather, we were simply suffering from very high costs as a result of our military expansion. Ideally, we would have increased in size gradually, rather than making this abrupt leap from five to eight cities."
             url: "https://sullla.com/Civ4/RBPB2-7.html"
       - id: fate-puppet
         name: "Puppet"
@@ -39,7 +39,7 @@ variants:
             quote: "You can annex a puppet city at any time."
       - id: fate-raze
         name: "Raze"
-        plain: "Destroy the city. Choose it when the upkeep would cost more than you can pay, or when the enemy is likely to take the city back. It is final, and other empires may hold it against you: in Civilization VI it triples the warmonger score."
+        plain: "Destroy the city. Choose it when the upkeep would cost more than you can pay, or when the enemy is likely to take the city back. It is final, and other empires may hold it against you: in the Civilization VI manual at release, it triples the warmonger score. Capitals cannot be razed there."
         sources:
           - work: sullla-rbpb2
             page: "Part 9"
@@ -52,15 +52,18 @@ variants:
           - work: 2k-civ6-manual
             page: "Destroying the City"
             quote: "Destroying a city, while it may make you feel good, can have dramatic diplomatic consequences. Your warmongering score is tripled with other civs if you raze a city"
+          - work: 2k-civ6-manual
+            page: "Indestructible Cities"
+            quote: "capital cities cannot be destroyed by anyone"
       - id: fate-liberate
         name: "Liberate"
-        plain: "Give the city back to its first owner. Choose it when that owner's support is worth more than the city: in Civilization V a liberated city-state votes for its liberator. You get no land and no output."
+        plain: "Give the city back to its first owner. Choose it when that owner's support is worth more than the city: in the original Civilization V rules, a liberated city-state always votes for you in the United Nations. You get no land and no output."
         sources:
           - work: 2k-civ5-manual
             page: "Liberation"
             quote: "If you take a city-state that has been captured by another civilization, you have the choice to annex the city-state, make it a puppet, or liberate it."
           - work: 2k-civ5-manual
-            page: "City-States"
+            page: "Who Votes?"
             quote: "City-States vote for the civilization with the best relations, unless they’ve been liberated, in which case they vote for their liberator."
 sources:
   - work: 2k-civ5-manual

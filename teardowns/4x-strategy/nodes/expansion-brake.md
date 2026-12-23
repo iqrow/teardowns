@@ -18,7 +18,7 @@ variants:
     items:
       - id: brake-maintenance
         name: City maintenance
-        plain: "Each city costs gold per turn, and the cost scales with the total number of cities. Choose it to make small, undeveloped cities a loss while a strong core can still carry a few. An empire that gains several cities at once in a war feels it hardest."
+        plain: "Each city costs gold per turn, and the cost scales with the total number of cities. Choose it to make small, undeveloped cities a loss while a strong core can still carry a few. An empire that gains several cities at once in a war can be left short of money."
         sources:
           - work: soren-johnson-water-finds-a-crack
             page: Water Finds a Crack

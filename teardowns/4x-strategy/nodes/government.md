@@ -15,7 +15,7 @@ variants:
     items:
       - id: gov-revolution
         name: "Revolution"
-        plain: "Any unlocked rule can replace another, at the price of some turns of anarchy and a wait before the next change. Choose it when players should be able to turn the empire to war or growth, but not every turn. Anarchy stops production and cuts income, so a change in the middle of a crisis hurts most."
+        plain: "Any unlocked rule can replace another, at the price of some turns of anarchy and a wait before the next change. Choose it when players should be able to turn the empire to war or growth, but not every turn. Anarchy stops production and cuts income, so a change in the middle of a crisis hurts most. A Civilization IV leader with the Spiritual trait skips it."
         sources:
           - work: 2k-civ4-manual
             page: "Revolution and Anarchy"
@@ -24,6 +24,9 @@ variants:
             page: "Delay Period"
             quote: "Your citizens can only endure so much change – once you have changed civics you must wait a few turns before you can change them again."
             flag: "the advice on when to choose it is inferred from this rule"
+          - work: 2k-civ4-manual
+            page: "Leader Traits"
+            quote: "Spiritual Effect: No anarchy Construct at 1/2 Production Cost: Temples"
       - id: gov-tree
         name: "Policy tree"
         plain: "Culture buys policies one after another, and each costs more than the last. Choose it when picks should add up to a lasting identity. It answers a sudden war poorly, because the next pick waits for more culture."
@@ -37,11 +40,15 @@ variants:
             flag: "the advice on when to choose it is inferred from this rule"
       - id: gov-slots
         name: "Slots and cards"
-        plain: "The government sets how many slots of each type there are, and policy cards fill them. Choose it when players should adjust often: a change is free on the turn a new civic arrives and costs gold on other turns. It rewards planning: a player can swap cards some turns before a war to build its army."
+        plain: "The government sets how many slots of each type there are, and policy cards fill them. Choose it when players should adjust often: a change is free when a new civic unlocks a card or a government, and costs gold at other times. Going back to a government used before brings anarchy. It rewards planning: a player can swap cards some turns before a war to build its army."
         sources:
           - work: 2k-civ6-manual
+            page: "Gaining Social Policies"
+            quote: "Any time a new Government or Policy is unlocked from the Civics tree, you will have the opportunity to re-slot or change your Government for free"
+            flag: "the advice on when to choose it is inferred"
+          - work: 2k-civ6-manual
             page: "Governments"
-            quote: "You may change governments at any time, but it is free on the turn where you have unlocked a civic. Any other turn, you will have to pay a gold cost."
+            quote: "If you choose to revert to a government you had previously activated, your city will incur Anarchy, losing all yields and government bonuses for a number of turns"
           - work: theahura-timing-push
             quote: "About ten turns before unlocking legions, change your cards."
             flag: "Civilization VI; the author writes under a pen name"

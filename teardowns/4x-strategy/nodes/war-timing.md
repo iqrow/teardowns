@@ -3,7 +3,7 @@ term: "War timing"
 aka: ["timing push", "rush", "when to attack", "window of opportunity"]
 kind: process
 plain: "Choosing the turn to attack, so that your best units arrive before the rival has an answer to them."
-does: "Decides many wars before the first battle, because the technology tree makes attackers and defenders strong at different times."
+does: "Makes an attack easier or harder before the first battle, because the technology tree makes attackers and defenders strong at different times."
 ask: "Who gets the stronger unit next, and how many turns are left before that?"
 trouble: "The armies arrive in pieces, or one technology too late, and the defender deals with each in turn."
 links:
@@ -27,11 +27,17 @@ variants:
             url: "https://sullla.com/Civ4/RBPB2-3.html"
       - id: window-push
         name: "Timing push"
-        plain: "Build cheap units first, then upgrade them all on the turn a new technology or civic arrives. Choose it when your upgrade comes before the rival's counter to it. It fails just after the defender gets that counter: in Civilization IV, longbows or drafted muskets."
+        plain: "In Civilization VI, build cheap units and save gold and iron, then upgrade them all on the turn a new technology or civic arrives. Choose it when your upgrade comes before the rival's counter to it. It fails just after the defender gets that counter: in Civilization IV, longbows or drafted muskets."
         sources:
           - work: theahura-timing-push
             quote: "You build up units in the lead up to unlocking the tech/civic. Then you use the bonus from the tech/civic to quickly and cheaply upgrade or improve your units."
             flag: "Civilization VI; the author writes under a pen name"
+          - work: theahura-timing-push
+            quote: "Stop spending any coin or iron."
+          - work: sullla-rbpb2
+            page: "Part 6, Timing on the Tech Tree"
+            quote: "attack when you have Guilds (knights) or Civil Service (maces) and when the other guy doesn’t have longbows yet"
+            url: "https://sullla.com/Civ4/RBPB2-6.html"
           - work: sullla-rbpb2
             page: "Part 6, Timing on the Tech Tree"
             quote: "Conversely, there are also times that are especially bad for offensive warfare: right after the defender gets Feudalism/longbows and Nationalism/drafted muskets being two good examples."

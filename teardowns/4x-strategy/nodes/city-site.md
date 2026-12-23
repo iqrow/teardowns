@@ -22,7 +22,7 @@ variants:
             flag: "low production is the usual cost of such a site, and is inferred"
       - id: role-production
         name: "Production city"
-        plain: "Makes units and wonders. Choose it for hills with iron or horses, then build a forge and barracks. One Civilization IV team turned a captured city with stone, iron and few river tiles into its barracks city and saw no need for commerce there."
+        plain: "Makes units, such as knights. Choose it for hills with iron or horses, then build a forge and barracks. One Civilization IV team turned a captured city with stone, iron and few river tiles into its barracks city and saw no need for commerce there."
         sources:
           - work: 2k-civ4-manual
             page: "Afterwords by Soren Johnson"
@@ -33,11 +33,12 @@ variants:
             url: "https://sullla.com/Civ4/RBPB2-7.html"
       - id: role-specialists
         name: "Specialist city"
-        plain: "Feeds citizens who work inside the city, such as scientists and engineers. Choose it for rich farmland. It depends on a food surplus, so poor land rules it out."
+        plain: "Feeds citizens who work inside the city, such as scientists and engineers. Choose it for rich farmland. It needs a food surplus, wherever that comes from."
         sources:
           - work: 2k-civ4-manual
             page: "Afterwords by Soren Johnson"
             quote: "A settlement in fertile grasslands with wheat and cattle would allow for a high population encouraging city specialists."
+            flag: "that the surplus can come from any source is inferred"
 sources:
   - work: 2k-civ4-manual
     page: Choosing a City Site

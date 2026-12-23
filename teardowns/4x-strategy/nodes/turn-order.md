@@ -1,6 +1,6 @@
 ---
 term: Turn order
-aka: [simultaneous turns, IGOUGO, WEGO, real time with pause]
+aka: [simultaneous turns, asynchronous turns, IGOUGO, WEGO, real time with pause]
 kind: knob
 plain: Whether players move one after another, all at once, or in continuous time that the player can pause.
 does: Sets how long players wait and how they react to each other.
@@ -29,7 +29,7 @@ variants:
             quote: "The standard single-player game is “turn-based,” (see below), while multiplayer games are played in “simultaneous turns.”"
       - id: turn-simultaneous
         name: Simultaneous turns
-        plain: "All players give orders in the same turn, which shortens waiting in multiplayer. Choose it when people play live together. Once two of them are at war, it matters who moves first and last: see Double move."
+        plain: "All players give orders in the same turn, which shortens waiting in multiplayer. Choose it for games between people, live or on a daily timer, where waiting in order would take too long. Once two of them are at war, it matters who moves first and last: see Double move."
         sources:
           - work: age-of-wonders-quick-guide
             page: Turns

@@ -3,7 +3,7 @@ term: "Kingmaking"
 aka: ["throwing the game", "spite play", "petty diplomacy problem", "giving cities away"]
 kind: concept
 plain: "A player who can no longer win decides which rival does, by attacking one of them or handing cities and gold to another."
-does: "Shows whether good play or a beaten player's grudge picks the winner. It can appear in any contest with three or more sides."
+does: "Shows whether good play or a beaten player's grudge picks the winner. It can appear in any contest with three or more sides, and it weakens as more sides join."
 ask: "Can a beaten player still hand the game to someone, and do these players mind?"
 trouble: "A beaten empire gives its last cities to a rival just before they fall, and the attacker gets nothing for the war."
 links:
@@ -14,7 +14,7 @@ variants:
     items:
       - id: king-hide
         name: "Hide the standings"
-        plain: "Keep scores or goals partly secret, so nobody is sure they have lost. Choose it when the map does not already give the answer. An open board shows who is ahead."
+        plain: "Keep scores or goals partly secret, so fewer players are sure they have lost. A tabletop board shows who is ahead; a computer game can hide it."
         sources:
           - work: costikyan-davidson-tabletop
             page: "Lewis Pulsipher, The Three Player Problem, p. 14"
@@ -22,11 +22,11 @@ variants:
             copy: true
           - work: costikyan-davidson-tabletop
             page: "Lewis Pulsipher, The Three Player Problem, p. 14"
-            quote: "Cards naturally hide information, whereas boards naturally reveal information."
+            quote: "Cards naturally hide information, whereas boards naturally reveal information. In this respect, videogames are often more like card games, naturally hiding information from the players."
             copy: true
       - id: king-small
         name: "Keep each turn small"
-        plain: "Limit how much one player can change in a single turn, so a late gift or attack cannot flip the result. A rule that lets whole cities change hands in one turn breaks it."
+        plain: "Limit how much one player can change in a single turn, so a late gift or attack cannot flip the result. Letting a player gift whole cities works against it."
         sources:
           - work: costikyan-davidson-tabletop
             page: "Lewis Pulsipher, The Three Player Problem, p. 14"
@@ -36,9 +36,10 @@ variants:
             page: "Part 10"
             quote: "As far as I can tell, he gifted all the cities on the central island to Holy Rome, Sullla."
             url: "https://sullla.com/Civ4/RBPB2-10.html"
+            flag: "that gifts work against the limit is inferred"
       - id: king-embrace
         name: "Build the game on it"
-        plain: "Let losing players matter to the end and treat their choice as part of the story. Choose it for groups that enjoy bargains and revenge. It is wrong for people who came for a fair contest."
+        plain: "Let losing players matter to the end and treat their choice as part of the story. Choose it for groups that care more about the story than about who wins. It is wrong for people who came for a fair contest."
         sources:
           - work: wehrle-king-me
             page: "session overview"
@@ -47,6 +48,9 @@ variants:
           - work: skeleton-code-machine-kingmaking
             page: "Different players and different types of fun"
             quote: "Some players want a “fair” game of pure competition, and have no interest in narrative, storytelling, or interactions."
+          - work: skeleton-code-machine-kingmaking
+            page: "Different players and different types of fun"
+            quote: "Other players might care more about the story, the emergent narrative, and tales that are told after the game."
 sources:
   - work: costikyan-davidson-tabletop
     page: "Lewis Pulsipher, The Three Player Problem, p. 3"
@@ -56,5 +60,9 @@ sources:
     page: "Part 10"
     quote: "In a repeat of Jowy in our Greek war, Whosit has gifted several cities to his “ally” (who didn’t lift a finger to help him), to deny them as rightful conquests to his enemies."
     url: "https://sullla.com/Civ4/RBPB2-10.html"
+  - work: costikyan-davidson-tabletop
+    page: "Lewis Pulsipher, The Three Player Problem, p. 13"
+    quote: "as there are more separate interests, each player can have less effect on the game as a whole"
+    copy: true
 at: [-0.55, -0.1, 0.02]
 ---

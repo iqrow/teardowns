@@ -32,7 +32,7 @@ assembly:
     adds: [relation-modifiers, deal-table, diplomatic-messaging, message-audience, negotiation-window, agreement-enforcement, strategy-grounded-dialogue, conversation-memory, message-attention, communication-controls]
     makes: diplomacy
   - title: Seat the rivals
-    text: Put AI and human rivals on the map with diplomacy between them. Decide who plays an empire whose player is away.
+    text: Put AI and human rivals on the map with diplomacy between them. In games between people, decide who plays an empire whose player is away.
     adds: [ai-opponent, diplomacy, absent-players]
     makes: rivals
   - title: Make factions differ
@@ -44,7 +44,7 @@ assembly:
     adds: [overlapping-goals]
     makes: one-more-turn
   - title: Shape the turn
-    text: Fill each turn with interesting decisions, choose the turn order and a rule for double moves, add events and cut the busywork.
+    text: Fill each turn with interesting decisions, choose the turn order, add events and cut the busywork. If people move at the same time, add a rule for double moves.
     adds: [interesting-decisions, turn-order, double-moves, micromanagement, events, one-more-turn]
     makes: turn
   - title: Show the empire
@@ -52,7 +52,7 @@ assembly:
     adds: [notifications, tooltips, empire-overview, map-overlays]
     makes: interface
   - title: Close the game
-    text: "Set the victory conditions, then test the last third: catch-up rules, kingmaking, a crisis, the game's length, and a way to stop once the result is clear."
+    text: "Set the victory conditions, then test the last third: catch-up rules, a crisis, the game's length, and a way to stop once the result is clear. In games between people, test for kingmaking too."
     adds: [victory-conditions, late-game, catch-up, kingmaking, endgame-crisis, game-length, conceding]
     makes: victory
   - title: Play the whole game

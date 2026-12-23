@@ -21,7 +21,7 @@ variants:
             quote: "If this strategy turned out to be optimal, then a veteran player would find themselves making the same choices, game after game after game."
       - id: research-cards
         name: Random draw
-        plain: "Each time research starts, the game offers a semi-random hand of available technologies. Choose it to break the one best path, so that each pick is a real decision. Players must be able to see why an option is missing."
+        plain: "Each time research starts, the game offers a semi-random hand of available technologies. Choose it to break the one best path. In Old World each pick is a real decision because the cards not chosen are discarded for a while, and the designer wanted players to see why an option is missing."
         sources:
           - work: stellaris-paradoxwikis-technology
             page: The card system

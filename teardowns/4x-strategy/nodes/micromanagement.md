@@ -18,9 +18,10 @@ variants:
             quote: "In previous versions, this overflow was wasted, which encouraged players to bounce around their citizens each turn to prevent waste."
           - work: soren-johnson-old-world-citizens
             quote: "Of course, new forms of micromanagement sprung up in different places, all in the service of a system which had never delivered much enjoyment in the first place."
+            flag: "the advice to try it first is inferred"
       - id: relief-budget
         name: "Limit the orders"
-        plain: "Give the empire a fixed number of orders each turn, to spend on any unit. Choose it when armies and workers should compete for attention. Players can spend their orders in the wrong place, so units may need a soft cap on moves."
+        plain: "Give the empire a limited pool of orders each turn, to spend on any unit. Choose it when armies and workers should compete for attention. Players can spend their orders in the wrong place, so units may need a soft cap on moves."
         sources:
           - work: soren-johnson-old-world-orders
             quote: "not only were we making actual guns-or-butter decisions every turn, but the strategic space was blown open so wide that it felt like a completely fresh experience."
@@ -34,6 +35,7 @@ variants:
             quote: "Players ask to automate their Workers because they no longer want to make these boring decisions but are still aware that they are going to perform worse if they don’t at least do something with their Workers each turn."
           - work: soren-johnson-old-world-citizens
             quote: "a telltale sign of poor game design is the inevitable addition of an AI to play the game for you."
+            flag: "the advice on when to choose it is inferred"
 sources:
   - work: soren-johnson-water-finds-a-crack
     page: Undervaluing Time
@@ -41,5 +43,6 @@ sources:
   - work: 2k-civ4-manual
     page: Afterwords by Soren Johnson
     quote: "Conversely, what didn’t people like about Civ? Too much micro-management was high on the list."
+deeper: "Automation: city governors, worker automation and sector AI that take orders off the player."
 at: [0.4, 0.2, 0.3]
 ---
