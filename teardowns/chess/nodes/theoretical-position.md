@@ -39,11 +39,14 @@ variants:
             quote: "The defending side should try to reach the Philidor position; the attacking side should try to reach the Lucena position."
       - id: ending-king-pawn
         name: "King and pawn against king"
-        plain: "Usually a draw if the defending king blocks the square in front of the pawn. A win if the attacking king gets well ahead of its pawn first, as in the drawing. A pawn on an edge file is the exception."
+        plain: "Usually a draw if the defending king blocks the square in front of the pawn. A win if the attacking king keeps the defender off the two squares in front of the pawn, as in the drawing. A pawn on an edge file is the exception."
         sources:
           - work: wikipedia-chess-endgame
             page: "King and pawn versus king"
             quote: "A draw results if the defending king can reach the square in front of the pawn or the square in front of that (or capture the pawn)."
+          - work: wikipedia-chess-endgame
+            page: "King and pawn versus king"
+            quote: "If the attacking king can prevent that, the king will assist the pawn in being promoted to a queen or rook, and checkmate can be achieved."
       - id: ending-opposite-bishops
         name: "Opposite-coloured bishops"
         plain: "Each side has one bishop and they run on different colours. Two extra pawns may still not win, so the side that is behind wants this ending. The drawing is a draw with two extra pawns."

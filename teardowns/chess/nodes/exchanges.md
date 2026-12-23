@@ -26,17 +26,20 @@ variants:
     items:
       - id: trade-ahead
         name: "Ahead in material"
-        plain: "Trade pieces and keep pawns. There are exceptions. With two rooks each, keep both. With opposite-coloured bishops, keep the other pieces. With all the pawns on one wing, trade pawns to make a passed pawn."
+        plain: "Trade pieces and keep pawns. There are exceptions. In an ending with two rooks each and pawns, the side with more pawns keeps both rooks. With opposite-coloured bishops, keep the other pieces. With all the pawns on one wing, trade pawns to make a passed pawn."
         sources:
           - work: wikipedia-chess-endgame
             page: "General considerations"
             quote: "Generally, the player having a material advantage tries to exchange pieces but avoids exchanging pawns in the endgame."
           - work: wikipedia-chess-endgame
             page: "General considerations"
+            quote: "Endings in which both sides have two rooks and some pawns – the player with more pawns should not exchange a pair of rooks"
+          - work: wikipedia-chess-endgame
+            page: "General considerations"
             quote: "Endings in which both sides have bishops on opposite colors with other pieces – the stronger side should avoid exchanging the other pieces"
       - id: trade-behind
         name: "Behind in material"
-        plain: "Trade pawns and keep pieces, unless giving up a piece reaches a known draw. In the drawing Black draws only by taking the g-pawn. In a 2016 title playoff Karjakin did the opposite and gave his rook for a bishop, because the ending left was a fortress."
+        plain: "Trade pawns and keep pieces, unless giving up a piece reaches a known draw. In the drawing Black draws only by taking the g-pawn. In a 2016 title playoff Karjakin began the ending level on the count but under pressure. He later gave his rook for a bishop, because the ending left was a fortress."
         why: "The count of material decides it. A player who is behind but attacking may need the pawns to stay."
         sources:
           - work: wikipedia-chess-endgame
@@ -45,10 +48,13 @@ variants:
             flag: "States the stronger side’s rule. The advice for the weaker side is its mirror image."
           - work: wikipedia-wcc-2016
             page: "Tie-break games"
+            quote: "While materially equal in value, the open nature of the position gave the bishops great scope, and Carlsen had all the winning chances."
+          - work: wikipedia-wcc-2016
+            page: "Tie-break games"
             quote: "He then exchanged his rook for one of the bishops, ensuring the draw."
       - id: trade-opposite-bishops
         name: "Into opposite-coloured bishops"
-        plain: "The defender a pawn down offers to trade everything else. The attacker should decline and keep the rooks or queens on."
+        plain: "The defender a pawn down offers to trade everything else. The attacker should decline and keep the rooks or queens on. In the drawing White’s bishop blocks the file, so the rooks stay on."
         sources:
           - work: wikipedia-opposite-bishops
             page: "introduction"

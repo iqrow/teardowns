@@ -20,12 +20,15 @@ variants:
     items:
       - id: need-win
         name: "Only a win will do"
-        plain: "Avoid early simplification and let pressure build. In the last game of the 1987 match Kasparov needed a win to keep his title. He set out to play a long game and won."
+        plain: "Keep the tension and let pressure build. In the last game of the 1987 match Kasparov needed a win to keep his title. He set out to play a long game and won."
         why: "The score makes it a must-win game. Playing for a win from move one because you like attacking is a style."
         sources:
           - work: checkmat-must-win
             page: "Conclusions and Practical Advice"
             quote: "Excessive aggression, especially with Black, often leads to a quick collapse. Pressure must build gradually."
+          - work: checkmat-must-win
+            page: "Example No. 3"
+            quote: "He maintained the tension"
           - work: chessbase-secret-24th-game
             page: "introduction"
             quote: "After 23 games, the score was 12–11 in Karpov’s favor, putting Kasparov in a must-win situation to retain his title."

@@ -8,7 +8,7 @@ aka:
   - "referee"
 kind: concept
 plain: "Who has to speak up when something happens at the board: you, your opponent or the arbiter."
-does: "Decides results the position alone does not. A repetition is worth nothing until someone claims it, and a touched piece has to move."
+does: "Decides results the position alone does not. A threefold repetition is worth nothing until someone claims it, and a touched piece has to move if it legally can."
 ask: "Does this happen by itself, or must someone claim it before the next move?"
 cues:
   - "A player stops the clock and calls the arbiter"
@@ -40,7 +40,7 @@ variants:
             quote: "If one or both of the following occur(s) then the game is drawn: 9.6.1 the same position has appeared, as in 9.2.2 at least five times."
       - id: claim-illegal-move
         name: "An illegal move was played"
-        plain: "In a classical game the position goes back to before the move and the opponent gets two extra minutes. A second one by the same player loses. In rapid and blitz with few arbiters the penalty is one minute, and the move stands if the opponent does not claim before replying and the arbiter does not step in."
+        plain: "In a classical game the position goes back to before the move and the opponent gets two extra minutes. A second one by the same player loses. In rapid, and in blitz with few arbiters, the penalty is one minute. With few arbiters the move also stands if the opponent does not claim before replying and the arbiter does not step in."
         sources:
           - work: fide-laws-of-chess
             page: "Article 7.5.5"

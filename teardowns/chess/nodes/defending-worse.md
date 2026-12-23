@@ -28,17 +28,23 @@ variants:
           - work: wikipedia-swindle
             page: "Practical considerations"
             quote: "\"Grim defence\" involves finding some way to hang on, often by liquidating to an ending."
+          - work: wikipedia-swindle
+            page: "Practical considerations"
+            quote: "In a losing position, you cannot passively wait for your opponent to squeeze you to death."
       - id: defend-confuse
         name: "Create confusion"
-        plain: "Look for counterplay: give up material if needed to get active pieces and awkward threats. In the drawing Black offers the g-pawn to open the h-file. Choose it when quiet play loses anyway. In a position you could have held, it can turn a small disadvantage into a loss."
+        plain: "Look for counterplay: give up material if needed to get active pieces and awkward threats. In the drawing Black is losing and offers the g-pawn to open the h-file: a White player who takes it loses a rook. Choose it when quiet play loses anyway. In a position you could have held, it can turn a small disadvantage into a loss."
         why: "The aim is to make the opponent’s choices hard, even at a cost in material. A sound sacrifice from a good position is an attack."
         sources:
           - work: wikipedia-swindle
             page: "Practical considerations"
             quote: "\"gain the initiative, even at material cost, hoping to stir up complications and cause the opponent to go wrong.\""
+          - work: wikipedia-swindle
+            page: "Practical considerations"
+            quote: "you should be sure that your position is really bad enough to warrant such drastic measures."
       - id: defend-swindle
         name: "Swindle"
-        plain: "Set a trap that turns a lost game into a draw or a win if the opponent relaxes. In the drawing White has no moves except with the rook, so giving it away forces stalemate."
+        plain: "Set a trap that turns a lost game into a draw or a win if the opponent relaxes. In the drawing White can move only the rook. It checks again and again, and taking it is stalemate while the black queen stays on f2, so the game is a draw."
         why: "The game must be lost before the trap. The same trick from an equal position is an ordinary trap."
         sources:
           - work: wikipedia-swindle
