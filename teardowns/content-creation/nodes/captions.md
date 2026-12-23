@@ -23,7 +23,7 @@ variants:
     items:
       - id: cap-word
         name: One word at a time
-        plain: "Large words, burned in, that pop on as they are spoken. Choose it for a moment where the timing of a word matters, such as a punch line or a song. For ordinary speech, the BBC’s subtitle rules show whole phrases."
+        plain: "Large words, burned in, that pop on as they are spoken. Choose it for a moment where the timing of a word matters, such as a punch line or a song. For subtitles prepared in advance, the BBC’s rules normally show each one as a whole block."
         sources:
           - work: bbc-subtitle-guidelines
             page: "19.1 Use only when necessary"

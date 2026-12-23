@@ -37,7 +37,7 @@ variants:
             quote: "Avoid lighting scenes - rely on available light unless placing a light is absolutely necessary for exposure."
       - id: window
         name: Window light
-        plain: "A window beside the subject can serve as the key. It is free. Choose it for a short shoot. The light moves with the sun and the clouds, so shots taken hours apart will not match."
+        plain: "A window beside the subject can serve as the key. It is free. Choose it for a short shoot. The light changes with the sun and the clouds, so shots taken hours apart may not match."
         sources:
           - work: descript-video-lighting
             page: Window as a key light

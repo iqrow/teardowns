@@ -24,7 +24,7 @@ variants:
     items:
       - id: fix-note
         name: "Correction card"
-        plain: "Write “Correction:” in the description, in English, then the time and the right fact on the next line. A “View Corrections” card pops up at that moment, and a viewer who taps it is taken to your note. Choose it when one name, date or figure is wrong and the rest stands. The wrong words still play, and a channel with an active strike cannot use it."
+        plain: "Write “Correction:” in the description, in English and below any chapters, then the time and the right fact on the next line. A “View Corrections” card pops up at that moment, and a viewer who taps it is taken to your note. Choose it when one name, date or figure is wrong and the rest stands. The wrong words still play, and a channel with an active strike cannot use it."
         sources:
           - work: youtube-blog-corrections
             quote: "Type in the timestamp for where you want the correction to appear (just like you would for a chapter), and then add some text to explain the correction."
@@ -37,6 +37,9 @@ variants:
             quote: "For corrections in your video, add “Correction:” or “Corrections:” Correction or Corrections must be in English regardless of the language of the video or the rest of the description. On a separate line, you can add the timestamp and explanation of your correction."
           - work: youtube-help-edit-video-settings
             page: "Description"
+            quote: "This section should appear after any video chapters."
+          - work: youtube-help-edit-video-settings
+            page: "Description"
             quote: "When your audience watches your video, a View Corrections info card will appear."
           - work: youtube-blog-corrections
             quote: "If they hit the info box, they’ll be taken to the correction entry in the description"
@@ -44,7 +47,7 @@ variants:
             quote: "You got a name or place wrong, fact or spec, misspoke or just plain messed up."
       - id: fix-text
         name: "Edit the words around it"
-        plain: "Change the title or the description. Choose it when the video is right and the mistake is beside it, such as a missing credit. A plain edit does not reach an error that is spoken or shown: use a correction card for that."
+        plain: "Change the title or the description. Choose it when the video is right and the mistake is beside it, such as a missing credit. A plain edit does not reach an error that is spoken or shown. Use one of the other fixes for that."
         sources:
           - work: traditional-animation-donald-duck-hot-ones
             quote: "After numerous complaints, Hot Ones has included both Animator and Producer credits into their episode featuring Donald Duck into the Youtube Description."

@@ -4,10 +4,10 @@ aka:
   - Content ID claim
   - claimed video
 kind: process
-plain: "A notice on YouTube that someone says your video uses something they own. The Checks page can find it before you publish. A claim falls on the one video. A strike is different: the video was removed after a legal request, and three in 90 days can end the channel."
+plain: "A notice on YouTube that someone says your video uses something they own. The Checks page can find it before you publish. A claim affects the one video and usually leaves your channel alone. A strike is different: the video was removed after a legal request, and three in 90 days can end the channel."
 does: "Lets the owner earn from your video, track it or block it."
 ask: "Is the claim right? If not, which valid reason do I have to dispute it?"
-trouble: "Disputing with no valid reason, such as having credited the owner. The owner can then ask for removal, and a valid request brings a strike. A strike has its own answers: Copyright School, a retraction or a counter notification."
+trouble: "Disputing with no valid reason, such as having credited the owner. The owner can then ask for removal, and a valid request brings a strike. A strike has its own answers: Copyright School, which lets it expire after 90 days, a retraction, or a valid counter notification."
 at: [-0.31, 0.02, -0.04]
 links:
   - {to: rights-clearance, rel: see also}

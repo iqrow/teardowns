@@ -70,7 +70,7 @@ variants:
             quote: "SA Adaptations must be shared under the same terms."
       - id: route-public-domain
         name: "Use the public domain"
-        plain: "Use a work whose copyright has run out. Look here first for old material. The date differs by country: The Little Prince is free where protection ends 70 years after the author’s death, but may still be protected where it lasts longer. A new translation of an old book can still be protected."
+        plain: "Use a work whose copyright has run out. Look here first for old material. The date differs by country: The Little Prince is free where protection ends 70 years after the author’s death, but it is still under copyright in the US and France. A new translation of an old book can still be protected."
         sources:
           - work: wipo-rights-clearance
             url: https://www.wipo.int/web-publications/rights-clearance-a-guide-for-independent-filmmakers/en/3-rights-assessed-during-clearance.html
@@ -84,6 +84,8 @@ variants:
             url: https://www.wipo.int/web-publications/rights-clearance-a-guide-for-independent-filmmakers/en/3-rights-assessed-during-clearance.html
             page: "3 Rights assessed during clearance"
             quote: "The Little Prince is in the public domain in those countries that have a term of protection of 70 years since the author died in 1944."
+          - work: wikipedia-the-little-prince
+            quote: "The book will remain under copyright in the US until 2039 … and will remain in copyright in France until 2033 or 2045"
       - id: route-exception
         name: "Rely on an exception"
         plain: "Fair use in the US, fair dealing in the UK, Canada and Australia. Consider it when you are commenting on or criticising the thing you show. It is a risk you take on: the rules differ by country, and a court decides. In the US, a copy that adds nothing new probably fails."
