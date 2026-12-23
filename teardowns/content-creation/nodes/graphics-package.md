@@ -53,12 +53,12 @@ variants:
             quote: "The pointer is not included in the calculation."
       - id: gfx-element-chart
         name: Chart
-        plain: An animated infographic uses motion to bring data and charts to life.
-        why: It counts as a chart when it uses motion to bring data and charts to life, whatever the subject, palette or chart shape.
+        plain: An animated infographic, such as a chart whose bars grow on screen.
+        why: It counts as a chart when it shows data as a picture, whatever the subject, palette or chart shape.
         sources:
-          - work: adobe-motion-graphics-definition
-            page: Using motion graphics to inform the world
-            quote: "Many designers began to animate their flat infographics to tell more engaging stories that used motion to bring data and charts to life."
+          - work: blackmagic-fusion-motion-graphics
+            page: The Fastest Way to Create Effects
+            quote: "Fusion lets you quickly design lower thirds, animate 3D infographics or pull perfectly clean keys on a green screen shot."
       - id: gfx-element-logo-sting
         name: Logo sting
         plain: An animated logo mark that brings a brand's logo to life.
@@ -76,9 +76,8 @@ variants:
             page: Add end screens to videos
             quote: "End screens can be added to the last 5–20 seconds of a video. You can use them to promote other videos, encourage viewers to subscribe, and more."
 sources:
-  - work: adobe-after-effects-motion-graphics-templates
-    page: Work with Motion Graphics templates
-    quote: "Motion Graphics templates can include various motion graphics elements packaged as templates with easy-to-use controls along with the source images, videos, and pre-comps necessary to maintain consistent design across your projects."
+  - work: jarle-leirpoll-mogrt-guide
+    quote: "They want the user to only be able to choose between a limited number of colors and fonts, so that they get a coherent look across all their videos on all platforms."
   - work: adobe-premiere-essential-graphics
     page: Create title graphics
     quote: "Easily create titles directly on your video using the Type tool in the Essential Graphics panel in Adobe Premiere Pro."

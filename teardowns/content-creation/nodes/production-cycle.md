@@ -32,6 +32,6 @@ sources:
     page: Plan, schedule and publish
     quote: Once you have considered what content you’ll create to meet your goals and how often, create your upload schedule for the coming weeks or months.
   - work: youtube-help-get-started-with-youtube-analytics
-    page: Reach, Engagement, Audience and Revenue tabs
-    quote: You can use analytics to better understand your channel and individual video performance with key metrics and reports in YouTube Studio.
+    page: introduction
+    quote: You can use insights to better understand your channel and individual video performance with key metrics and reports in YouTube Studio.
 ---
