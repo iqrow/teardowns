@@ -144,6 +144,18 @@ lists:
     label: "WeiChengTseng, Awesome Multi-Agent Learning"
     url: "https://github.com/WeiChengTseng/awesome-multi-agent"
     kind: community
+  - id: orkin-fear-references
+    label: "Jeff Orkin, Three States and a Plan: The A.I. of F.E.A.R. references"
+    url: "https://www.gamedevs.org/uploads/three-states-plan-ai-of-fear.pdf"
+    kind: bibliography
+  - id: dill-what-is-game-ai-references
+    label: "Kevin Dill, What Is Game AI? references"
+    url: "https://www.gameaipro.com/GameAIPro/GameAIPro_Chapter01_What_is_Game_AI.pdf"
+    kind: bibliography
+  - id: jakatdar-fps-references
+    label: "Sumeet Jakatdar, A Reactive AI Architecture for Networked First-Person Shooter Games references"
+    url: "http://www.gameaipro.com/GameAIPro3/GameAIPro3_Chapter10_A_Reactive_AI_Architecture_for_Networked_First-Person_Shooter_Games.pdf"
+    kind: bibliography
 voices:
   - name: "Tommy Thompson"
     known: "AI and Games host and game-AI educator who explains practical game AI, research, and production examples."
