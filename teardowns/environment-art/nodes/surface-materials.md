@@ -21,6 +21,8 @@ children:
   - normal-map
   - texel-density
   - specular-aliasing
+  - texture-strategy
+  - wetness
 at: [1.15, 0.36, -0.44]
 links:
   - {to: key-light, rel: see also}

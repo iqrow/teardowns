@@ -300,6 +300,38 @@ lists:
     label: "New York Film Academy, Disney's 12 Principles of Animation"
     url: https://www.nyfa.edu/student-resources/12-principles-of-animation/
     kind: publisher
+  - id: ksj-fact-checking-reading
+    label: "KSJ Science Editing Handbook, additional reading and resources on fact-checking"
+    url: https://ksjhandbook.org/fact-checking-science-journalism-how-to-make-sure-your-stories-are-true/additional-reading-resources/
+    kind: bibliography
+  - id: opennews-fact-checking
+    label: "OpenNews Source, guide to fact-checking"
+    url: https://source.opennews.org/guides/fact-checking/
+    kind: practitioner
+  - id: glendale-journalism
+    label: "Glendale Community College, Journalism recommended books"
+    url: https://guides.gccaz.edu/journalism/recommended
+    kind: bibliography
+  - id: umich-film-permissions
+    label: "University of Michigan Library, Obtaining Copyright Permissions: Films"
+    url: https://guides.lib.umich.edu/permissions/films
+    kind: bibliography
+  - id: nofilmschool-documentary-rights
+    label: "No Film School, documentary rights, releases and permissions (resources)"
+    url: https://nofilmschool.com/2016/10/documentary-filmmaker-rights-releases-permissions
+    kind: practitioner
+  - id: unlv-film447
+    label: "University of Nevada Las Vegas, FILM 447 Documentary Techniques syllabus"
+    url: https://www.unlv.edu/sites/default/files/media/document/2022-08/FILM447-Syllabus.pdf
+    kind: course
+  - id: lafayette-doc150
+    label: "Lafayette College, DOC 150 Introduction to Documentary Storymaking course books"
+    url: https://sites.lafayette.edu/doc150-fa17/?p=7
+    kind: course
+  - id: berkeley-j284b
+    label: "UC Berkeley, J284B Documentary Production syllabus"
+    url: https://journalism.berkeley.edu/wp-content/uploads/2019/10/J284B-Documentary-Production-Spring-2020.pdf
+    kind: course
 voices:
   - name: Jimmy Donaldson (MrBeast)
     known: MrBeast is the creator behind large-scale YouTube challenge and entertainment videos and the Feastables business; his public interview covers idea outliers, packaging, story, thumbnail tests, production, and product decisions.
@@ -612,5 +644,23 @@ voices:
     links:
       - label: Richard Harrington about page
         url: https://www.richardharrington.com/about
+        kind: site
+  - name: Philipp Dettmer
+    known: "Founder of Kurzgesagt, whose studio publishes a source sheet for each video and has told viewers which of its own videos it deleted and why."
+    links:
+      - label: How Kurzgesagt makes a video
+        url: https://kurzgesagt.org/youtube/
+        kind: site
+  - name: J.J. McCullough
+    known: "YouTuber on politics and culture who talks openly about checking, correcting and sponsoring his own videos."
+    links:
+      - label: Nieman Lab interview
+        url: https://www.niemanlab.org/2026/01/does-this-channel-have-more-juice-in-it-youtuber-j-j-mccullough-on-a-sustainable-life-as-a-news-creator/
+        kind: site
+  - name: Brooke Borel
+    known: "Science journalist and fact-checker who wrote The Chicago Guide to Fact-Checking."
+    links:
+      - label: The Three Models of Fact-Checking
+        url: https://ksjhandbook.org/fact-checking-science-journalism-how-to-make-sure-your-stories-are-true/the-three-models-of-fact-checking/
         kind: site
 ---

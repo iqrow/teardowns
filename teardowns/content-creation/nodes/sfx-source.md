@@ -10,6 +10,8 @@ does: "Sets which sounds you can get, how long it takes, and what the licence le
 ask: "Can I use this sound in this video, on this platform?"
 trouble: "A sound with no clear licence, which can bring a copyright claim."
 at: [-0.36, 0.3, 0.01]
+links:
+  - {to: rights-clearance, rel: see also}
 variants:
   - label: "Source"
     items:

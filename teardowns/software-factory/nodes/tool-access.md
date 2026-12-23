@@ -7,7 +7,7 @@ aka:
   - MCP server
   - skill
 kind: part
-plain: The tools and skills an agent may call during a run. MCP servers let it query or act on outside systems, and skill folders hold repeatable procedures it loads only when a task needs them. Keep the set small, so most of the context window stays free for the task.
+plain: The tools and skills an agent may call during a run. MCP servers let it query or act on outside systems, and skill folders hold repeatable procedures it loads only when a task needs them. Keep the set small, so most of the context window stays free for the task. Each extra tool also makes a run harder to predict.
 does: Lets an agent reach systems and procedures it cannot rebuild from the source code alone.
 ask: Which tools does this task need, and which ones only fill the context window or widen what a run can reach?
 cues:
@@ -47,4 +47,7 @@ sources:
     page: Skill
     url: https://www.aihero.dev/ai-coding-dictionary/skill
     quote: "A teachable capability bundled as a unit — instructions and resources for doing one task well, kept in the environment until a context pointer pulls it into the context window for the task at hand."
+  - work: spotify-honk-part-2
+    page: "The right tools for the job"
+    quote: "The more tools you have, the more dimensions of unpredictability you introduce."
 ---

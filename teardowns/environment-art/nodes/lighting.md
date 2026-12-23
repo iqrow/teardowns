@@ -20,6 +20,9 @@ children:
   - global-illumination
   - sky
   - volumetric-light
+  - lighting-scenario
+  - local-lights
+  - reflections
 at: [-1.7, 2.1, -1.1]
 links:
   - {to: surface-materials, rel: controls}

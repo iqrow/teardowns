@@ -4,6 +4,8 @@ aka:
   - aerial perspective
   - distance haze
   - volumetric fog
+  - fog cards
+  - height fog
 kind: knob
 plain: "Fog blends an object's colour with the colour of the air as distance grows. Aerial perspective also lowers contrast and can shift distant ground towards the sky colour."
 does: "Separates near and far space, hides hard transitions and gives the scene a scale and weather cue."
@@ -19,7 +21,42 @@ at: [-0.9, 0.22, 0]
 links:
   - {to: value-structure, rel: lowers}
   - {to: tone-mapping, rel: see also}
+  - {to: volumetric-fog, rel: see also}
 variants:
+  - label: "Fog method"
+    items:
+      - id: fog-height
+        name: "Height fog"
+        plain: "One layer over the whole scene, thicker in low places. Choose it as the base layer where a scene needs distance haze or low mist. It falls flat where two objects stand close together and need air between them."
+        sources:
+          - work: epic-games-exponential-height-fog
+            quote: "Exponential Height Fog creates more density in low places of a map and less density in high places. The transition is smooth, so you never get a hard cutoff as you increase altitude."
+          - work: toivo-huhtaniska-outskirts
+            quote: "Epic's Blueprint scene had some cool fog cards which I used to accent depth in parts where the default height fog fell flat."
+          - work: toivo-huhtaniska-outskirts
+            quote: "Using the atmospheric perspective provided by height fog with hand-curated supporting fog"
+          - work: toivo-huhtaniska-outskirts
+            quote: "some set pieces were so close to each other that their forms would blend into a mess"
+      - id: fog-cards
+        name: "Fog cards"
+        plain: "See-through planes placed by hand between things. Choose them to part two shapes that merge, or when volumetric fog costs too much. They are translucent, the slowest kind of material to draw, so do not stack many over the screen."
+        sources:
+          - work: toivo-huhtaniska-outskirts
+            quote: "This was especially useful when some set pieces were so close to each other that their forms would blend into a mess - pop a fog card in-between, and it's way more readable."
+          - work: nicolas-pablos-decaying-orthodox-church
+            quote: "since one of my core goals for the project was optimization, I decided not to go with volumetrics. Instead, I took inspiration from game lighting; simple fog cards and a cloudy skydome were used as the backdrop for the scene."
+          - work: epic-games-ue-performance-guidelines-for-artists
+            page: "For Artists"
+            quote: "translucent materials are slowest because of overdraw"
+      - id: fog-volumetric
+        name: "Volumetric fog"
+        plain: "Density and light worked out at every point in view. Choose it when lamps and sun must light the air itself, or when density must change from place to place. Unreal Engine turns it off at its Low and Medium shadow settings, so the scene must still read without it."
+        sources:
+          - work: epic-games-volumetric-fog
+            quote: "Volumetric Fog computes participating media density and lighting at every point in the camera frustum to support varying densities and any number of lights that affect the fog."
+          - work: epic-games-volumetric-fog
+            page: "Performance"
+            quote: "At the Low and Medium Shadow levels, Volumetric Fog is turned off."
   - label: Fog falloff
     items:
       - id: linear

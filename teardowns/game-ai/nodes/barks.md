@@ -10,7 +10,7 @@ trouble: "Lines repeat, arrive after the action, or claim coordination that the 
 at: [0.35, -0.28, 0.08]
 sources:
   - work: dill-what-is-game-ai
-    page: "p. 3"
+    page: "p. 5"
     quote: 'In others, the characters use short spoken lines, sometimes called “barks,” to clue the player in to what’s going on.'
   - work: orkin-three-states-and-a-plan
     page: "p. 15, Squad Communication"

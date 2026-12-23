@@ -36,8 +36,8 @@ assembly:
     adds: [run, run-chain]
     makes: task
   - title: Wire the orchestrator
-    text: Map each trigger to a task, record every run's state, and claim work so two runs never do the same job. Set the concurrency limit, the throttle, the try cap and the budget cap low.
-    adds: [trigger, run-state, work-claim, concurrency-limit, throttle, try-cap, budget-cap]
+    text: Map each trigger to a task, decide who may set it off, record every run's state, and claim work so two runs never do the same job. Decide where the work starts again when a run stops half way. Set the concurrency limit, the throttle, the try cap and the budget cap low.
+    adds: [trigger, run-state, run-recovery, work-claim, concurrency-limit, throttle, try-cap, budget-cap]
     makes: orchestrator
   - title: Measure the factory
     text: Track how many agent pull requests merge, how long work waits, how often merged changes fail, and how long the review queue is. Pair each claimed improvement with a result. For a speedup, rerun the same workload before and after the patch.
@@ -60,8 +60,8 @@ assembly:
     adds: [risk-class, merge-policy, review-bottleneck]
     makes: brakes
   - title: Open the throttle and run in parallel
-    text: Replay past tickets when the factory changes. Try a new instruction on a ticket it should help and one it should leave alone. Grade the patches without seeing which version produced them. As results hold up, give parallel workers a shared plan and separate worktrees. Watch the review queue and keep people responsible for irreversible decisions.
-    adds: [ticket-tracker, git-host, orchestrator, runner, coding-agent, agent-ready-codebase, task, verification, brakes, observability, factory-design, parallel-runs, human-role, factory-evals, trust-loop, improvement-loop]
+    text: Replay past tickets when the factory changes. Try a new instruction on a ticket it should help and one it should leave alone. Grade the patches without seeing which version produced them. As results hold up, give parallel workers a shared plan and separate worktrees. Put a merge queue in front of the main branch once many changes are ready at the same time. Try a change across many repositories on a few of them first. Watch the review queue and keep people responsible for irreversible decisions.
+    adds: [ticket-tracker, git-host, orchestrator, runner, coding-agent, agent-ready-codebase, task, verification, brakes, observability, factory-design, parallel-runs, merge-queue, large-scale-change, human-role, factory-evals, trust-loop, improvement-loop]
     makes: software-factory
 ---
 

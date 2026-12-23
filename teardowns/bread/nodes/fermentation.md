@@ -7,10 +7,10 @@ does: Raises the dough and builds flavour as fermentation proceeds.
 ask: Has the dough fermented enough, judged by temperature, time and the dough itself?
 cues: ["Bubbles lift a dough in its tub", "The dough changes from dense to airy and elastic"]
 at: [-1.1, 0.6, -0.4]
-children: [bulk-fermentation, dough-temperature, final-proof, dough-acidity, fermentation-curve]
+children: [bulk-fermentation, dough-temperature, final-proof, dough-acidity, fermentation-curve, rescuing-dough]
 sources:
   - work: jeffrey-hamelman-bread-a-bakers-book-of
-    page: "ch. 1, p. 13"
+    page: "ch. 1, p. 20"
     url: https://catalogimages.wiley.com/images/db/pdf/9781119577515.excerpt.pdf
     quote: "Carbon dioxide is produced by the yeast throughout the entire duration of dough fermentation."
   - work: maurizio-leo-the-perfect-loaf-the-craft-and

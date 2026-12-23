@@ -1,0 +1,35 @@
+{
+ "look": {
+  "parts": [
+   {
+    "shape": "box",
+    "size": [
+     1.4,
+     1.05,
+     0.014
+    ],
+    "pos": [
+     0,
+     0,
+     -0.009
+    ],
+    "color": "#e9e2d0",
+    "material": "matte"
+   },
+   {
+    "slot": "card",
+    "shape": "plane",
+    "size": [
+     1.4,
+     1.05
+    ],
+    "pos": [
+     0,
+     0,
+     0
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 330\"><rect x=\"0\" y=\"0\" width=\"440\" height=\"330\" fill=\"#fdfbf6\"/><text x=\"22\" y=\"38\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"18\" fill=\"#17171c\" font-weight=\"800\">SOURCES · video #47</text><line x1=\"22\" y1=\"52\" x2=\"418\" y2=\"52\" stroke=\"#17171c\" stroke-width=\"1.5\" /><text x=\"22\" y=\"74\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"11\" fill=\"#e0412f\" font-weight=\"800\" letter-spacing=\"1\">LINE IN THE SCRIPT</text><text x=\"262\" y=\"74\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"11\" fill=\"#e0412f\" font-weight=\"800\" letter-spacing=\"1\">WHERE IT CAME FROM</text><line x1=\"248\" y1=\"62\" x2=\"248\" y2=\"300\" stroke=\"#d8cfbf\" stroke-width=\"1.5\" /><text x=\"22\" y=\"104\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"14\" fill=\"#8a8f99\" font-weight=\"800\">1</text><text x=\"42\" y=\"104\" font-family=\"Liberation Serif, Georgia, serif\" font-size=\"16\" fill=\"#17171c\">“The glass passes about</text><text x=\"42\" y=\"124\" font-family=\"Liberation Serif, Georgia, serif\" font-size=\"16\" fill=\"#17171c\">70% of the light.”</text><text x=\"262\" y=\"104\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"15\" fill=\"#17171c\" font-weight=\"700\">Glass maker’s page</text><text x=\"262\" y=\"124\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"13\" fill=\"#5d6169\">+ my own light test</text><path d=\"M400 122 l4 5 l8 -11\" fill=\"none\" stroke=\"#4b9a4f\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"22\" y1=\"142\" x2=\"418\" y2=\"142\" stroke=\"#e6dfd0\" stroke-width=\"1\" /><text x=\"22\" y=\"176\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"14\" fill=\"#8a8f99\" font-weight=\"800\">2</text><text x=\"42\" y=\"176\" font-family=\"Liberation Serif, Georgia, serif\" font-size=\"16\" fill=\"#17171c\">“I blinked less by</text><text x=\"42\" y=\"196\" font-family=\"Liberation Serif, Georgia, serif\" font-size=\"16\" fill=\"#17171c\">week two.”</text><text x=\"262\" y=\"176\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"15\" fill=\"#17171c\" font-weight=\"700\">My 30-day log</text><text x=\"262\" y=\"196\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"13\" fill=\"#5d6169\">+ the footage</text><path d=\"M400 194 l4 5 l8 -11\" fill=\"none\" stroke=\"#4b9a4f\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"22\" y1=\"214\" x2=\"418\" y2=\"214\" stroke=\"#e6dfd0\" stroke-width=\"1\" /><text x=\"22\" y=\"248\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"14\" fill=\"#8a8f99\" font-weight=\"800\">3</text><text x=\"42\" y=\"248\" font-family=\"Liberation Serif, Georgia, serif\" font-size=\"16\" fill=\"#17171c\">“Viewers trust eye</text><text x=\"42\" y=\"268\" font-family=\"Liberation Serif, Georgia, serif\" font-size=\"16\" fill=\"#17171c\">contact more.”</text><text x=\"262\" y=\"248\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"15\" fill=\"#e0412f\" font-weight=\"700\">One blog post</text><text x=\"262\" y=\"268\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"13\" fill=\"#e0412f\">names no study</text><path d=\"M402 260 l10 10 M412 260 l-10 10\" fill=\"none\" stroke=\"#e0412f\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"22\" y1=\"286\" x2=\"418\" y2=\"286\" stroke=\"#e6dfd0\" stroke-width=\"1\" /><text x=\"22\" y=\"318\" font-family=\"Liberation Serif, Georgia, serif\" font-size=\"14\" fill=\"#8a8f99\" font-style=\"italic\">line 3: find more, or cut it</text></svg>"
+   }
+  ]
+ }
+}

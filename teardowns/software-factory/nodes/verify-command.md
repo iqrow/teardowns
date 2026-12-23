@@ -5,7 +5,7 @@ aka:
   - single gate
   - local CI
 kind: part
-plain: One command that runs every check the repository requires, the same way on a laptop, on a runner and in CI. An agent runs it before it says a change is done.
+plain: One command that runs every check the repository requires, the same way on a laptop, on a runner and in CI. An agent runs it before it says a change is done. When one factory serves many repositories with different builds, put the command behind one verify tool, so the agent makes the same call everywhere.
 does: Gives every run one fast, trusted answer to whether the checks pass, with no guessing about which checks count.
 ask: Is there one command, and does CI run exactly the same checks?
 cues:
@@ -35,4 +35,7 @@ sources:
   - work: matt-pocock-skills
     page: "#3: The Code Doesn't Work"
     quote: "Without feedback on how the code it produces actually runs, the agent will be flying blind."
+  - work: spotify-honk-part-2
+    page: "The right tools for the job"
+    quote: "our agent needs to operate on thousands of existing repositories with very different build configurations"
 ---

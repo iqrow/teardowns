@@ -60,6 +60,30 @@ lists:
     label: National Book Awards, Fiction archive (novels to study across voices, genres and forms)
     url: https://www.nationalbook.org/national-book-awards/
     kind: award
+  - id: electric-literature-craft
+    label: "Electric Literature, books on the craft of writing (order, pattern, voice)"
+    url: https://electricliterature.com/books-craft-of-writing-tips-mfa/
+    kind: practitioner
+  - id: yahoo-forty-books
+    label: "Yahoo Lifestyle, 40 Books That Might Help You Write Your Novel (craft, structure, revision)"
+    url: https://www.yahoo.com/lifestyle/40-books-might-help-write-044603235.html
+    kind: bibliography
+  - id: bookshop-craft
+    label: "Bookshop.org, craft books about writing and storytelling (craft and revision)"
+    url: https://bookshop.org/lists/craft-books-aka-books-about-writing-and-storytelling
+    kind: community
+  - id: shepherd-writers-block
+    label: "Shepherd (BookDNA), writer’s block bookshelf (books authors recommend for a stalled draft)"
+    url: https://bookdna.com/bookshelf/writers-block
+    kind: community
+  - id: bookriot-writers-on-writing
+    label: "Book Riot, books about writing by writers (process and craft)"
+    url: https://bookriot.com/books-about-writing-by-writers/
+    kind: bibliography
+  - id: leanne-by-the-sea-revision
+    label: "Leanne by the Sea, six books to help you rewrite and revise"
+    url: https://leannebythesea.substack.com/p/six-books-to-help-you-rewrite-revise
+    kind: practitioner
 voices:
   - name: Janet Burroway
     known: Author and teacher of the widely assigned Writing Fiction; practitioners use her examples to study character, setting, point of view, dialogue and revision.

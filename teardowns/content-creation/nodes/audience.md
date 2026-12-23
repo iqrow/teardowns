@@ -4,6 +4,7 @@ aka:
   - viewers
   - stats
   - YouTube Studio
+  - YouTube Insights
 kind: part
 plain: "The people who watch, and the numbers that describe what they did: how
   often the video was shown, clicked, watched and returned to."
