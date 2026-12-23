@@ -1,0 +1,133 @@
+{
+  "look": {
+    "parts": [
+      {
+        "slot": "arc",
+        "shape": "plane",
+        "size": [
+          1.5,
+          0.4
+        ],
+        "pos": [
+          0,
+          0.56,
+          0
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 160\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"160\" fill=\"#1b2a36\" rx=\"12\"/><line x1=\"20\" y1=\"132\" x2=\"580\" y2=\"132\" stroke=\"#5c6470\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M20 128 L132 106 L199.2 112 L328 73 L389.6 82 L512.8 28 L580 78\" fill=\"none\" stroke=\"#e8c26b\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"
+      },
+      {
+        "shape": "box",
+        "size": [
+          0.4,
+          0.6,
+          0.1
+        ],
+        "pos": [
+          -0.5,
+          0,
+          -0.051
+        ],
+        "color": "#efe7d6",
+        "material": "matte"
+      },
+      {
+        "slot": "cover1",
+        "shape": "plane",
+        "size": [
+          0.4,
+          0.6
+        ],
+        "pos": [
+          -0.5,
+          0,
+          0.001
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 300\"><rect x=\"0\" y=\"0\" width=\"200\" height=\"300\" fill=\"#241a20\"/><rect x=\"0\" y=\"0\" width=\"200\" height=\"8\" fill=\"#e2a13b\"/><text x=\"100\" y=\"56\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"21\" fill=\"#f4efe6\" font-weight=\"700\" text-anchor=\"middle\" letter-spacing=\"1\">THE LAST</text><text x=\"100\" y=\"82\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"21\" fill=\"#f4efe6\" font-weight=\"700\" text-anchor=\"middle\" letter-spacing=\"1\">HOUR</text><circle cx=\"100\" cy=\"152\" r=\"20\" fill=\"#e2a13b\"/><path d=\"M64 212 Q100 164 136 212 Z\" fill=\"#e2a13b\"/><text x=\"100\" y=\"250\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"17\" fill=\"#f4efe6\" text-anchor=\"middle\">Night</text><text x=\"100\" y=\"280\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"22\" fill=\"#e2a13b\" font-weight=\"700\" text-anchor=\"middle\">1</text></svg>"
+      },
+      {
+        "shape": "box",
+        "size": [
+          0.4,
+          0.6,
+          0.1
+        ],
+        "pos": [
+          0,
+          0,
+          -0.051
+        ],
+        "color": "#efe7d6",
+        "material": "matte"
+      },
+      {
+        "slot": "cover2",
+        "shape": "plane",
+        "size": [
+          0.4,
+          0.6
+        ],
+        "pos": [
+          0,
+          0,
+          0.001
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 300\"><rect x=\"0\" y=\"0\" width=\"200\" height=\"300\" fill=\"#1a2230\"/><rect x=\"0\" y=\"0\" width=\"200\" height=\"8\" fill=\"#e2a13b\"/><text x=\"100\" y=\"56\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"21\" fill=\"#f4efe6\" font-weight=\"700\" text-anchor=\"middle\" letter-spacing=\"1\">THE LAST</text><text x=\"100\" y=\"82\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"21\" fill=\"#f4efe6\" font-weight=\"700\" text-anchor=\"middle\" letter-spacing=\"1\">HOUR</text><circle cx=\"100\" cy=\"152\" r=\"20\" fill=\"#e2a13b\"/><path d=\"M64 212 Q100 164 136 212 Z\" fill=\"#e2a13b\"/><text x=\"100\" y=\"250\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"17\" fill=\"#f4efe6\" text-anchor=\"middle\">Day</text><text x=\"100\" y=\"280\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"22\" fill=\"#e2a13b\" font-weight=\"700\" text-anchor=\"middle\">2</text></svg>"
+      },
+      {
+        "shape": "box",
+        "size": [
+          0.4,
+          0.6,
+          0.1
+        ],
+        "pos": [
+          0.5,
+          0,
+          -0.051
+        ],
+        "color": "#efe7d6",
+        "material": "matte"
+      },
+      {
+        "slot": "cover3",
+        "shape": "plane",
+        "size": [
+          0.4,
+          0.6
+        ],
+        "pos": [
+          0.5,
+          0,
+          0.001
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 300\"><rect x=\"0\" y=\"0\" width=\"200\" height=\"300\" fill=\"#1d2a22\"/><rect x=\"0\" y=\"0\" width=\"200\" height=\"8\" fill=\"#e2a13b\"/><text x=\"100\" y=\"56\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"21\" fill=\"#f4efe6\" font-weight=\"700\" text-anchor=\"middle\" letter-spacing=\"1\">THE LAST</text><text x=\"100\" y=\"82\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"21\" fill=\"#f4efe6\" font-weight=\"700\" text-anchor=\"middle\" letter-spacing=\"1\">HOUR</text><circle cx=\"100\" cy=\"152\" r=\"20\" fill=\"#e2a13b\"/><path d=\"M64 212 Q100 164 136 212 Z\" fill=\"#e2a13b\"/><text x=\"100\" y=\"250\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"17\" fill=\"#f4efe6\" text-anchor=\"middle\">Dawn</text><text x=\"100\" y=\"280\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"22\" fill=\"#e2a13b\" font-weight=\"700\" text-anchor=\"middle\">3</text></svg>"
+      }
+    ]
+  },
+  "items": {
+    "series-episodic": {
+      "svg": {
+        "arc": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 160\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"160\" fill=\"#1b2a36\" rx=\"12\"/><line x1=\"20\" y1=\"132\" x2=\"580\" y2=\"132\" stroke=\"#5c6470\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M20 128 L52 109.5 L71.2 114.6 L108 81.8 L125.6 89.4 L160.8 44 L180 86\" fill=\"none\" stroke=\"#e8c26b\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M220 128 L252 109.5 L271.2 114.6 L308 81.8 L325.6 89.4 L360.8 44 L380 86\" fill=\"none\" stroke=\"#e8c26b\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M420 128 L452 109.5 L471.2 114.6 L508 81.8 L525.6 89.4 L560.8 44 L580 86\" fill=\"none\" stroke=\"#e8c26b\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+        "cover1": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 300\"><rect x=\"0\" y=\"0\" width=\"200\" height=\"300\" fill=\"#241a20\"/><rect x=\"0\" y=\"0\" width=\"200\" height=\"8\" fill=\"#e2a13b\"/><text x=\"100\" y=\"56\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"21\" fill=\"#f4efe6\" font-weight=\"700\" text-anchor=\"middle\" letter-spacing=\"1\">THE LAST</text><text x=\"100\" y=\"82\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"21\" fill=\"#f4efe6\" font-weight=\"700\" text-anchor=\"middle\" letter-spacing=\"1\">HOUR</text><circle cx=\"100\" cy=\"152\" r=\"20\" fill=\"#e2a13b\"/><path d=\"M64 212 Q100 164 136 212 Z\" fill=\"#e2a13b\"/><text x=\"100\" y=\"250\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"17\" fill=\"#f4efe6\" text-anchor=\"middle\">The List</text><text x=\"100\" y=\"280\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"22\" fill=\"#e2a13b\" font-weight=\"700\" text-anchor=\"middle\">any order</text></svg>",
+        "cover2": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 300\"><rect x=\"0\" y=\"0\" width=\"200\" height=\"300\" fill=\"#1a2230\"/><rect x=\"0\" y=\"0\" width=\"200\" height=\"8\" fill=\"#e2a13b\"/><text x=\"100\" y=\"56\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"21\" fill=\"#f4efe6\" font-weight=\"700\" text-anchor=\"middle\" letter-spacing=\"1\">THE LAST</text><text x=\"100\" y=\"82\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"21\" fill=\"#f4efe6\" font-weight=\"700\" text-anchor=\"middle\" letter-spacing=\"1\">HOUR</text><circle cx=\"100\" cy=\"152\" r=\"20\" fill=\"#e2a13b\"/><path d=\"M64 212 Q100 164 136 212 Z\" fill=\"#e2a13b\"/><text x=\"100\" y=\"250\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"17\" fill=\"#f4efe6\" text-anchor=\"middle\">The Lift</text><text x=\"100\" y=\"280\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"22\" fill=\"#e2a13b\" font-weight=\"700\" text-anchor=\"middle\">any order</text></svg>",
+        "cover3": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 300\"><rect x=\"0\" y=\"0\" width=\"200\" height=\"300\" fill=\"#1d2a22\"/><rect x=\"0\" y=\"0\" width=\"200\" height=\"8\" fill=\"#e2a13b\"/><text x=\"100\" y=\"56\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"21\" fill=\"#f4efe6\" font-weight=\"700\" text-anchor=\"middle\" letter-spacing=\"1\">THE LAST</text><text x=\"100\" y=\"82\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"21\" fill=\"#f4efe6\" font-weight=\"700\" text-anchor=\"middle\" letter-spacing=\"1\">HOUR</text><circle cx=\"100\" cy=\"152\" r=\"20\" fill=\"#e2a13b\"/><path d=\"M64 212 Q100 164 136 212 Z\" fill=\"#e2a13b\"/><text x=\"100\" y=\"250\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"17\" fill=\"#f4efe6\" text-anchor=\"middle\">The Vial</text><text x=\"100\" y=\"280\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"22\" fill=\"#e2a13b\" font-weight=\"700\" text-anchor=\"middle\">any order</text></svg>"
+      }
+    },
+    "series-ensemble": {
+      "svg": {
+        "arc": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 160\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"160\" fill=\"#1b2a36\" rx=\"12\"/><line x1=\"20\" y1=\"132\" x2=\"580\" y2=\"132\" stroke=\"#5c6470\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M20 128 L52 109.5 L71.2 114.6 L108 81.8 L125.6 89.4 L160.8 44 L180 86\" fill=\"none\" stroke=\"#e2a13b\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M220 128 L252 109.5 L271.2 114.6 L308 81.8 L325.6 89.4 L360.8 44 L380 86\" fill=\"none\" stroke=\"#8fb8e0\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M420 128 L452 109.5 L471.2 114.6 L508 81.8 L525.6 89.4 L560.8 44 L580 86\" fill=\"none\" stroke=\"#7fc79a\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+        "cover1": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 300\"><rect x=\"0\" y=\"0\" width=\"200\" height=\"300\" fill=\"#241a20\"/><rect x=\"0\" y=\"0\" width=\"200\" height=\"8\" fill=\"#e2a13b\"/><text x=\"100\" y=\"56\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"21\" fill=\"#f4efe6\" font-weight=\"700\" text-anchor=\"middle\" letter-spacing=\"1\">THE LAST</text><text x=\"100\" y=\"82\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"21\" fill=\"#f4efe6\" font-weight=\"700\" text-anchor=\"middle\" letter-spacing=\"1\">HOUR</text><circle cx=\"100\" cy=\"152\" r=\"20\" fill=\"#e2a13b\"/><path d=\"M64 212 Q100 164 136 212 Z\" fill=\"#e2a13b\"/><text x=\"100\" y=\"250\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"17\" fill=\"#f4efe6\" text-anchor=\"middle\">Maya’s story</text><text x=\"100\" y=\"280\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"22\" fill=\"#e2a13b\" font-weight=\"700\" text-anchor=\"middle\">1</text></svg>",
+        "cover2": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 300\"><rect x=\"0\" y=\"0\" width=\"200\" height=\"300\" fill=\"#1a2230\"/><rect x=\"0\" y=\"0\" width=\"200\" height=\"8\" fill=\"#8fb8e0\"/><text x=\"100\" y=\"56\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"21\" fill=\"#f4efe6\" font-weight=\"700\" text-anchor=\"middle\" letter-spacing=\"1\">THE LAST</text><text x=\"100\" y=\"82\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"21\" fill=\"#f4efe6\" font-weight=\"700\" text-anchor=\"middle\" letter-spacing=\"1\">HOUR</text><circle cx=\"100\" cy=\"152\" r=\"20\" fill=\"#8fb8e0\"/><path d=\"M64 212 Q100 164 136 212 Z\" fill=\"#8fb8e0\"/><text x=\"100\" y=\"250\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"17\" fill=\"#f4efe6\" text-anchor=\"middle\">Ruth’s story</text><text x=\"100\" y=\"280\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"22\" fill=\"#8fb8e0\" font-weight=\"700\" text-anchor=\"middle\">2</text></svg>",
+        "cover3": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 300\"><rect x=\"0\" y=\"0\" width=\"200\" height=\"300\" fill=\"#1d2a22\"/><rect x=\"0\" y=\"0\" width=\"200\" height=\"8\" fill=\"#7fc79a\"/><text x=\"100\" y=\"56\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"21\" fill=\"#f4efe6\" font-weight=\"700\" text-anchor=\"middle\" letter-spacing=\"1\">THE LAST</text><text x=\"100\" y=\"82\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"21\" fill=\"#f4efe6\" font-weight=\"700\" text-anchor=\"middle\" letter-spacing=\"1\">HOUR</text><circle cx=\"100\" cy=\"152\" r=\"20\" fill=\"#7fc79a\"/><path d=\"M64 212 Q100 164 136 212 Z\" fill=\"#7fc79a\"/><text x=\"100\" y=\"250\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"17\" fill=\"#f4efe6\" text-anchor=\"middle\">Sam’s story</text><text x=\"100\" y=\"280\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"22\" fill=\"#7fc79a\" font-weight=\"700\" text-anchor=\"middle\">3</text></svg>"
+      }
+    },
+    "series-standalone-first": {
+      "svg": {
+        "arc": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 160\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"160\" fill=\"#1b2a36\" rx=\"12\"/><line x1=\"20\" y1=\"132\" x2=\"580\" y2=\"132\" stroke=\"#5c6470\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M20 128 L52 109.5 L71.2 114.6 L108 81.8 L125.6 89.4 L160.8 44 L180 86\" fill=\"none\" stroke=\"#e8c26b\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M220 128 L292 106 L335.2 112 L418 73 L457.6 82 L536.8 28 L580 78\" fill=\"none\" stroke=\"#8fb8e0\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+        "cover1": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 300\"><rect x=\"0\" y=\"0\" width=\"200\" height=\"300\" fill=\"#241a20\"/><rect x=\"0\" y=\"0\" width=\"200\" height=\"8\" fill=\"#e2a13b\"/><text x=\"100\" y=\"56\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"21\" fill=\"#f4efe6\" font-weight=\"700\" text-anchor=\"middle\" letter-spacing=\"1\">THE LAST</text><text x=\"100\" y=\"82\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"21\" fill=\"#f4efe6\" font-weight=\"700\" text-anchor=\"middle\" letter-spacing=\"1\">HOUR</text><circle cx=\"100\" cy=\"152\" r=\"20\" fill=\"#e2a13b\"/><path d=\"M64 212 Q100 164 136 212 Z\" fill=\"#e2a13b\"/><text x=\"100\" y=\"250\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"17\" fill=\"#f4efe6\" text-anchor=\"middle\">whole on its own</text><text x=\"100\" y=\"280\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"22\" fill=\"#e2a13b\" font-weight=\"700\" text-anchor=\"middle\">1</text></svg>",
+        "cover2": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 300\"><rect x=\"0\" y=\"0\" width=\"200\" height=\"300\" fill=\"#1a2230\"/><rect x=\"0\" y=\"0\" width=\"200\" height=\"8\" fill=\"#e2a13b\"/><text x=\"100\" y=\"56\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"21\" fill=\"#f4efe6\" font-weight=\"700\" text-anchor=\"middle\" letter-spacing=\"1\">THE LAST</text><text x=\"100\" y=\"82\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"21\" fill=\"#f4efe6\" font-weight=\"700\" text-anchor=\"middle\" letter-spacing=\"1\">HOUR</text><circle cx=\"100\" cy=\"152\" r=\"20\" fill=\"#e2a13b\"/><path d=\"M64 212 Q100 164 136 212 Z\" fill=\"#e2a13b\"/><text x=\"100\" y=\"250\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"17\" fill=\"#f4efe6\" text-anchor=\"middle\">to be continued</text><text x=\"100\" y=\"280\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"22\" fill=\"#e2a13b\" font-weight=\"700\" text-anchor=\"middle\">2</text></svg>",
+        "cover3": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 300\"><rect x=\"0\" y=\"0\" width=\"200\" height=\"300\" fill=\"#1d2a22\"/><rect x=\"0\" y=\"0\" width=\"200\" height=\"8\" fill=\"#e2a13b\"/><text x=\"100\" y=\"56\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"21\" fill=\"#f4efe6\" font-weight=\"700\" text-anchor=\"middle\" letter-spacing=\"1\">THE LAST</text><text x=\"100\" y=\"82\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"21\" fill=\"#f4efe6\" font-weight=\"700\" text-anchor=\"middle\" letter-spacing=\"1\">HOUR</text><circle cx=\"100\" cy=\"152\" r=\"20\" fill=\"#e2a13b\"/><path d=\"M64 212 Q100 164 136 212 Z\" fill=\"#e2a13b\"/><text x=\"100\" y=\"250\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"17\" fill=\"#f4efe6\" text-anchor=\"middle\">the end</text><text x=\"100\" y=\"280\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"22\" fill=\"#e2a13b\" font-weight=\"700\" text-anchor=\"middle\">3</text></svg>"
+      }
+    }
+  }
+}

@@ -12,16 +12,24 @@ variants:
     items:
       - id: fixed
         name: Absolute
-        plain: Use the same start and end dates when the view is reopened.
+        plain: Use the same start and end dates when the view is reopened. Choose it for a report or a link that must show the same days later. Wrong on a screen people watch, because it stops at its end date.
         sources:
           - work: grafana-use-dashboards
             quote: Select relative time range options or set custom absolute time ranges
+            flag: Names the two options. When to choose each is our reading.
       - id: relative
         name: Relative
-        plain: Follow the most recent hour.
+        plain: Follow the most recent hour. Choose it for watching what is happening. Wrong in a report, because the same link shows other days tomorrow.
         sources:
           - work: grafana-use-dashboards
             quote: Select relative time range options or set custom absolute time ranges
+            flag: Names the two options. When to choose each is our reading.
+      - id: since
+        name: From a start date to now
+        plain: Fix the start and let the end move. Choose it to follow progress since a change or a launch, with the whole history in view.
+        sources:
+          - work: grafana-use-dashboards
+            quote: Semi-relative time range dashboards are useful when you need to monitor the progress of something over time, but you also want to see the entire history from a starting point.
 sources:
   - work: grafana-use-dashboards
     quote: Select relative time range options or set custom absolute time ranges

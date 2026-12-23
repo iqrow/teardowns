@@ -3,6 +3,8 @@ term: Automated review
 aka:
   - agent review
   - second opinion
+  - LLM as a judge
+  - scope creep check
 kind: process
 plain: A separate run checks a proposed change with fresh context and reports findings before human review.
 does: Adds a second, independent judgement, so the run that wrote the change is not the only one that checks it.
@@ -15,6 +17,48 @@ at: [-0.58, 0.74, 0.12]
 links:
   - {to: human-review, rel: see also}
   - {to: review-rework-loop, rel: see also}
+variants:
+  - label: "What it checks"
+    items:
+      - id: review-scope-judge
+        name: "Scope judge"
+        plain: "Compares the diff with the original request and turns down work nobody asked for, such as extra refactoring or a disabled test. Choose it when agents do more than the prompt asked. At Spotify it stopped about a quarter of sessions, and the agent recovered in half of those. That is no measure of how often the judge is right. Spotify had not tested that yet."
+        sources:
+          - work: spotify-honk-part-3
+            page: "Using LLMs in the verification loops"
+            quote: "It uses the diff of the proposed change and the original prompt, and sends them to an LLM for evaluation."
+          - work: spotify-honk-part-3
+            page: "Using LLMs in the verification loops"
+            quote: "trying to solve problems that weren’t strictly in their prompt, like refactoring code or disabling flaky tests"
+          - work: spotify-honk-part-3
+            page: "Using LLMs in the verification loops"
+            quote: "the judge vetoes about a quarter of them. When that happens, the agent is able to course correct half the time"
+          - work: spotify-honk-part-3
+            page: "Using LLMs in the verification loops"
+            quote: "We have yet to invest in evals for our judge."
+      - id: review-generalist
+        name: "One general reviewer"
+        plain: "One reviewer reads the whole diff. Choose it for a small, ordinary change. Size alone is a bad guide. Cloudflare gives any change to login or encryption files its full team, however short the diff."
+        sources:
+          - work: cloudflare-ai-code-review
+            page: "Risk tiers: don't send the dream team to review a typo fix"
+            quote: "You don't need seven concurrent AI agents burning Opus-tier tokens to review a one-line typo fix in a README."
+          - work: cloudflare-ai-code-review
+            page: "Risk tiers: don't send the dream team to review a typo fix"
+            quote: "anything touching auth/, crypto/, or file paths that sound even remotely security-related always trigger a full review"
+      - id: review-specialists
+        name: "A team of specialists"
+        plain: "Several reviewers each look for one kind of fault, such as security or speed, and a coordinator merges their findings into one comment. Choose it for a large or sensitive change. On a typo it only adds cost."
+        sources:
+          - work: cloudflare-ai-code-review
+            page: "Orchestrating AI Code Review at scale"
+            quote: "These specialists are managed by a coordinator agent that deduplicates their findings, judges the actual severity of the issues, and posts a single structured review comment."
+          - work: cloudflare-ai-code-review
+            page: "Risk tiers: don't send the dream team to review a typo fix"
+            quote: "anything touching auth/, crypto/, or file paths that sound even remotely security-related always trigger a full review"
+          - work: cloudflare-ai-code-review
+            page: "Risk tiers: don't send the dream team to review a typo fix"
+            quote: "You don't need seven concurrent AI agents burning Opus-tier tokens to review a one-line typo fix in a README."
 sources:
   - work: anthropic-claude-code-best-practices
     page: Give Claude a check to run

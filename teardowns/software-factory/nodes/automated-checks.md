@@ -11,6 +11,7 @@ cues:
   - Green or red check dots on a pull request
   - A check name, command, duration, and artifact on a run page
   - A required status check blocking the merge control
+trouble: "A flaky check fails at random and can block a good change. It has little effect on one team, but it can slow a large-scale change badly. Google’s tooling for such changes ignores tests that were recently flaky."
 at: [-0.58, 0.9, 0.12]
 pattern: pattern-defense-in-depth
 links:
@@ -50,4 +51,12 @@ sources:
   - work: matt-pocock-software-factory-skill
     page: Start slow
     quote: "deterministic gates (types, lint, tests) that every run must pass."
+  - work: software-engineering-google
+    page: "ch. 22, Testing"
+    url: https://abseil.io/resources/swe-book/html/ch22.html
+    quote: "Although fairly low impact for individual teams, flaky tests can seriously affect the throughput of an LSC system."
+  - work: software-engineering-google
+    page: "ch. 22, Testing"
+    url: https://abseil.io/resources/swe-book/html/ch22.html
+    quote: "we are now much more confident in the correctness of a single change than a test with any recent history of flakiness—so much so that recently flaky tests are now ignored when submitting via our automated tooling"
 ---

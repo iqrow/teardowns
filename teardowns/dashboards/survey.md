@@ -52,6 +52,50 @@ lists:
     kind: bibliography
     label: Principles of Data Visualization • References
     url: https://nudataviz.github.io/dataviz-principles/resources
+  - id: v01
+    kind: bibliography
+    label: NHS England and NHS Improvement • Making data count, resources
+    url: https://www.england.nhs.uk/wp-content/uploads/2019/12/making-data-count-getting-started-2019.pdf
+  - id: v02
+    kind: practitioner
+    label: "Mark Graban • The Book That Changed Me: Understanding Variation"
+    url: https://www.leanblog.org/2013/11/the-book-that-changed-me-understanding-variation/
+  - id: v03
+    kind: course
+    label: UC Berkeley GEOG 183 • Cartographic Representation syllabus
+    url: https://geography.berkeley.edu/sites/default/files/geog183_fa2018_syllabus.pdf
+  - id: v04
+    kind: course
+    label: UMBC GES 666 • Syllabus
+    url: https://gis.umbc.edu/wp-content/uploads/sites/798/2025/05/syllabusGES666_fall2024.pdf
+  - id: v05
+    kind: course
+    label: Western Washington University • Cartography readings
+    url: https://sites.google.com/view/wwu-cartography/readings
+  - id: v06
+    kind: course
+    label: George Mason University GGS 551 • Syllabus
+    url: https://science.gmu.edu/media/ggs-551burtchfa25pdf
+  - id: v07
+    kind: community
+    label: awesome-streaming • Books and readings
+    url: https://github.com/manuzhang/awesome-streaming
+  - id: v08
+    kind: practitioner
+    label: Rion Williams • An Education in Streaming
+    url: https://dev.to/rionmonster/an-education-in-streaming-2l62
+  - id: v09
+    kind: publisher
+    label: LiveSession • Product analytics books
+    url: https://livesession.io/product-analytics/product-analytics-books
+  - id: v10
+    kind: publisher
+    label: Amplitude • Mobile analytics books
+    url: https://amplitude.com/blog/mobile-analytics-books
+  - id: v11
+    kind: publisher
+    label: Woopra • Product analytics books
+    url: https://www.woopra.com/blog/5-product-analytics-books
 voices:
   - name: Steve Wexler
     known: Co-wrote The Big Book of Dashboards and teaches how to put headline numbers in context.
@@ -123,4 +167,17 @@ voices:
       - kind: site
         url: https://www.hullmanlab.northwestern.edu/paper%20discrete-outcome/2016/01/01/when-ish-is-my-bus.html
         label: When (ish) is My Bus?
+  - name: Clare Griffiths
+    known: Led the UK COVID-19 dashboard and wrote about its move from daily to weekly figures.
+    links:
+      - {kind: blog, url: "https://ukhsa.blog.gov.uk/2022/06/28/the-covid-19-dashboard-moves-to-weekly-updates/", label: The move to weekly updates}
+      - {kind: site, url: "https://rss.org.uk/policy-campaigns/policy-groups/statistics-under-pressure-steering-group/statistics-under-pressure-informing-decision-makin/statistics-under-pressure-case-studies/tracking-and-transparency-the-uk-covid-19-dashboar/", label: Case study}
+  - name: Mark Graban
+    known: Writes about control charts for managers and argues against explaining every small change.
+    links:
+      - {kind: blog, url: "https://www.leanblog.org/2013/11/the-book-that-changed-me-understanding-variation/", label: Lean Blog}
+  - name: Lisa Charlotte Muth
+    known: Writes Datawrapper’s guides to choosing and designing charts and maps.
+    links:
+      - {kind: blog, url: "https://www.datawrapper.de/blog/choroplethmaps", label: Choropleth maps}
 ---

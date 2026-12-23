@@ -1,0 +1,80 @@
+{
+  "look": {
+    "parts": [
+      {
+        "shape": "box",
+        "size": [
+          0.86,
+          1.118,
+          0.014
+        ],
+        "pos": [
+          -0.47,
+          0,
+          -0.009
+        ],
+        "color": "#d8d0bf",
+        "material": "matte"
+      },
+      {
+        "shape": "plane",
+        "size": [
+          0.86,
+          1.118
+        ],
+        "pos": [
+          -0.47,
+          0,
+          0
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 520\"><rect x=\"0\" y=\"0\" width=\"400\" height=\"520\" fill=\"#ffffff\"/><text x=\"36\" y=\"50\" font-family=\"Liberation Serif, Georgia, serif\" font-size=\"18\" fill=\"#2a2530\">Dear Ms Grant,</text><text x=\"36\" y=\"92\" font-family=\"Liberation Serif, Georgia, serif\" font-size=\"18\" fill=\"#2a2530\">THE LAST HOUR is a thriller,</text><text x=\"36\" y=\"116\" font-family=\"Liberation Serif, Georgia, serif\" font-size=\"18\" fill=\"#2a2530\">complete at 86,600 words.</text><text x=\"36\" y=\"160\" font-family=\"Liberation Serif, Georgia, serif\" font-size=\"18\" fill=\"#2a2530\">A night nurse finds her own name on</text><text x=\"36\" y=\"184\" font-family=\"Liberation Serif, Georgia, serif\" font-size=\"18\" fill=\"#2a2530\">a list of patients who will die before</text><text x=\"36\" y=\"208\" font-family=\"Liberation Serif, Georgia, serif\" font-size=\"18\" fill=\"#2a2530\">dawn. She has until 6 a.m. to prove</text><text x=\"36\" y=\"232\" font-family=\"Liberation Serif, Georgia, serif\" font-size=\"18\" fill=\"#2a2530\">who wrote it.</text><rect x=\"36\" y=\"262\" width=\"328\" height=\"7\" fill=\"#cbc2b2\" rx=\"1.5\"/><rect x=\"36\" y=\"280\" width=\"180.4\" height=\"7\" fill=\"#cbc2b2\" rx=\"1.5\"/><rect x=\"36\" y=\"320\" width=\"328\" height=\"7\" fill=\"#cbc2b2\" rx=\"1.5\"/><rect x=\"36\" y=\"338\" width=\"180.4\" height=\"7\" fill=\"#cbc2b2\" rx=\"1.5\"/><text x=\"36\" y=\"392\" font-family=\"Liberation Serif, Georgia, serif\" font-size=\"18\" fill=\"#2a2530\">Yours sincerely,</text><path d=\"M40 424 q14 -22 22 0 t22 -4 t26 2 t30 -6\" fill=\"none\" stroke=\"#2f4a7a\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"36\" y=\"470\" font-family=\"Liberation Serif, Georgia, serif\" font-size=\"15\" fill=\"#8a8190\" font-style=\"italic\">one page</text><text x=\"366\" y=\"254\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"13\" fill=\"#c0392b\" text-anchor=\"end\" font-style=\"italic\">books like it</text><text x=\"366\" y=\"312\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"13\" fill=\"#c0392b\" text-anchor=\"end\" font-style=\"italic\">about you</text></svg>"
+      },
+      {
+        "shape": "box",
+        "size": [
+          0.86,
+          0.774,
+          0.02
+        ],
+        "pos": [
+          0.47,
+          -0.05,
+          0.048
+        ],
+        "color": "#22303c",
+        "material": "matte"
+      },
+      {
+        "slot": "reply",
+        "shape": "plane",
+        "size": [
+          0.86,
+          0.774
+        ],
+        "pos": [
+          0.47,
+          -0.05,
+          0.06
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 360\"><rect x=\"0\" y=\"0\" width=\"400\" height=\"360\" fill=\"#eef1f5\" rx=\"12\"/><rect x=\"0\" y=\"0\" width=\"400\" height=\"52\" fill=\"#2f4456\" rx=\"12\"/><rect x=\"0\" y=\"30\" width=\"400\" height=\"22\" fill=\"#2f4456\"/><text x=\"22\" y=\"34\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"19\" fill=\"#f4efe6\" font-weight=\"700\">Re: THE LAST HOUR</text><text x=\"22\" y=\"94\" font-family=\"Liberation Serif, Georgia, serif\" font-size=\"20\" fill=\"#2a2530\">Thank you for your query.</text><text x=\"22\" y=\"124\" font-family=\"Liberation Serif, Georgia, serif\" font-size=\"20\" fill=\"#2a2530\">It is not right for my list at</text><text x=\"22\" y=\"154\" font-family=\"Liberation Serif, Georgia, serif\" font-size=\"20\" fill=\"#2a2530\">this time. I wish you luck</text><text x=\"22\" y=\"184\" font-family=\"Liberation Serif, Georgia, serif\" font-size=\"20\" fill=\"#2a2530\">with it elsewhere.</text><rect x=\"0\" y=\"286\" width=\"400\" height=\"74\" fill=\"#b45309\"/><text x=\"200\" y=\"331\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"23\" fill=\"#ffffff\" font-weight=\"700\" text-anchor=\"middle\">Mend the letter</text></svg>"
+      }
+    ]
+  },
+  "items": {
+    "answer-pages": {
+      "svg": {
+        "reply": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 360\"><rect x=\"0\" y=\"0\" width=\"400\" height=\"360\" fill=\"#eef1f5\" rx=\"12\"/><rect x=\"0\" y=\"0\" width=\"400\" height=\"52\" fill=\"#2f4456\" rx=\"12\"/><rect x=\"0\" y=\"30\" width=\"400\" height=\"22\" fill=\"#2f4456\"/><text x=\"22\" y=\"34\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"19\" fill=\"#f4efe6\" font-weight=\"700\">Re: THE LAST HOUR</text><text x=\"22\" y=\"94\" font-family=\"Liberation Serif, Georgia, serif\" font-size=\"20\" fill=\"#2a2530\">Thank you for sending the</text><text x=\"22\" y=\"124\" font-family=\"Liberation Serif, Georgia, serif\" font-size=\"20\" fill=\"#2a2530\">manuscript. I could not</text><text x=\"22\" y=\"154\" font-family=\"Liberation Serif, Georgia, serif\" font-size=\"20\" fill=\"#2a2530\">connect with Maya in the</text><text x=\"22\" y=\"184\" font-family=\"Liberation Serif, Georgia, serif\" font-size=\"20\" fill=\"#2a2530\">opening pages, so I will pass.</text><rect x=\"0\" y=\"286\" width=\"400\" height=\"74\" fill=\"#7a4fa0\"/><text x=\"200\" y=\"331\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"23\" fill=\"#ffffff\" font-weight=\"700\" text-anchor=\"middle\">Mend the pages</text></svg>"
+      }
+    },
+    "answer-warm": {
+      "svg": {
+        "reply": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 360\"><rect x=\"0\" y=\"0\" width=\"400\" height=\"360\" fill=\"#eef1f5\" rx=\"12\"/><rect x=\"0\" y=\"0\" width=\"400\" height=\"52\" fill=\"#2f4456\" rx=\"12\"/><rect x=\"0\" y=\"30\" width=\"400\" height=\"22\" fill=\"#2f4456\"/><text x=\"22\" y=\"34\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"19\" fill=\"#f4efe6\" font-weight=\"700\">Re: THE LAST HOUR</text><text x=\"22\" y=\"94\" font-family=\"Liberation Serif, Georgia, serif\" font-size=\"20\" fill=\"#2a2530\">I loved this, and I think it</text><text x=\"22\" y=\"124\" font-family=\"Liberation Serif, Georgia, serif\" font-size=\"20\" fill=\"#2a2530\">will sell. I am not the right</text><text x=\"22\" y=\"154\" font-family=\"Liberation Serif, Georgia, serif\" font-size=\"20\" fill=\"#2a2530\">agent for it. Have you tried</text><text x=\"22\" y=\"184\" font-family=\"Liberation Serif, Georgia, serif\" font-size=\"20\" fill=\"#2a2530\">Ana Moss at another agency?</text><rect x=\"0\" y=\"286\" width=\"400\" height=\"74\" fill=\"#3f8f5a\"/><text x=\"200\" y=\"331\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"23\" fill=\"#ffffff\" font-weight=\"700\" text-anchor=\"middle\">Keep querying</text></svg>"
+      }
+    },
+    "answer-revise": {
+      "svg": {
+        "reply": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 360\"><rect x=\"0\" y=\"0\" width=\"400\" height=\"360\" fill=\"#eef1f5\" rx=\"12\"/><rect x=\"0\" y=\"0\" width=\"400\" height=\"52\" fill=\"#2f4456\" rx=\"12\"/><rect x=\"0\" y=\"30\" width=\"400\" height=\"22\" fill=\"#2f4456\"/><text x=\"22\" y=\"34\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"19\" fill=\"#f4efe6\" font-weight=\"700\">Re: THE LAST HOUR</text><text x=\"22\" y=\"94\" font-family=\"Liberation Serif, Georgia, serif\" font-size=\"20\" fill=\"#2a2530\">The middle loses pace, and</text><text x=\"22\" y=\"124\" font-family=\"Liberation Serif, Georgia, serif\" font-size=\"20\" fill=\"#2a2530\">Voss needs a reason. If you</text><text x=\"22\" y=\"154\" font-family=\"Liberation Serif, Georgia, serif\" font-size=\"20\" fill=\"#2a2530\">rework both, I would like to</text><text x=\"22\" y=\"184\" font-family=\"Liberation Serif, Georgia, serif\" font-size=\"20\" fill=\"#2a2530\">read it again.</text><rect x=\"0\" y=\"286\" width=\"400\" height=\"74\" fill=\"#2f6db0\"/><text x=\"200\" y=\"331\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"23\" fill=\"#ffffff\" font-weight=\"700\" text-anchor=\"middle\">Rewrite, then resend</text></svg>"
+      }
+    }
+  }
+}

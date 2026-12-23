@@ -13,12 +13,14 @@ cues:
   - A run page with trigger, timestamps, status, logs, and artifacts
   - A link from one ticket or pull request to one execution
   - A finished status with a next event or human handoff
+trouble: "From mild to serious: the run opens no pull request, opens one that fails its checks, or opens one that passes and is wrong. The last does the most harm, because it is hard to spot in review and people stop trusting the factory."
 at: [-0.42, 0.48, 0.12]
 links:
   - {to: runner, rel: see also}
   - {to: run-state, rel: measured by}
   - {to: agent-harness, rel: made by}
   - {to: human-re-entry, rel: see also}
+  - {to: run-recovery, rel: see also}
 pattern: pattern-stateless-worker
 sources:
   - work: anthropic-building-effective-agents
@@ -47,4 +49,7 @@ sources:
     page: Stateless
     url: https://www.aihero.dev/ai-coding-dictionary/stateless
     quote: "An agent is stateless across sessions by default: a new session starts empty, with no trace of prior ones."
+  - work: spotify-honk-part-3
+    page: "How things fail"
+    quote: "The background agent produces a PR that passes CI but is functionally incorrect. This is the most serious error, as it erodes trust in our automation."
 ---

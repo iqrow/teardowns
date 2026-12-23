@@ -6,7 +6,7 @@ plain: "The long-horizon part of an opponent that decides what the whole force s
 does: "Turns partial knowledge, goals and resources into a durable plan for economy, technology, army and attacks."
 ask: "Which plan is worth committing to now, and what evidence would make it change?"
 cues: ["A base queue keeps several production lines busy", "The army grows toward a recognisable composition", "A map-wide objective or attack marker persists across local fights"]
-children: [goal-selection, build-order, resource-allocation, army-composition, scouting, threat-assessment, attack-timing]
+children: [goal-selection, build-order, resource-allocation, army-composition, scouting, threat-assessment, attack-timing, score-state]
 pattern: pattern-hierarchical-control
 at: [0.6, 1.1, 0.04]
 sources:
