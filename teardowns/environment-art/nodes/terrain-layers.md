@@ -44,12 +44,13 @@ variants:
             quote: "Landscape materials operate as a blend between multiple layers, where painted blend weights control the influence of each layer."
       - id: blend-vertex-colour
         name: Vertex colour
-        plain: "Vertex colour stores blend data on terrain mesh vertices so the shader can mix materials without a separate full-resolution mask."
+        plain: "Vertex colour stores blend data on mesh vertices, so the shader can mix materials without a separate mask. Choose it on meshes such as walls, banks and rocks. The paint sits on the vertices, so a coarse mesh gives a coarse edge."
         why: "The method is data carried by mesh vertices. The visible colour of the ground is not the blend control."
         sources:
           - work: epic-games-vertex-weight-painting
             page: Vertex Color
             quote: "You can use vertex color data in a material to blend between different texture layers based on a color value painted onto the mesh."
+            flag: "Supports the method. That a coarse mesh gives a coarse edge is an inference from the colour being stored per vertex."
       - id: blend-height-based
         name: Height-based blend
         plain: "A layer's height map changes the blend edge so raised grains and stones sit above a filling material."
@@ -60,9 +61,14 @@ variants:
             quote: "This is the same as LB Weight Blend, but also adds detail to the transition between layers based on a height map."
       - id: blend-runtime-virtual-texture
         name: Runtime virtual texture
-        plain: "A GPU-built texture cache stores terrain shading and receives material information from surfaces and decals at runtime."
+        plain: "A GPU-built texture cache stores terrain shading and receives material information from surfaces and decals at runtime. Choose it when rocks, banks and roads placed on the ground should melt into it. It can take a lot of memory when it covers a large world."
         why: "The method is a runtime shading cache. The large landscape area is a workload, not the definition of the method."
         sources:
+          - work: nicolas-pablos-decaying-orthodox-church
+            quote: "A simple RVT shader allowed me to blend assets like the embankments or the rock piles with the ground."
+          - work: epic-games-runtime-virtual-texturing
+            page: "Streaming virtual texture build"
+            quote: "Just keep in mind that this can be expensive for memory."
           - work: epic-games-runtime-virtual-texturing
             page: Runtime Virtual Texturing
             quote: "The RVT caches shading data over large areas, making them a good fit for Landscape shading that uses decal-like materials and splines that are well suited to conform to the terrain."

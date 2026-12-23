@@ -108,6 +108,14 @@ lists:
     label: "Henri Brouard, Understanding player behavior: What to read"
     url: https://www.gamedeveloper.com/game-platforms/understanding-player-behavior-what-to-read
     kind: practitioner
+  - id: design-book-club
+    label: "Game Design Book Club: The Art of Failure, monthly reading"
+    url: https://groups.google.com/g/game-design-book-club/c/Y5vzcMQmI3c
+    kind: community
+  - id: devtodev-analyst-books
+    label: "devtodev: 20 Best Books for Game Analysts"
+    url: https://www.devtodev.com/resources/articles/20-best-books-for-game-analysts
+    kind: practitioner
   - id: technical-patterns
     label: Robert Nystrom, Game Programming Patterns contents
     url: https://gameprogrammingpatterns.com/contents.html
@@ -215,6 +223,24 @@ voices:
       - label: Game Balance Concepts
         url: https://gamebalanceconcepts.wordpress.com/
         kind: blog
+  - name: Anthony Giovannetti
+    known: Co-founder of Mega Crit and co-designer of Slay the Spire; practitioners listen for how a team of two balanced hundreds of cards with play data.
+    links:
+      - label: "Slay the Spire: Metrics Driven Design and Balance (GDC Vault)"
+        url: https://gdcvault.com/play/1025731/
+        kind: talk
+  - name: George Fan
+    known: Creator of Plants vs. Zombies; practitioners listen for how he taught a strategy game to a casual audience.
+    links:
+      - label: 10 tutorial tips (GDC 2012 report)
+        url: https://www.gamedeveloper.com/design/gdc-2012-10-tutorial-tips-from-i-plants-vs-zombies-i-creator-george-fan
+        kind: talk
+  - name: Maddy Thorson
+    known: Designer of TowerFall and Celeste; practitioners listen for her notes on hard games that treat the player kindly.
+    links:
+      - label: Maddy Makes Games
+        url: https://maddymakesgames.com/
+        kind: site
   - name: Tynan Sylvester
     known: Designer of RimWorld and author of Designing Games; practitioners listen for his writing on engineering player experiences and emergent systems.
     links:

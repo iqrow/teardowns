@@ -12,19 +12,19 @@ assembly:
     adds: [idea, title, thumbnail, curiosity-gap]
     makes: packaging
   - title: Write the script
-    text: Open with the strongest moment, then link beats with “but” and “therefore”, answer the strongest case against your point fairly, keep a question open, and pay off the package. Cut to the shortest length that delivers.
-    adds: [packaging, hook, structure-template, but-therefore, foil, open-loop, payoff, runtime]
+    text: Read until you can say what is known and what is disputed, and note the source of each claim. Open with the strongest moment, then link beats with “but” and “therefore”, answer the strongest case against your point fairly, keep a question open, and pay off the package. Cut to the shortest length that delivers. Have the draft fact-checked, and start clearing the rights to anything in it that you did not make.
+    adds: [packaging, research, hook, structure-template, but-therefore, foil, open-loop, payoff, runtime, fact-check, rights-clearance]
     makes: script
   - title: Shoot
-    text: Set the frame shape, light and camera, put the mic close, and record clean takes of every line, reading from the prompter.
-    adds: [script, aspect-ratio, framing, lighting, camera-settings, microphone, mic-distance, teleprompter, b-roll]
+    text: Set the frame shape, light and camera, put the mic close, and record clean takes of every line, reading from the prompter. Cover each scene from enough angles to hide a cut. Get a signed release from anyone who sits for an interview.
+    adds: [script, aspect-ratio, framing, lighting, camera-settings, microphone, mic-distance, teleprompter, coverage, b-roll]
     makes: footage
   - title: Make the graphics
-    text: Write down how your graphics move, design a few style frames to fix the look, and time each graphic to the recorded voice in an animatic. Then animate with keyframes, easing, timing and choreography, build the text and transitions, and save the pieces that recur as templates in the graphics package.
-    adds: [motion-identity, style-frame, animatic, kinetic-typography, transition, animation, graphics-package]
+    text: Record the narration, or a scratch version of it. Write down how your graphics move, design a few style frames to fix the look, and time each graphic to the recorded voice in an animatic. Then animate with keyframes, easing, timing and choreography, build the text and transitions, and save the pieces that recur as templates in the graphics package.
+    adds: [narration, motion-identity, style-frame, animatic, kinetic-typography, transition, animation, graphics-package]
     makes: motion-graphics
   - title: Edit
-    text: Assemble, cut to a rough cut, tighten with jump cuts and lay room tone under them, add B-roll, graphics and captions inside the safe zone, split the edits where sound should lead or trail the picture, lay music and effects on their sync points, grade, mix to the loudness target, and export.
+    text: Clear the rights to any music, effect or meme before you cut to it. Assemble, cut to a rough cut, tighten with jump cuts and lay room tone under them, add B-roll, graphics and captions inside the safe zone, split the edits where sound should lead or trail the picture, lay music and effects on their sync points, grade, mix to the loudness target, and export.
     adds: [footage, rough-cut, jump-cut, room-tone, pacing, pattern-interrupt, meme-insert, motion-graphics, captions, safe-zone, split-edit, music-bed, sound-effects, silence, color-grade, loudness, export-settings]
     makes: master-file
   - title: Screen it
@@ -32,8 +32,8 @@ assembly:
     adds: [master-file, feedback-review]
     makes: master-file
   - title: Publish
-    text: Upload with the description and chapters, test the package, cut versions for other platforms, and answer the first comments. The video post is live.
-    adds: [master-file, metadata, package-testing, repurposing, upload-cadence, community]
+    text: Upload with the description and chapters, read the copyright check before you publish, test the package, cut versions for other platforms, and answer the first comments. If viewers find a mistake or an owner makes a claim, choose a fix that keeps as much of the video as it can. The video post is live.
+    adds: [master-file, metadata, package-testing, repurposing, upload-cadence, community, correction, copyright-claim]
     makes: video-post
 ---
 

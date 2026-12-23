@@ -379,6 +379,45 @@ lists:
 # Lists tallied: 80lv-11-books-game-artists (The Visual Story; Color and Light; Framed Ink; Framed Perspective 1 and 2; How to Draw; How to Render; Imaginative Realism; Alla Prima; Drawing the Head and Hands); asmp-visual-story-video-reading (The Visual Story; How Video Works; Color Correction Handbook; Producing Great Sound for Film and Video; From Still to Motion); mattepaint-environment-composition-books (Composition of Outdoor Painting; Vision; Framed Perspective 1 and 2; How to Draw; Color and Light); concept-art-empire-environment-books (the environment-concept titles listed under paintover methods).
 # Tally: The Visual Story (2 lists), Color and Light (3), Framed Perspective 1 (2), Framed Perspective 2 (2), and How to Draw (2) are repeated. The Visual Story is the value-structure canon used by the node; the other repeated works are shared art-fundamentals canons.
 # Note: the technical performance lists above also cover performance-budget as a stress-test topic; no extra title is promoted where the list evidence only names a general engine or rendering reference.
+  - id: polycount-modular-environments
+    label: "Polycount Wiki, Modular environments"
+    url: http://wiki.polycount.com/wiki/Modular_environments
+    kind: community
+  - id: wave-harmonic-water-resources
+    label: "wave-harmonic/water-resources, links on water rendering"
+    url: https://raw.githubusercontent.com/wave-harmonic/water-resources/master/README.md
+    kind: community
+  - id: gpu-gems-water-references
+    label: "GPU Gems Chapter 1 references, Effective Water Simulation from Physical Models"
+    url: https://developer.nvidia.com/gpugems/gpugems/part-i-natural-effects/chapter-1-effective-water-simulation-physical-models
+    kind: bibliography
+  - id: lagarde-wet-surfaces-references
+    label: "Sébastien Lagarde, Water drop 3a references, Physically based wet surfaces"
+    url: https://seblagarde.wordpress.com/2013/03/19/water-drop-3a-physically-based-wet-surfaces/
+    kind: bibliography
+  - id: nguyenova-wet-roads-references
+    label: "Giang Chau Nguyenová, Rendering Wet Roads in Driving Simulations, references"
+    url: https://cescg.org/wp-content/uploads/2021/03/Nguyenova-Rendering-Wet-Roads-in-Driving-Simulations-1.pdf
+    kind: bibliography
+  - id: level-design-book-texturing
+    label: "The Level Design Book, Texturing, further reading"
+    url: https://book.leveldesignbook.com/process/env-art/texturing
+    kind: community
+  - id: level-design-book-lighting
+    label: "The Level Design Book, Lighting, further reading"
+    url: https://book.leveldesignbook.com/process/lighting
+    kind: community
+  - id: polycount-lighting-wiki
+    label: "Polycount Wiki, Lighting"
+    url: http://wiki.polycount.com/wiki/Lighting
+    kind: community
+# Coverage pass topic surveys, 2026-12-23
+# Modular kits: polycount-modular-environments and level-design-book-metrics both name Burgess and Purkeypile's Skyrim talk, which is canon for modular kits.
+# Water: wave-harmonic-water-resources and gpu-gems-water-references both name Tessendorf, Simulating Ocean Water, which is canon for water. Vlachos, Water Flow in Portal 2, is named by Catlike Coding and by a talk from the same studio, so it has one independent list and is cited, not canon.
+# Wet surfaces: lagarde-wet-surfaces-references and nguyenova-wet-roads-references both name Jensen, Legakis and Dorsey, Rendering of Wet Materials, which is canon for wet surfaces. Lagarde's Water drop 2b and Nguyenová also both use Nakamae et al., A Lighting Model Aiming at Drive Simulators (1990); its page refuses scripts, so it is noted here and not listed as canon.
+# Trim sheets: level-design-book-texturing names Olsen, The Ultimate Trim (GDC 2015). No second list was found.
+# Lighting scenarios and local lights: polycount-lighting-wiki names Gurney, Color and Light, already canon here. level-design-book-lighting names Jenssen, Functional Lighting, and Roan and Mullen on Ratchet and Clank: Rift Apart (GDC 2022), each once.
+# Level of detail, reflections and collision: no topic list of their own was found. The performance and rendering lists above cover the first two through Real-Time Rendering and Game Engine Architecture.
 voices:
   - name: "Oskar Stålberg"
     known: "Technical artist turned indie developer; credits include Ubisoft Massive/The Division, procedural projects Brick Block and Night Call, and the shipped diorama-like games Bad North and Townscaper."

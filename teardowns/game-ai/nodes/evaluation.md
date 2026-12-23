@@ -10,7 +10,7 @@ trouble: "Only win rate is measured, test opponents are too narrow, or tuning fi
 children: [ai-vs-ai, skill-rating, playtesting, exploit-search, exploitability, debug-visualisation, parameter-tuning, tuning-loop]
 sources:
   - work: dill-what-is-game-ai
-    page: "p. 4, Simplicity and Scalability"
+    page: "p. 6, Simplicity and Scalability"
     quote: "it is necessary to repeatedly test the AI, find the worst problems, correct them, and then test again."
   - work: yannakakis-player-modeling
     page: "Section 5.3, Playtesting Analysis and Game Authoring"

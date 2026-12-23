@@ -34,12 +34,15 @@ variants:
             quote: Monetizing creators will keep 45% of their allocated revenue, regardless if music was used or not.
       - id: sponsors
         name: Sponsorships
-        plain: A brand pays for a mention or a segment. On YouTube you tick the
-          paid-promotion box, which adds a disclosure label.
+        plain: "A brand pays for a mention or a segment. On YouTube you tick the paid-promotion box, which adds a disclosure label. Settle who controls the content first: Kurzgesagt says every deal it signs bars the sponsor from influencing it. J.J. McCullough leaves sponsors off some political videos, because it might bother the sponsor and an advert cheapens a serious subject."
         sources:
           - work: youtube-help-add-branded-content-restrictions
             page: Branded content, sponsorships and endorsements
             quote: If you feature branded content, sponsorships, endorsements, or other commercial relationships in your videos, you have to let YouTube know by selecting the paid promotion button in your video details.
+          - work: wikipedia-kurzgesagt
+            quote: "with no editorial influence from sponsors or donors—a condition they say is included in every deal they have signed"
+          - work: nieman-lab-jj-mccullough
+            quote: "I try to not do some of the more political videos with sponsors, because it might bother the sponsor, but it also kind of cheapens the seriousness of the video."
       - id: members
         name: Memberships and fan funding
         plain: Viewers pay monthly or tip; YouTube passes on 70%. Open from 500

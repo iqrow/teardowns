@@ -1,0 +1,132 @@
+{
+  "look": {
+    "parts": [
+      {
+        "slot": "order",
+        "shape": "plane",
+        "size": [
+          1.4,
+          0.7
+        ],
+        "material": "screen",
+        "color": "#243747",
+        "pos": [
+          0,
+          0.5,
+          0
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 150\"><rect x=\"6\" y=\"6\" width=\"288\" height=\"138\" rx=\"12\" fill=\"#1b2938\" stroke=\"#8fe0cf\" stroke-width=\"4\"/><rect x=\"34\" y=\"55\" width=\"42\" height=\"42\" rx=\"7.6\" fill=\"#f4f1e6\"/><circle cx=\"43.7\" cy=\"64.7\" r=\"3.8\" fill=\"#223\"/><circle cx=\"66.3\" cy=\"87.3\" r=\"3.8\" fill=\"#223\"/><circle cx=\"43.7\" cy=\"87.3\" r=\"3.8\" fill=\"#223\"/><circle cx=\"66.3\" cy=\"64.7\" r=\"3.8\" fill=\"#223\"/><circle cx=\"55\" cy=\"76\" r=\"3.8\" fill=\"#223\"/><text x=\"55\" y=\"120\" text-anchor=\"middle\" fill=\"#f4c542\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\">CHANCE</text><path d=\"M130 76H148L168 59M148 76L168 93\" fill=\"none\" stroke=\"#8fe0cf\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"130\" cy=\"76\" r=\"6\" fill=\"#8fe0cf\"/><circle cx=\"168\" cy=\"59\" r=\"6\" fill=\"#8fe0cf\"/><circle cx=\"168\" cy=\"93\" r=\"6\" fill=\"#8fe0cf\"/><text x=\"150\" y=\"120\" text-anchor=\"middle\" fill=\"#8fe0cf\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\">CHOICE</text><path d=\"M236 62L242.8 68.8L254 55.2\" fill=\"none\" stroke=\"#78d6a8\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"245\" y=\"120\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\">RESULT</text><path d=\"M239 83L251 95M251 83L239 95\" fill=\"none\" stroke=\"#e26f62\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M85 76L117 76M109.1 71.7L117 76L109.1 80.3\" fill=\"none\" stroke=\"#fff\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M180 76L216 76M208.1 71.7L216 76L208.1 80.3\" fill=\"none\" stroke=\"#fff\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"
+      },
+      {
+        "slot": "draw",
+        "shape": "plane",
+        "size": [
+          1.4,
+          0.7
+        ],
+        "material": "screen",
+        "color": "#243747",
+        "pos": [
+          0,
+          -0.24,
+          0
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 150\"><rect x=\"6\" y=\"6\" width=\"288\" height=\"138\" rx=\"12\" fill=\"#1b2938\" stroke=\"#8fe0cf\" stroke-width=\"4\"/><path d=\"M30 112H270\" fill=\"none\" stroke=\"#91b5c9\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"38\" y=\"102\" width=\"24\" height=\"10\" rx=\"2\" fill=\"#f4c542\"/><text x=\"50\" y=\"128\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"sans-serif\" font-size=\"11\">1 in 6</text><rect x=\"78\" y=\"102\" width=\"24\" height=\"10\" rx=\"2\" fill=\"#f4c542\"/><text x=\"90\" y=\"128\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"sans-serif\" font-size=\"11\">1 in 6</text><rect x=\"118\" y=\"102\" width=\"24\" height=\"10\" rx=\"2\" fill=\"#f4c542\"/><text x=\"130\" y=\"128\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"sans-serif\" font-size=\"11\">1 in 6</text><rect x=\"158\" y=\"102\" width=\"24\" height=\"10\" rx=\"2\" fill=\"#f4c542\"/><text x=\"170\" y=\"128\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"sans-serif\" font-size=\"11\">1 in 6</text><rect x=\"198\" y=\"102\" width=\"24\" height=\"10\" rx=\"2\" fill=\"#f4c542\"/><text x=\"210\" y=\"128\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"sans-serif\" font-size=\"11\">1 in 6</text><rect x=\"238\" y=\"102\" width=\"24\" height=\"10\" rx=\"2\" fill=\"#f4c542\"/><text x=\"250\" y=\"128\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"sans-serif\" font-size=\"11\">1 in 6</text><text x=\"150\" y=\"26\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\">CHANCE OF A SIX, ROLL BY ROLL</text></svg>"
+      },
+      {
+        "shape": "box",
+        "size": [
+          0.28,
+          0.28,
+          0.28
+        ],
+        "radius": 0.05,
+        "pos": [
+          -0.5,
+          -0.8,
+          0.02
+        ],
+        "material": "gloss",
+        "color": "#f4f1e6"
+      },
+      {
+        "shape": "plane",
+        "size": [
+          0.24,
+          0.24
+        ],
+        "pos": [
+          -0.5,
+          -0.8,
+          0.166
+        ],
+        "material": "matte",
+        "color": "#f4f1e6",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" fill=\"#f4f1e6\"/><rect x=\"0\" y=\"0\" width=\"60\" height=\"60\" rx=\"10.8\" fill=\"#f4f1e6\"/><circle cx=\"13.8\" cy=\"13.8\" r=\"5.4\" fill=\"#223\"/><circle cx=\"46.2\" cy=\"46.2\" r=\"5.4\" fill=\"#223\"/><circle cx=\"13.8\" cy=\"46.2\" r=\"5.4\" fill=\"#223\"/><circle cx=\"46.2\" cy=\"13.8\" r=\"5.4\" fill=\"#223\"/><circle cx=\"30\" cy=\"30\" r=\"5.4\" fill=\"#223\"/></svg>"
+      },
+      {
+        "shape": "box",
+        "size": [
+          0.23,
+          0.32,
+          0.1
+        ],
+        "radius": 0.02,
+        "pos": [
+          0.12,
+          -0.8,
+          0.02
+        ],
+        "material": "matte",
+        "color": "#8c2f39"
+      },
+      {
+        "shape": "plane",
+        "size": [
+          0.23,
+          0.32
+        ],
+        "pos": [
+          0.44,
+          -0.8,
+          0.08
+        ],
+        "rot": [
+          0,
+          0,
+          -10
+        ],
+        "material": "matte",
+        "color": "#f4f1e6",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 54 76\"><rect x=\"1\" y=\"1\" width=\"52\" height=\"74\" rx=\"6\" fill=\"#f8f5ea\" stroke=\"#8a8f98\" stroke-width=\"2\"/><text x=\"12\" y=\"20\" text-anchor=\"middle\" fill=\"#8c2f39\" font-family=\"sans-serif\" font-size=\"17\" font-weight=\"700\">6</text><path d=\"M27 28L37 42L27 56L17 42Z\" fill=\"#8c2f39\" stroke=\"#8c2f39\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"
+      }
+    ]
+  },
+  "items": {
+    "chance-before-choice": {
+      "svg": {
+        "order": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 150\"><rect x=\"6\" y=\"6\" width=\"288\" height=\"138\" rx=\"12\" fill=\"#1b2938\" stroke=\"#8fe0cf\" stroke-width=\"4\"/><rect x=\"34\" y=\"55\" width=\"42\" height=\"42\" rx=\"7.6\" fill=\"#f4f1e6\"/><circle cx=\"43.7\" cy=\"64.7\" r=\"3.8\" fill=\"#223\"/><circle cx=\"66.3\" cy=\"87.3\" r=\"3.8\" fill=\"#223\"/><circle cx=\"43.7\" cy=\"87.3\" r=\"3.8\" fill=\"#223\"/><circle cx=\"66.3\" cy=\"64.7\" r=\"3.8\" fill=\"#223\"/><circle cx=\"55\" cy=\"76\" r=\"3.8\" fill=\"#223\"/><text x=\"55\" y=\"120\" text-anchor=\"middle\" fill=\"#f4c542\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\">CHANCE</text><path d=\"M130 76H148L168 59M148 76L168 93\" fill=\"none\" stroke=\"#8fe0cf\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"130\" cy=\"76\" r=\"6\" fill=\"#8fe0cf\"/><circle cx=\"168\" cy=\"59\" r=\"6\" fill=\"#8fe0cf\"/><circle cx=\"168\" cy=\"93\" r=\"6\" fill=\"#8fe0cf\"/><text x=\"150\" y=\"120\" text-anchor=\"middle\" fill=\"#8fe0cf\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\">CHOICE</text><path d=\"M236 62L242.8 68.8L254 55.2\" fill=\"none\" stroke=\"#78d6a8\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"245\" y=\"120\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\">RESULT</text><path d=\"M239 83L251 95M251 83L239 95\" fill=\"none\" stroke=\"#e26f62\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M85 76L117 76M109.1 71.7L117 76L109.1 80.3\" fill=\"none\" stroke=\"#fff\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M180 76L216 76M208.1 71.7L216 76L208.1 80.3\" fill=\"none\" stroke=\"#fff\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"
+      }
+    },
+    "chance-after-choice": {
+      "svg": {
+        "order": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 150\"><rect x=\"6\" y=\"6\" width=\"288\" height=\"138\" rx=\"12\" fill=\"#1b2938\" stroke=\"#8fe0cf\" stroke-width=\"4\"/><path d=\"M35 76H53L73 59M53 76L73 93\" fill=\"none\" stroke=\"#8fe0cf\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"35\" cy=\"76\" r=\"6\" fill=\"#8fe0cf\"/><circle cx=\"73\" cy=\"59\" r=\"6\" fill=\"#8fe0cf\"/><circle cx=\"73\" cy=\"93\" r=\"6\" fill=\"#8fe0cf\"/><text x=\"55\" y=\"120\" text-anchor=\"middle\" fill=\"#8fe0cf\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\">CHOICE</text><rect x=\"129\" y=\"55\" width=\"42\" height=\"42\" rx=\"7.6\" fill=\"#f4f1e6\"/><circle cx=\"138.7\" cy=\"64.7\" r=\"3.8\" fill=\"#223\"/><circle cx=\"161.3\" cy=\"87.3\" r=\"3.8\" fill=\"#223\"/><circle cx=\"138.7\" cy=\"87.3\" r=\"3.8\" fill=\"#223\"/><circle cx=\"161.3\" cy=\"64.7\" r=\"3.8\" fill=\"#223\"/><circle cx=\"150\" cy=\"76\" r=\"3.8\" fill=\"#223\"/><text x=\"150\" y=\"120\" text-anchor=\"middle\" fill=\"#f4c542\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\">CHANCE</text><path d=\"M236 62L242.8 68.8L254 55.2\" fill=\"none\" stroke=\"#78d6a8\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"245\" y=\"120\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\">RESULT</text><path d=\"M239 83L251 95M251 83L239 95\" fill=\"none\" stroke=\"#e26f62\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M85 76L117 76M109.1 71.7L117 76L109.1 80.3\" fill=\"none\" stroke=\"#fff\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M180 76L216 76M208.1 71.7L216 76L208.1 80.3\" fill=\"none\" stroke=\"#fff\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"
+      }
+    },
+    "draw-independent": {
+      "svg": {
+        "draw": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 150\"><rect x=\"6\" y=\"6\" width=\"288\" height=\"138\" rx=\"12\" fill=\"#1b2938\" stroke=\"#8fe0cf\" stroke-width=\"4\"/><path d=\"M30 112H270\" fill=\"none\" stroke=\"#91b5c9\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"38\" y=\"102\" width=\"24\" height=\"10\" rx=\"2\" fill=\"#f4c542\"/><text x=\"50\" y=\"128\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"sans-serif\" font-size=\"11\">1 in 6</text><rect x=\"78\" y=\"102\" width=\"24\" height=\"10\" rx=\"2\" fill=\"#f4c542\"/><text x=\"90\" y=\"128\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"sans-serif\" font-size=\"11\">1 in 6</text><rect x=\"118\" y=\"102\" width=\"24\" height=\"10\" rx=\"2\" fill=\"#f4c542\"/><text x=\"130\" y=\"128\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"sans-serif\" font-size=\"11\">1 in 6</text><rect x=\"158\" y=\"102\" width=\"24\" height=\"10\" rx=\"2\" fill=\"#f4c542\"/><text x=\"170\" y=\"128\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"sans-serif\" font-size=\"11\">1 in 6</text><rect x=\"198\" y=\"102\" width=\"24\" height=\"10\" rx=\"2\" fill=\"#f4c542\"/><text x=\"210\" y=\"128\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"sans-serif\" font-size=\"11\">1 in 6</text><rect x=\"238\" y=\"102\" width=\"24\" height=\"10\" rx=\"2\" fill=\"#f4c542\"/><text x=\"250\" y=\"128\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"sans-serif\" font-size=\"11\">1 in 6</text><text x=\"150\" y=\"26\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\">CHANCE OF A SIX, ROLL BY ROLL</text></svg>"
+      }
+    },
+    "draw-without-replacement": {
+      "svg": {
+        "draw": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 150\"><rect x=\"6\" y=\"6\" width=\"288\" height=\"138\" rx=\"12\" fill=\"#1b2938\" stroke=\"#8fe0cf\" stroke-width=\"4\"/><path d=\"M30 112H270\" fill=\"none\" stroke=\"#91b5c9\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"38\" y=\"102\" width=\"24\" height=\"10\" rx=\"2\" fill=\"#f4c542\"/><text x=\"50\" y=\"128\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"sans-serif\" font-size=\"11\">1 in 6</text><rect x=\"78\" y=\"100\" width=\"24\" height=\"12\" rx=\"2\" fill=\"#f4c542\"/><text x=\"90\" y=\"128\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"sans-serif\" font-size=\"11\">1 in 5</text><rect x=\"118\" y=\"97\" width=\"24\" height=\"15\" rx=\"2\" fill=\"#f4c542\"/><text x=\"130\" y=\"128\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"sans-serif\" font-size=\"11\">1 in 4</text><rect x=\"158\" y=\"92\" width=\"24\" height=\"20\" rx=\"2\" fill=\"#f4c542\"/><text x=\"170\" y=\"128\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"sans-serif\" font-size=\"11\">1 in 3</text><rect x=\"198\" y=\"82\" width=\"24\" height=\"30\" rx=\"2\" fill=\"#f4c542\"/><text x=\"210\" y=\"128\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"sans-serif\" font-size=\"11\">1 in 2</text><rect x=\"238\" y=\"52\" width=\"24\" height=\"60\" rx=\"2\" fill=\"#78d6a8\"/><text x=\"250\" y=\"128\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"sans-serif\" font-size=\"11\">sure</text><path d=\"M244 42L248.5 46.5L256 37.5\" fill=\"none\" stroke=\"#78d6a8\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"150\" y=\"26\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\">CHANCE OF THE ACE, CARD BY CARD</text></svg>"
+      }
+    },
+    "draw-adjusted": {
+      "svg": {
+        "draw": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 150\"><rect x=\"6\" y=\"6\" width=\"288\" height=\"138\" rx=\"12\" fill=\"#1b2938\" stroke=\"#8fe0cf\" stroke-width=\"4\"/><path d=\"M30 112H270\" fill=\"none\" stroke=\"#91b5c9\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"38\" y=\"103\" width=\"24\" height=\"9\" rx=\"2\" fill=\"#f4c542\"/><text x=\"50\" y=\"128\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"sans-serif\" font-size=\"11\">15%</text><rect x=\"78\" y=\"94\" width=\"24\" height=\"18\" rx=\"2\" fill=\"#f4c542\"/><text x=\"90\" y=\"128\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"sans-serif\" font-size=\"11\">30%</text><rect x=\"118\" y=\"85\" width=\"24\" height=\"27\" rx=\"2\" fill=\"#f4c542\"/><text x=\"130\" y=\"128\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"sans-serif\" font-size=\"11\">45%</text><rect x=\"158\" y=\"76\" width=\"24\" height=\"36\" rx=\"2\" fill=\"#78d6a8\"/><text x=\"170\" y=\"128\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"sans-serif\" font-size=\"11\">60%</text><path d=\"M164 66L168.5 70.5L176 61.5\" fill=\"none\" stroke=\"#78d6a8\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"198\" y=\"103\" width=\"24\" height=\"9\" rx=\"2\" fill=\"#f4c542\"/><text x=\"210\" y=\"128\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"sans-serif\" font-size=\"11\">15%</text><rect x=\"238\" y=\"94\" width=\"24\" height=\"18\" rx=\"2\" fill=\"#f4c542\"/><text x=\"250\" y=\"128\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"sans-serif\" font-size=\"11\">30%</text><text x=\"150\" y=\"26\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\">CHANCE RISES UNTIL IT HITS</text></svg>"
+      }
+    }
+  }
+}

@@ -17,6 +17,9 @@ at:
   - -0.2291
   - -0.0735
   - 0.5076
+links:
+  - {to: coverage, rel: see also}
+  - {to: rights-clearance, rel: see also}
 sources:
   - work: scenepull-b-roll-footage-guide
     page: What is B-Roll Footage?

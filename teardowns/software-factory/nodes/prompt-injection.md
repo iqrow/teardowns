@@ -13,6 +13,7 @@ range: "Direct injection arrives in the user request. Indirect injection arrives
 trouble: "The run follows content as a command, exposes a secret, changes unrelated files, or sends data to an attacker-controlled destination."
 at: [-0.75, 0.35, 0.17]
 links:
+  - {to: trigger, rel: see also}
   - {to: network-egress, rel: see also}
   - {to: secrets, rel: see also}
 sources:

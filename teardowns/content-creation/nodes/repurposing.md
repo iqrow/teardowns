@@ -21,6 +21,8 @@ at:
 links:
   - to: aspect-ratio
     rel: see also
+  - to: copyright-claim
+    rel: see also
 sources:
   - work: youtube-help-create-youtube-shorts-from-your
     page: Create Shorts from your long-form videos

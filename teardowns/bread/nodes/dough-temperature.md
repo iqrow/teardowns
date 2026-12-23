@@ -9,6 +9,7 @@ cues: ["A probe thermometer reading in the dough", "The display stays near 24–
 at: [0.05, 0.75, 0]
 range: A final dough temperature of about 75–78 °F (24–25 °C)
 links:
+  - {to: dough-tolerance, rel: lowers}
   - {to: bulk-fermentation, rel: controls}
 sources:
   - {work: maurizio-leo-the-importance-of-dough-temperature, page: article, quote: "Temperature is the driving force in fermentation, and fermentation impacts sourdough bread volume, flavor, and texture."}

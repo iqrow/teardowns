@@ -6,7 +6,7 @@ plain: The use of units to fight for cities and territory.
 does: Makes borders contested and gives expansion a military path.
 ask: When is war worth more than building, and can the player tell?
 cues: [Armies and fleets on the map, An attack preview before combat]
-children: [units, combat-model, combat-odds, supply, war-weariness]
+children: [units, combat-model, combat-odds, supply, war-weariness, war-timing, captured-city]
 sources:
   - work: 2k-civ6-manual
     page: Unit Combat

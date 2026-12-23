@@ -15,6 +15,7 @@ children:
   - grounding
   - set-dressing
   - environmental-storytelling
+  - collision
 cues:
   - Structures create rooms, edges, roofs and landmarks
   - Props cluster around paths, entrances and points of use

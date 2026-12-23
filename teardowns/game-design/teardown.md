@@ -16,8 +16,8 @@ assembly:
     adds: [choice-opportunity-cost, choice-risk-stakes]
     makes: choice-tradeoffs
   - title: Expose enough evidence
-    text: Choose what is explicit, clued or concealed; set prediction depth and previews without removing the intended reasoning challenge.
-    adds: [choice-visibility, choice-prediction-depth]
+    text: Choose what is explicit, clued or concealed; decide where chance falls; set prediction depth and previews without removing the intended reasoning challenge.
+    adds: [choice-visibility, choice-prediction-depth, randomness]
     makes: choice-information
   - title: Pace the decisions
     text: Set deliberation time and annotate a play trace for fresh dilemmas, empty stretches and overload; do not count button presses as decisions.
@@ -32,16 +32,16 @@ assembly:
     adds: [choice-options, choice-tradeoffs, choice-information, choice-timing, choice-consequences]
     makes: choice-point
   - title: Make the core loop
-    text: Join goal, choice, action resolution, feedback and the changed state into the repeatable play cycle.
-    adds: [goal-state, choice-point, action-resolution-step, feedback-step, state-change]
+    text: Get the controls feeling right, then join goal, choice, action resolution, feedback and the changed state into the repeatable play cycle.
+    adds: [game-feel, goal-state, choice-point, action-resolution-step, feedback-step, state-change]
     makes: core-gameplay-loop
   - title: Add engines, economy and ecology
     text: Layer investment, brakes, resource exchanges and counter-pressure over the core loop.
     adds: [boosting-engine-instance, braking-engine-instance, economy-instance, ecology-instance, reinforcing-loop, balancing-loop]
     makes: system-dynamics
   - title: Shape progression
-    text: Choose a curve, place gates and add capabilities at moments the player can understand.
-    adds: [progression-curves, unlock-gates, capability-progression, level-measure]
+    text: Choose a curve, place gates and add capabilities at moments the player can understand. Decide what a failure costs and when the game saves.
+    adds: [progression-curves, unlock-gates, capability-progression, level-measure, failure-penalty]
     makes: progression-system
   - title: Build the HTK ledger
     text: For every attacker × defender pair, run open-ground, cover and flanked conditions through the damage formula; mark breakpoints, final-hit overkill and effective health before comparing the roster.
@@ -52,16 +52,16 @@ assembly:
     adds: [counter-strength-scale, counter-unit-role, counter-matchup-matrix, counter-mirror-match]
     makes: counter-cycle
   - title: Balance interactions
-    text: Choose interaction formulas, compare costs and counters, then measure hits-to-kill and time-to-kill.
-    adds: [part-interactions, cost-curves, transitive-balance, intransitive-balance, hits-to-kill, time-to-kill]
+    text: Choose interaction formulas, compare costs and counters, then measure hits-to-kill and time-to-kill. Set how hard the game is and who can change it.
+    adds: [part-interactions, cost-curves, transitive-balance, intransitive-balance, hits-to-kill, time-to-kill, difficulty]
     makes: balance-system
   - title: Aim at an experience
-    text: Connect mechanics, dynamics and aesthetics to the player's mental model and felt target.
-    adds: [mental-model, mda-framework, felt-experience]
+    text: Connect mechanics, dynamics and aesthetics to the player's mental model and felt target. Teach the first rules by letting the player use them.
+    adds: [onboarding, mental-model, mda-framework, felt-experience]
     makes: player-experience
   - title: Close the designer loop
-    text: State intent, playtest, observe the gap and iterate one change at a time.
-    adds: [design-intent, playtest, observed-experience, iterate]
+    text: State intent, playtest, observe the gap, check it against play data and iterate one change at a time.
+    adds: [design-intent, playtest, telemetry, observed-experience, iterate]
     makes: designer-loop
   - title: Put the system on screen
     text: Give state and feedback distinct visual encodings, then arrange them in a readable layout on the selected device.

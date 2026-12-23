@@ -1,5 +1,5 @@
 ---
-label: Blizzard, Warcraft III Armor and Weapon Types
+label: "Blizzard, Warcraft III Armor and Weapon Types (Hive Workshop mirror)"
 kind: maker
-url: https://classic.battle.net/war3/basics/armorandweapontypes.shtml
+url: https://classic.hiveworkshop.com/war3/basics/armorandweapontypes.shtml
 ---

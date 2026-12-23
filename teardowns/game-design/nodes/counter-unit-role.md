@@ -45,8 +45,8 @@ variants:
         name: Objective specialist
         plain: Captures, builds, transports or defends the objective even when it is not the best direct combatant.
         sources:
-          - work: electronic-arts-battlefield-vs-the-company
-            quote: While others are playing with boards and nails, as Support you’re building advanced Fortifications and machine gun emplacements. … You can give your squad better firing positions, a safe spot to reload, and the best chance to capture a point
+          - work: team-fortress-wiki-scout
+            quote: He is the only class that can capture control points and push carts at twice the normal rate.
 sources:
   - work: brandon-casteel-in-defense-of-hard-counters-in
     page: Attribute Design vs Bonuses and Penalties; The ideal design of a unit performs some unique function

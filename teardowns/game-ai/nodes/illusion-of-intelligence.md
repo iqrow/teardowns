@@ -12,6 +12,6 @@ sources:
     page: "Session overview"
     quote: "The best AI agents do not need to be brilliant, they need to be believable."
   - work: dill-what-is-game-ai
-    page: "p. 1"
+    page: "p. 4"
     quote: "We use the term game AI to describe AI, which is focused on creating the appearance of intelligence"
 ---

@@ -11,7 +11,7 @@ cues:
   - A merge control beside required gates
 range: All-in-one platform, suite module, self-hosted forge, review-first system, agent-native host, or Git storage used by a separate run service.
 trouble: Runs cannot push, reviews are detached from the diff, checks are missing, or an identity can bypass merge controls.
-children: [pull-request, bot-identity, branch-protection, webhook]
+children: [pull-request, bot-identity, branch-protection, merge-queue, webhook]
 at: [2.75, 0.9, -0.15]
 links:
   - {to: ticket-tracker, rel: see also}

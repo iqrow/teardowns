@@ -47,28 +47,36 @@ variants:
             page: middle-grade row
             flag: limited page extraction
             quote: "Middle grade is from 20,000-55,000, depending on the subject matter and age range, and the word count of these books has been trending up in recent years."
-  - label: Length class (SFWA)
+  - label: Length class (Hugo Awards)
     items:
       - id: length-short-story
         name: Short story
         plain: Under 7,500 words.
         sources:
-          - {work: sfwa-nebula-awards-rules, page: Sec. 8.1, quote: "Short Story: fewer than 7,500 words Novelette: at least 7,500 words but fewer than 17,500 words Novella: at least 17,500 words but fewer than 40,000 words Novel: 40,000 words or more."}
+          - work: world-science-fiction-society-hugo-award-categories
+            page: "Best Short Story"
+            quote: "Awarded for science fiction or fantasy story of less than seven thousand five hundred (7,500) words."
       - id: length-novelette
         name: Novelette
-        plain: 7,500 to 17,499 words.
+        plain: Between 7,500 and 17,500 words.
         sources:
-          - {work: sfwa-nebula-awards-rules, page: Sec. 8.2, quote: "Short Story: fewer than 7,500 words Novelette: at least 7,500 words but fewer than 17,500 words Novella: at least 17,500 words but fewer than 40,000 words Novel: 40,000 words or more."}
+          - work: world-science-fiction-society-hugo-award-categories
+            page: "Best Novelette"
+            quote: "Awarded for a science fiction or fantasy story of between seven thousand five hundred (7,500) and seventeen thousand five hundred (17,500) words."
       - id: length-novella
         name: Novella
-        plain: 17,500 to 39,999 words.
+        plain: Between 17,500 and 40,000 words.
         sources:
-          - {work: sfwa-nebula-awards-rules, page: Sec. 8.3, quote: "Short Story: fewer than 7,500 words Novelette: at least 7,500 words but fewer than 17,500 words Novella: at least 17,500 words but fewer than 40,000 words Novel: 40,000 words or more."}
+          - work: world-science-fiction-society-hugo-award-categories
+            page: "Best Novella"
+            quote: "Awarded for a science fiction or fantasy story of between seventeen thousand five hundred (17,500) and forty thousand (40,000) words."
       - id: length-novel
         name: Novel
         plain: 40,000 words or more.
         sources:
-          - {work: sfwa-nebula-awards-rules, page: Sec. 8.4, quote: "Short Story: fewer than 7,500 words Novelette: at least 7,500 words but fewer than 17,500 words Novella: at least 17,500 words but fewer than 40,000 words Novel: 40,000 words or more."}
+          - work: world-science-fiction-society-hugo-award-categories
+            page: "Best Novel"
+            quote: "Awarded for a science fiction or fantasy story of forty thousand (40,000) words or more."
 sources:
   - work: chuck-sambuchino-word-count-for-novels-and
     page: recommended word-count table

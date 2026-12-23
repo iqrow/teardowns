@@ -17,6 +17,8 @@ children:
   - repurposing
   - collaboration
   - community
+  - correction
+  - copyright-claim
 at:
   - 0.3185
   - -0.2638

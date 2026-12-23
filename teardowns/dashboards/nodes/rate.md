@@ -12,6 +12,8 @@ links:
   - {to: segment, rel: see also}
   - {to: period, rel: see also}
   - {to: precision, rel: see also}
+  - {to: small-numbers, rel: see also}
+  - {to: percentile, rel: see also}
 pattern: context
 sources:
   - work: gov-uk-measuring-completion-rate

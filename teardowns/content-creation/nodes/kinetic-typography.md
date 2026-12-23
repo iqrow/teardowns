@@ -60,14 +60,10 @@ variants:
             page: Per-character 3D text properties
             quote: "You can move, scale, and rotate individual characters in three dimensions using 3D animator properties."
 sources:
-  - work: adobe-motion-graphics-definition
-    page: What are motion graphics?
-    quote: "When talking about motion graphic design, creatives are referring to the combination of text and design elements set to motion."
+  - work: wikipedia-kinetic-typography
+    page: introduction
+    quote: "is an animation technique mixing motion and text to express ideas using video animation. This text is presented over time in a manner intended to convey or evoke a particular idea or emotion."
   - work: adobe-after-effects-animating-text
     page: Animating text
     quote: "Animating text layers is useful for many purposes, including animated titles, lower thirds, credit rolls, and dynamic typography."
-  - work: barbara-brownie-transforming-type
-    url: https://books.google.co.uk/books?jscmd=SearchWithinVolume2&q=letterforms&vid=OQ2dBQAAQBAJ
-    page: PA4
-    quote: "Letterforms that jump and dance can convey joy, those that slump can convey sorrow, and those that vibrate can convey frustration"
 ---
