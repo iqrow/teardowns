@@ -37,7 +37,7 @@ variants:
             quote: "especially since large dough masses cool slowly, prolonging fermentation"
       - id: chill-sour
         name: "The ripe preferment"
-        plain: "Chill the sour and mix the dough next day. It suits mostly rye bread, whose final dough moves too fast to leave overnight. The example is all rye."
+        plain: "Chill the sour and mix the dough next day. It suits mostly rye bread, whose final dough can over-ferment and collapse quickly. One all-rye recipe does it this way."
         sources:
           - work: stanley-ginsberg-and-norman-berg-inside-the-jewish-bakery
             page: "Black Bread, step 4"

@@ -25,7 +25,7 @@ variants:
     items:
       - id: fault-tunnels
         name: "Big holes in a tight crumb"
-        plain: "A few large holes with dense crumb between them point to under-proofing, often with a cut that burst wide. Give the next dough more time, in the first rise or the second. If the rest of the crumb is even, suspect the shaping instead."
+        plain: "A few large holes with dense crumb between them point to under-proofing, sometimes with a cut that burst wide. Give the next dough more time, in the first rise or the second. If the rest of the crumb is even, suspect the shaping instead."
         sources:
           - work: maurizio-leo-the-ultimate-guide-to-proofing
             page: "How do I fix underproofed bread?"
@@ -38,7 +38,7 @@ variants:
             quote: "No large gaping holes (though these can also be due to errors in shaping)"
       - id: fault-flat
         name: "Flat and spread"
-        plain: "Over-proofed, if the dough was sticky and slack before baking. Other causes are too much water, weak flour, poor shaping and too much oven steam."
+        plain: "Probably over-proofed, if the dough was sticky and slack before baking. Other causes are too much water, weak flour, poor shaping and too much oven steam."
         sources:
           - work: maurizio-leo-the-ultimate-guide-to-proofing
             page: "article"

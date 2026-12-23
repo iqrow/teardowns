@@ -37,8 +37,13 @@ variants:
             quote: "their angle is more across the loaf (I call this error the “barbershop cut” as it reminds me of a barber’s pole)"
       - id: score-light
         name: "Light cuts or docking"
-        plain: "For over-risen loaves and those with a high share of rye (the sources give no cut-off; the docked example is all rye): shallow cuts, or holes pressed with a fingertip. A deep cut makes a weak loaf flatten."
+        plain: "For a loaf weakened by over-rising or by a high share of rye: shallow cuts, or holes pressed with a fingertip. A deep cut makes a weak loaf flatten."
         sources:
+          - work: jeffrey-hamelman-bread-a-bakers-book-of
+            page: "ch. 1, p. 19"
+            url: https://catalogimages.wiley.com/images/db/pdf/9781119577515.excerpt.pdf
+            quote: "If a bread is weak, either from overrising or due to its nature (for example, breads with a high proportion of rye flour), light scoring is indicated"
+            flag: "no source gives a cut-off share of rye; the docked example is all rye"
           - work: jeffrey-hamelman-bread-a-bakers-book-of
             page: "ch. 1, p. 19"
             url: https://catalogimages.wiley.com/images/db/pdf/9781119577515.excerpt.pdf

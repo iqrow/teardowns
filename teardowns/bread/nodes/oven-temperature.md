@@ -26,11 +26,11 @@ variants:
             quote: "for 24 to 28 minutes, or until they're a very deep golden brown"
       - id: heat-covered
         name: "Covered, then uncovered"
-        plain: "One recipe for a large sourdough loaf in a lidded pot: preheat oven and pot at 260 °C for 45 minutes, load, and drop to 232 °C at once. Bake 20 minutes with the lid on, then 20 to 25 with it off. Heat the pot again for a second loaf if it has cooled."
+        plain: "One recipe for a large sourdough loaf in a lidded pot: preheat oven and pot at 260 °C for 45 minutes, load, and drop to 232 °C at once. Check first that the pot can stand that heat empty; not all can. Bake 20 minutes with the lid on, then 20 to 25 with it off. Heat the pot again for a second loaf if it has cooled."
         sources:
           - work: king-arthur-baking-pain-de-campagne-country
             page: "recipe"
-            quote: "Preheat the oven (and Dutch ovens) to 500°F for 45 minutes"
+            quote: "Preheat the oven (and Dutch ovens) to 500°F for 45 minutes (you'll want to ensure that they're tough enough to withstand preheating; not all are)."
           - work: king-arthur-baking-pain-de-campagne-country
             page: "recipe"
             quote: "Immediately reduce the oven temperature to 450°F and bake the covered loaves for 20 minutes. Remove the lids from the Dutch ovens and bake the loaves for 20 to 25 minutes uncovered, until they're a deep golden brown."
@@ -49,7 +49,7 @@ variants:
             quote: "tent with aluminum foil if it appears to be browning too quickly"
       - id: heat-falling
         name: "Hot start, then long and low"
-        plain: "One published schedule for a dense all-rye loaf: 15 minutes at 250 °C, then 2 to 2½ hours at 105 °C. Two loaves from another baker, one 71% rye and one all rye, bake at 205 °C."
+        plain: "One published schedule for a dense all-rye loaf: 15 minutes at 250 °C, then 2 to 2½ hours at 105 °C. Two other loaves by one of the same authors, one 71% rye and one all rye, bake at 205 °C."
         sources:
           - work: stanley-ginsberg-the-rye-baker-classic-breads
             page: "Excerpt"

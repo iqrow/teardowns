@@ -39,7 +39,7 @@ variants:
             quote: "bakers will work hard to make sure than when the rye dough is ready to bake, there is an oven waiting for it"
       - id: loads-chill
         name: "Second load in the fridge"
-        plain: "Keep the next shaped loaf in the fridge until the oven is free. The choice at home with one pot and two wheat loaves. In the recipe behind it both loaves have already chilled for 8 to 12 hours. With more than about 30% rye, stagger the mixes instead."
+        plain: "Keep the next shaped loaf in the fridge until the oven is free. The choice at home with one pot and two wheat loaves. In the recipe behind it both loaves have already chilled for 8 to 12 hours. A loaf with more than 30% rye may wait only minutes at room temperature, so have the oven free before it is ready."
         sources:
           - work: mike-avery-home-bakery-part-4
             page: "oven space and tolerance"

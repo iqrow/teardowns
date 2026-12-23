@@ -13,7 +13,7 @@ variants:
     items:
       - id: soaker-cold
         name: "Cold soaker"
-        plain: "Cool water, for seeds and softer grains such as oats, from half an hour to several hours. Hard whole grains do better in hot water. In a warm kitchen add a little of the recipe’s salt or chill it, or it picks up off flavours."
+        plain: "Cool water, for seeds and softer grains such as oats, from half an hour to several hours. A hot soaker is usually made of hard whole or cracked grains. In a warm kitchen add a little of the recipe’s salt or chill it, or it picks up off flavours."
         sources:
           - work: chainbaker-soakers-explained
             page: "article"
