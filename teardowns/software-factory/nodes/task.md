@@ -15,7 +15,7 @@ cues:
   - A trigger rule maps an event to the task
   - A run result links to the next task or handoff
 at: [-1.5, 1.05, 0.31]
-children: [run, run-chain]
+children: [run, run-chain, large-scale-change]
 links:
   - {to: coding-agent, rel: see also}
 variants:
@@ -151,6 +151,44 @@ variants:
           - work: anthropic-building-effective-agents
             page: Combining and customizing these patterns
             quote: "the key to success, as with any LLM features, is measuring performance and iterating on implementations."
+  - label: "How a run is steered"
+    items:
+      - id: steer-agent-loop
+        name: "Agent loop"
+        plain: "The model decides each next step. Choose it when nobody can list the steps in advance. You give up some predictability."
+        sources:
+          - work: anthropic-building-effective-agents
+            page: "What are agents?"
+            quote: "systems where LLMs dynamically direct their own processes and tool usage, maintaining control over how they accomplish tasks"
+          - work: anthropic-building-effective-agents
+            page: "When (and when not) to use agents"
+            quote: "workflows offer predictability and consistency for well-defined tasks, whereas agents are the better option when flexibility and model-driven decision-making are needed at scale"
+          - work: anthropic-building-effective-agents
+            page: "Agents"
+            quote: "Agents can be used for open-ended problems where it’s difficult or impossible to predict the required number of steps, and where you can’t hardcode a fixed path."
+      - id: steer-fixed-steps
+        name: "Fixed steps"
+        plain: "Code decides which step comes next and calls a model where one is needed. Choose it when the job is well defined. When the work needs flexibility, an agent loop is the better option."
+        sources:
+          - work: anthropic-building-effective-agents
+            page: "What are agents?"
+            quote: "Workflows are systems where LLMs and tools are orchestrated through predefined code paths."
+          - work: anthropic-building-effective-agents
+            page: "When (and when not) to use agents"
+            quote: "workflows offer predictability and consistency for well-defined tasks, whereas agents are the better option when flexibility and model-driven decision-making are needed at scale"
+      - id: steer-blueprint
+        name: "Blueprint"
+        plain: "Fixed steps with agent loops inside them. At Stripe an agent writes the change and fixes failures, while plain code always lints and pushes. Choose it when some steps must happen every time. Check now and then whether you still need each one. Cursor moved such steps out of its harness as models improved."
+        sources:
+          - work: stripe-minions-part-2
+            page: "Blueprints"
+            quote: "a given node can run either deterministic code or an agent loop focused on a task"
+          - work: stripe-minions-part-2
+            page: "Blueprints"
+            quote: "blueprints are a way to guarantee certain subtasks are completed deterministically within the agentic run"
+          - work: cursor-cloud-agent-lessons
+            page: "Knowing how to get out of the way"
+            quote: "As models got smarter, we started moving logic out of the harness and into tools the agent controls."
 sources:
   - work: anthropic-building-effective-agents
     page: What are agents?

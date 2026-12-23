@@ -17,6 +17,7 @@ trouble: Echo, hiss, clipping, music over words, or a level much quieter than
   the next video in the feed.
 children:
   - microphone
+  - narration
   - mic-distance
   - loudness
   - music-bed

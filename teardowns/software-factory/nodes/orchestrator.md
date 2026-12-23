@@ -11,7 +11,7 @@ cues:
   - Trigger rules and concurrency settings
 range: Hosted CI, workflow engine, agent platform, queue-backed service, a small custom controller, or a coordinator agent that directs subagents and writes no code.
 trouble: Events disappear, runs start twice, state goes stale, or a completion event starts an uncontrolled chain.
-children: [trigger, run-state, concurrency-limit, work-claim, throttle, try-cap, budget-cap, parallel-runs]
+children: [trigger, run-state, run-recovery, concurrency-limit, work-claim, throttle, try-cap, budget-cap, parallel-runs]
 at: [0, 1.8, -0.55]
 links:
   - {to: runner, rel: controls}

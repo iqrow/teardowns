@@ -15,16 +15,20 @@ variants:
     items:
       - id: instant
         name: Instant
-        plain: Refresh after a single choice.
+        plain: Refresh after a single choice. Choose it when people change one filter at a time. Wrong when each refresh is slow.
         sources:
           - work: ibm-carbon-filtering
             quote: This method returns results after each individual selection is made
+          - work: ibm-carbon-filtering
+            quote: This is a good solution for when the user is only selecting from one category or the user is expected to only make one filter selection.
       - id: batch
         name: Batch
-        plain: Collect several changes before a slow query.
+        plain: Collect several changes before a slow query. Choose it when people set several filters together, or when the data comes back slowly.
         sources:
           - work: ibm-carbon-filtering
             quote: Use a batch filter when all filters are applied together
+          - work: ibm-carbon-filtering
+            quote: The batch filter works best when the user is making several filtering selections across different categories … Batch filtering is also a good solution for slow data-return speeds.
 sources:
   - work: ibm-carbon-filtering
     quote: Batch filtering is also a good solution for slow data-return speeds

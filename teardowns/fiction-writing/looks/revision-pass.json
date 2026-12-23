@@ -1,20 +1,50 @@
 {
   "look": {
     "parts": [
-      {"shape":"box","size":[0.95,1.216,0.014],"pos":[0,0,-0.009],"color":"#d8d0bf","material":"matte"},
+      {
+        "shape": "box",
+        "size": [
+          0.95,
+          1.216,
+          0.014
+        ],
+        "pos": [
+          0,
+          0,
+          -0.009
+        ],
+        "color": "#d8d0bf",
+        "material": "matte"
+      },
       {
         "shape": "plane",
-        "size": [0.95,1.216],
-        "pos": [0,0,0],
-        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 512\"><rect width=\"400\" height=\"512\" fill=\"#ffffff\"/><text x=\"200\" y=\"34\" font-family=\"Liberation Serif, Georgia, serif\" font-size=\"17\" fill=\"#c0392b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\">2nd draft = 1st draft − 10%</text><rect x=\"28\" y=\"66\" width=\"330\" height=\"6\" rx=\"1.5\" fill=\"#a9a3a9\"/><rect x=\"28\" y=\"82\" width=\"320\" height=\"6\" rx=\"1.5\" fill=\"#a9a3a9\"/><rect x=\"28\" y=\"98\" width=\"334\" height=\"6\" rx=\"1.5\" fill=\"#a9a3a9\"/><rect x=\"28\" y=\"114\" width=\"300\" height=\"6\" rx=\"1.5\" fill=\"#a9a3a9\"/><rect x=\"28\" y=\"130\" width=\"326\" height=\"6\" rx=\"1.5\" fill=\"#a9a3a9\"/><rect x=\"28\" y=\"146\" width=\"0\" height=\"6\" rx=\"1.5\" fill=\"#a9a3a9\"/><rect x=\"28\" y=\"162\" width=\"332\" height=\"6\" rx=\"1.5\" fill=\"#a9a3a9\"/><rect x=\"28\" y=\"178\" width=\"318\" height=\"6\" rx=\"1.5\" fill=\"#a9a3a9\"/><rect x=\"28\" y=\"194\" width=\"330\" height=\"6\" rx=\"1.5\" fill=\"#a9a3a9\"/><rect x=\"28\" y=\"210\" width=\"260\" height=\"6\" rx=\"1.5\" fill=\"#a9a3a9\"/><rect x=\"28\" y=\"226\" width=\"0\" height=\"6\" rx=\"1.5\" fill=\"#a9a3a9\"/><rect x=\"28\" y=\"242\" width=\"324\" height=\"6\" rx=\"1.5\" fill=\"#a9a3a9\"/><rect x=\"28\" y=\"258\" width=\"334\" height=\"6\" rx=\"1.5\" fill=\"#a9a3a9\"/><rect x=\"28\" y=\"274\" width=\"316\" height=\"6\" rx=\"1.5\" fill=\"#a9a3a9\"/><rect x=\"28\" y=\"290\" width=\"330\" height=\"6\" rx=\"1.5\" fill=\"#a9a3a9\"/><rect x=\"28\" y=\"306\" width=\"300\" height=\"6\" rx=\"1.5\" fill=\"#a9a3a9\"/><rect x=\"28\" y=\"322\" width=\"0\" height=\"6\" rx=\"1.5\" fill=\"#a9a3a9\"/><rect x=\"28\" y=\"338\" width=\"330\" height=\"6\" rx=\"1.5\" fill=\"#a9a3a9\"/><rect x=\"28\" y=\"354\" width=\"322\" height=\"6\" rx=\"1.5\" fill=\"#a9a3a9\"/><rect x=\"28\" y=\"370\" width=\"334\" height=\"6\" rx=\"1.5\" fill=\"#a9a3a9\"/><rect x=\"28\" y=\"386\" width=\"210\" height=\"6\" rx=\"1.5\" fill=\"#a9a3a9\"/><rect x=\"28\" y=\"402\" width=\"0\" height=\"6\" rx=\"1.5\" fill=\"#a9a3a9\"/><rect x=\"28\" y=\"418\" width=\"328\" height=\"6\" rx=\"1.5\" fill=\"#a9a3a9\"/><rect x=\"28\" y=\"434\" width=\"320\" height=\"6\" rx=\"1.5\" fill=\"#a9a3a9\"/><rect x=\"28\" y=\"450\" width=\"330\" height=\"6\" rx=\"1.5\" fill=\"#a9a3a9\"/><rect x=\"28\" y=\"466\" width=\"312\" height=\"6\" rx=\"1.5\" fill=\"#a9a3a9\"/><line x1=\"28\" y1=\"85\" x2=\"300\" y2=\"85\" stroke=\"#c0392b\" stroke-width=\"3\"/><line x1=\"28\" y1=\"101\" x2=\"200\" y2=\"101\" stroke=\"#c0392b\" stroke-width=\"3\"/><line x1=\"120\" y1=\"149\" x2=\"330\" y2=\"149\" stroke=\"#c0392b\" stroke-width=\"3\"/><line x1=\"28\" y1=\"165\" x2=\"250\" y2=\"165\" stroke=\"#c0392b\" stroke-width=\"3\"/><line x1=\"28\" y1=\"277\" x2=\"330\" y2=\"277\" stroke=\"#c0392b\" stroke-width=\"3\"/><line x1=\"28\" y1=\"293\" x2=\"334\" y2=\"293\" stroke=\"#c0392b\" stroke-width=\"3\"/><text x=\"214\" y=\"136\" font-family=\"Liberation Serif, Georgia, serif\" font-size=\"16\" fill=\"#c0392b\" font-style=\"italic\">she ran</text><path d=\"M210 140 l6 10 l6 -10\" fill=\"none\" stroke=\"#c0392b\" stroke-width=\"2\"/><circle cx=\"352\" cy=\"440\" r=\"34\" fill=\"none\" stroke=\"#c0392b\" stroke-width=\"3\"/><text x=\"352\" y=\"448\" font-family=\"Liberation Serif, Georgia, serif\" font-size=\"18\" fill=\"#c0392b\" font-weight=\"700\" text-anchor=\"middle\">−10%</text></svg>"
+        "size": [
+          0.95,
+          1.216
+        ],
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 512\"><rect width=\"400\" height=\"512\" fill=\"#ffffff\"/><text x=\"200\" y=\"34\" font-family=\"Liberation Serif, Georgia, serif\" font-size=\"17\" fill=\"#c0392b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\">2nd draft = 1st draft − 10%</text><rect x=\"28\" y=\"66\" width=\"330\" height=\"6\" rx=\"1.5\" fill=\"#a9a3a9\"/><rect x=\"28\" y=\"82\" width=\"320\" height=\"6\" rx=\"1.5\" fill=\"#a9a3a9\"/><rect x=\"28\" y=\"98\" width=\"334\" height=\"6\" rx=\"1.5\" fill=\"#a9a3a9\"/><rect x=\"28\" y=\"114\" width=\"300\" height=\"6\" rx=\"1.5\" fill=\"#a9a3a9\"/><rect x=\"28\" y=\"130\" width=\"326\" height=\"6\" rx=\"1.5\" fill=\"#a9a3a9\"/><rect x=\"28\" y=\"146\" width=\"0\" height=\"6\" rx=\"1.5\" fill=\"#a9a3a9\"/><rect x=\"28\" y=\"162\" width=\"332\" height=\"6\" rx=\"1.5\" fill=\"#a9a3a9\"/><rect x=\"28\" y=\"178\" width=\"318\" height=\"6\" rx=\"1.5\" fill=\"#a9a3a9\"/><rect x=\"28\" y=\"194\" width=\"330\" height=\"6\" rx=\"1.5\" fill=\"#a9a3a9\"/><rect x=\"28\" y=\"210\" width=\"260\" height=\"6\" rx=\"1.5\" fill=\"#a9a3a9\"/><rect x=\"28\" y=\"226\" width=\"0\" height=\"6\" rx=\"1.5\" fill=\"#a9a3a9\"/><rect x=\"28\" y=\"242\" width=\"324\" height=\"6\" rx=\"1.5\" fill=\"#a9a3a9\"/><rect x=\"28\" y=\"258\" width=\"334\" height=\"6\" rx=\"1.5\" fill=\"#a9a3a9\"/><rect x=\"28\" y=\"274\" width=\"316\" height=\"6\" rx=\"1.5\" fill=\"#a9a3a9\"/><rect x=\"28\" y=\"290\" width=\"330\" height=\"6\" rx=\"1.5\" fill=\"#a9a3a9\"/><rect x=\"28\" y=\"306\" width=\"300\" height=\"6\" rx=\"1.5\" fill=\"#a9a3a9\"/><rect x=\"28\" y=\"322\" width=\"0\" height=\"6\" rx=\"1.5\" fill=\"#a9a3a9\"/><rect x=\"28\" y=\"338\" width=\"330\" height=\"6\" rx=\"1.5\" fill=\"#a9a3a9\"/><rect x=\"28\" y=\"354\" width=\"322\" height=\"6\" rx=\"1.5\" fill=\"#a9a3a9\"/><rect x=\"28\" y=\"370\" width=\"334\" height=\"6\" rx=\"1.5\" fill=\"#a9a3a9\"/><rect x=\"28\" y=\"386\" width=\"210\" height=\"6\" rx=\"1.5\" fill=\"#a9a3a9\"/><rect x=\"28\" y=\"402\" width=\"0\" height=\"6\" rx=\"1.5\" fill=\"#a9a3a9\"/><rect x=\"28\" y=\"418\" width=\"328\" height=\"6\" rx=\"1.5\" fill=\"#a9a3a9\"/><rect x=\"28\" y=\"434\" width=\"320\" height=\"6\" rx=\"1.5\" fill=\"#a9a3a9\"/><rect x=\"28\" y=\"450\" width=\"330\" height=\"6\" rx=\"1.5\" fill=\"#a9a3a9\"/><rect x=\"28\" y=\"466\" width=\"312\" height=\"6\" rx=\"1.5\" fill=\"#a9a3a9\"/><line x1=\"28\" y1=\"85\" x2=\"300\" y2=\"85\" stroke=\"#c0392b\" stroke-width=\"3\"/><line x1=\"28\" y1=\"101\" x2=\"200\" y2=\"101\" stroke=\"#c0392b\" stroke-width=\"3\"/><line x1=\"120\" y1=\"149\" x2=\"330\" y2=\"149\" stroke=\"#c0392b\" stroke-width=\"3\"/><line x1=\"28\" y1=\"165\" x2=\"250\" y2=\"165\" stroke=\"#c0392b\" stroke-width=\"3\"/><line x1=\"28\" y1=\"277\" x2=\"330\" y2=\"277\" stroke=\"#c0392b\" stroke-width=\"3\"/><line x1=\"28\" y1=\"293\" x2=\"334\" y2=\"293\" stroke=\"#c0392b\" stroke-width=\"3\"/><text x=\"214\" y=\"136\" font-family=\"Liberation Serif, Georgia, serif\" font-size=\"16\" fill=\"#c0392b\" font-style=\"italic\">she ran</text><path d=\"M210 140 l6 10 l6 -10\" fill=\"none\" stroke=\"#c0392b\" stroke-width=\"2\"/><circle cx=\"352\" cy=\"440\" r=\"34\" fill=\"none\" stroke=\"#c0392b\" stroke-width=\"3\"/><text x=\"352\" y=\"448\" font-family=\"Liberation Serif, Georgia, serif\" font-size=\"18\" fill=\"#c0392b\" font-weight=\"700\" text-anchor=\"middle\">−10%</text></svg>",
+        "slot": "page"
       },
       {
         "shape": "cylinder",
         "radiusTop": 0.03,
         "radiusBottom": 0.03,
         "height": 0.4385,
-        "pos": [0.2901,-0.0538,0.07],
-        "rot": [0,0,-34.63],
+        "pos": [
+          0.2901,
+          -0.0538,
+          0.07
+        ],
+        "rot": [
+          0,
+          0,
+          -34.63
+        ],
         "color": "#c0392b",
         "material": "gloss"
       },
@@ -23,8 +53,16 @@
         "radiusTop": 0.034,
         "radiusBottom": 0.034,
         "height": 0.1599,
-        "pos": [0.4546,0.1842,0.07],
-        "rot": [0,0,-34.63],
+        "pos": [
+          0.4546,
+          0.1842,
+          0.07
+        ],
+        "rot": [
+          0,
+          0,
+          -34.63
+        ],
         "color": "#7b1e17",
         "material": "gloss"
       },
@@ -32,11 +70,46 @@
         "shape": "cone",
         "radius": 0.03,
         "height": 0.08,
-        "pos": [0.1427,-0.2671,0.07],
-        "rot": [0,0,145.36],
+        "pos": [
+          0.1427,
+          -0.2671,
+          0.07
+        ],
+        "rot": [
+          0,
+          0,
+          145.36
+        ],
         "color": "#e8d9b8",
         "material": "matte"
       }
     ]
+  },
+  "items": {
+    "repair-trim": {
+      "svg": {
+        "page": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 512\"><rect width=\"400\" height=\"512\" fill=\"#ffffff\"/><text x=\"200\" y=\"34\" font-family=\"Liberation Serif, Georgia, serif\" font-size=\"17\" fill=\"#c0392b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\">trim the loose words</text><rect x=\"28\" y=\"66\" width=\"330\" height=\"6\" rx=\"1.5\" fill=\"#a9a3a9\"/><rect x=\"28\" y=\"82\" width=\"320\" height=\"6\" rx=\"1.5\" fill=\"#a9a3a9\"/><rect x=\"28\" y=\"98\" width=\"334\" height=\"6\" rx=\"1.5\" fill=\"#a9a3a9\"/><rect x=\"28\" y=\"114\" width=\"300\" height=\"6\" rx=\"1.5\" fill=\"#a9a3a9\"/><rect x=\"28\" y=\"130\" width=\"326\" height=\"6\" rx=\"1.5\" fill=\"#a9a3a9\"/><rect x=\"28\" y=\"146\" width=\"0\" height=\"6\" rx=\"1.5\" fill=\"#a9a3a9\"/><rect x=\"28\" y=\"162\" width=\"332\" height=\"6\" rx=\"1.5\" fill=\"#a9a3a9\"/><rect x=\"28\" y=\"178\" width=\"318\" height=\"6\" rx=\"1.5\" fill=\"#a9a3a9\"/><rect x=\"28\" y=\"194\" width=\"330\" height=\"6\" rx=\"1.5\" fill=\"#a9a3a9\"/><rect x=\"28\" y=\"210\" width=\"260\" height=\"6\" rx=\"1.5\" fill=\"#a9a3a9\"/><rect x=\"28\" y=\"226\" width=\"0\" height=\"6\" rx=\"1.5\" fill=\"#a9a3a9\"/><rect x=\"28\" y=\"242\" width=\"324\" height=\"6\" rx=\"1.5\" fill=\"#a9a3a9\"/><rect x=\"28\" y=\"258\" width=\"334\" height=\"6\" rx=\"1.5\" fill=\"#a9a3a9\"/><rect x=\"28\" y=\"274\" width=\"316\" height=\"6\" rx=\"1.5\" fill=\"#a9a3a9\"/><rect x=\"28\" y=\"290\" width=\"330\" height=\"6\" rx=\"1.5\" fill=\"#a9a3a9\"/><rect x=\"28\" y=\"306\" width=\"300\" height=\"6\" rx=\"1.5\" fill=\"#a9a3a9\"/><rect x=\"28\" y=\"322\" width=\"0\" height=\"6\" rx=\"1.5\" fill=\"#a9a3a9\"/><rect x=\"28\" y=\"338\" width=\"330\" height=\"6\" rx=\"1.5\" fill=\"#a9a3a9\"/><rect x=\"28\" y=\"354\" width=\"322\" height=\"6\" rx=\"1.5\" fill=\"#a9a3a9\"/><rect x=\"28\" y=\"370\" width=\"334\" height=\"6\" rx=\"1.5\" fill=\"#a9a3a9\"/><rect x=\"28\" y=\"386\" width=\"210\" height=\"6\" rx=\"1.5\" fill=\"#a9a3a9\"/><rect x=\"28\" y=\"402\" width=\"0\" height=\"6\" rx=\"1.5\" fill=\"#a9a3a9\"/><rect x=\"28\" y=\"418\" width=\"328\" height=\"6\" rx=\"1.5\" fill=\"#a9a3a9\"/><rect x=\"28\" y=\"434\" width=\"320\" height=\"6\" rx=\"1.5\" fill=\"#a9a3a9\"/><rect x=\"28\" y=\"450\" width=\"330\" height=\"6\" rx=\"1.5\" fill=\"#a9a3a9\"/><rect x=\"28\" y=\"466\" width=\"312\" height=\"6\" rx=\"1.5\" fill=\"#a9a3a9\"/><line x1=\"28\" y1=\"85\" x2=\"300\" y2=\"85\" stroke=\"#c0392b\" stroke-width=\"3\"/><line x1=\"28\" y1=\"101\" x2=\"200\" y2=\"101\" stroke=\"#c0392b\" stroke-width=\"3\"/><line x1=\"120\" y1=\"149\" x2=\"330\" y2=\"149\" stroke=\"#c0392b\" stroke-width=\"3\"/><line x1=\"28\" y1=\"165\" x2=\"250\" y2=\"165\" stroke=\"#c0392b\" stroke-width=\"3\"/><line x1=\"28\" y1=\"277\" x2=\"330\" y2=\"277\" stroke=\"#c0392b\" stroke-width=\"3\"/><line x1=\"28\" y1=\"293\" x2=\"334\" y2=\"293\" stroke=\"#c0392b\" stroke-width=\"3\"/><text x=\"214\" y=\"136\" font-family=\"Liberation Serif, Georgia, serif\" font-size=\"16\" fill=\"#c0392b\" font-style=\"italic\">she ran</text><path d=\"M210 140 l6 10 l6 -10\" fill=\"none\" stroke=\"#c0392b\" stroke-width=\"2\"/><circle cx=\"352\" cy=\"440\" r=\"34\" fill=\"none\" stroke=\"#c0392b\" stroke-width=\"3\"/><text x=\"352\" y=\"448\" font-family=\"Liberation Serif, Georgia, serif\" font-size=\"18\" fill=\"#c0392b\" font-weight=\"700\" text-anchor=\"middle\">−15%</text></svg>"
+      }
+    },
+    "repair-cut": {
+      "svg": {
+        "page": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 512\"><rect x=\"0\" y=\"0\" width=\"400\" height=\"512\" fill=\"#ffffff\"/><text x=\"200\" y=\"34\" font-family=\"Liberation Serif, Georgia, serif\" font-size=\"19\" fill=\"#c0392b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\">take it out: does the rest stand?</text><text x=\"28\" y=\"76\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"14\" fill=\"#5b5560\" font-weight=\"700\" letter-spacing=\"1\">SCENE 13</text><rect x=\"28\" y=\"88\" width=\"300\" height=\"6\" fill=\"#a9a3a9\" rx=\"1.5\"/><rect x=\"28\" y=\"102\" width=\"291\" height=\"6\" fill=\"#a9a3a9\" rx=\"1.5\"/><rect x=\"28\" y=\"116\" width=\"291\" height=\"6\" fill=\"#a9a3a9\" rx=\"1.5\"/><rect x=\"28\" y=\"130\" width=\"165\" height=\"6\" fill=\"#a9a3a9\" rx=\"1.5\"/><text x=\"28\" y=\"180\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"14\" fill=\"#5b5560\" font-weight=\"700\" letter-spacing=\"1\">SCENE 14</text><rect x=\"28\" y=\"192\" width=\"300\" height=\"6\" fill=\"#a9a3a9\" rx=\"1.5\"/><rect x=\"28\" y=\"206\" width=\"291\" height=\"6\" fill=\"#a9a3a9\" rx=\"1.5\"/><rect x=\"28\" y=\"220\" width=\"291\" height=\"6\" fill=\"#a9a3a9\" rx=\"1.5\"/><rect x=\"28\" y=\"234\" width=\"165\" height=\"6\" fill=\"#a9a3a9\" rx=\"1.5\"/><text x=\"28\" y=\"284\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"14\" fill=\"#5b5560\" font-weight=\"700\" letter-spacing=\"1\">SCENE 15</text><rect x=\"28\" y=\"296\" width=\"300\" height=\"6\" fill=\"#a9a3a9\" rx=\"1.5\"/><rect x=\"28\" y=\"310\" width=\"291\" height=\"6\" fill=\"#a9a3a9\" rx=\"1.5\"/><rect x=\"28\" y=\"324\" width=\"291\" height=\"6\" fill=\"#a9a3a9\" rx=\"1.5\"/><rect x=\"28\" y=\"338\" width=\"165\" height=\"6\" fill=\"#a9a3a9\" rx=\"1.5\"/><text x=\"28\" y=\"388\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"14\" fill=\"#5b5560\" font-weight=\"700\" letter-spacing=\"1\">SCENE 16</text><rect x=\"28\" y=\"400\" width=\"300\" height=\"6\" fill=\"#a9a3a9\" rx=\"1.5\"/><rect x=\"28\" y=\"414\" width=\"291\" height=\"6\" fill=\"#a9a3a9\" rx=\"1.5\"/><rect x=\"28\" y=\"428\" width=\"291\" height=\"6\" fill=\"#a9a3a9\" rx=\"1.5\"/><rect x=\"28\" y=\"442\" width=\"165\" height=\"6\" fill=\"#a9a3a9\" rx=\"1.5\"/><line x1=\"24\" y1=\"186\" x2=\"332\" y2=\"242\" stroke=\"#c0392b\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"332\" y1=\"186\" x2=\"24\" y2=\"242\" stroke=\"#c0392b\" stroke-width=\"4\" stroke-linecap=\"round\"/></svg>"
+      }
+    },
+    "repair-join": {
+      "svg": {
+        "page": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 512\"><rect x=\"0\" y=\"0\" width=\"400\" height=\"512\" fill=\"#ffffff\"/><text x=\"200\" y=\"34\" font-family=\"Liberation Serif, Georgia, serif\" font-size=\"19\" fill=\"#c0392b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\">same job twice: make them one</text><text x=\"28\" y=\"76\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"14\" fill=\"#5b5560\" font-weight=\"700\" letter-spacing=\"1\">SCENE 13</text><rect x=\"28\" y=\"88\" width=\"300\" height=\"6\" fill=\"#a9a3a9\" rx=\"1.5\"/><rect x=\"28\" y=\"102\" width=\"291\" height=\"6\" fill=\"#a9a3a9\" rx=\"1.5\"/><rect x=\"28\" y=\"116\" width=\"291\" height=\"6\" fill=\"#a9a3a9\" rx=\"1.5\"/><rect x=\"28\" y=\"130\" width=\"165\" height=\"6\" fill=\"#a9a3a9\" rx=\"1.5\"/><text x=\"28\" y=\"180\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"14\" fill=\"#5b5560\" font-weight=\"700\" letter-spacing=\"1\">SCENE 14</text><rect x=\"28\" y=\"192\" width=\"300\" height=\"6\" fill=\"#a9a3a9\" rx=\"1.5\"/><rect x=\"28\" y=\"206\" width=\"291\" height=\"6\" fill=\"#a9a3a9\" rx=\"1.5\"/><rect x=\"28\" y=\"220\" width=\"291\" height=\"6\" fill=\"#a9a3a9\" rx=\"1.5\"/><rect x=\"28\" y=\"234\" width=\"165\" height=\"6\" fill=\"#a9a3a9\" rx=\"1.5\"/><text x=\"28\" y=\"284\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"14\" fill=\"#5b5560\" font-weight=\"700\" letter-spacing=\"1\">SCENE 15</text><rect x=\"28\" y=\"296\" width=\"300\" height=\"6\" fill=\"#a9a3a9\" rx=\"1.5\"/><rect x=\"28\" y=\"310\" width=\"291\" height=\"6\" fill=\"#a9a3a9\" rx=\"1.5\"/><rect x=\"28\" y=\"324\" width=\"291\" height=\"6\" fill=\"#a9a3a9\" rx=\"1.5\"/><rect x=\"28\" y=\"338\" width=\"165\" height=\"6\" fill=\"#a9a3a9\" rx=\"1.5\"/><text x=\"28\" y=\"388\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"14\" fill=\"#5b5560\" font-weight=\"700\" letter-spacing=\"1\">SCENE 16</text><rect x=\"28\" y=\"400\" width=\"300\" height=\"6\" fill=\"#a9a3a9\" rx=\"1.5\"/><rect x=\"28\" y=\"414\" width=\"291\" height=\"6\" fill=\"#a9a3a9\" rx=\"1.5\"/><rect x=\"28\" y=\"428\" width=\"291\" height=\"6\" fill=\"#a9a3a9\" rx=\"1.5\"/><rect x=\"28\" y=\"442\" width=\"165\" height=\"6\" fill=\"#a9a3a9\" rx=\"1.5\"/><path d=\"M340 174 H362 V346 H340\" fill=\"none\" stroke=\"#c0392b\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"28\" y=\"264\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"30\" fill=\"#c0392b\" font-weight=\"700\">+</text></svg>"
+      }
+    },
+    "repair-move": {
+      "svg": {
+        "page": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 512\"><rect x=\"0\" y=\"0\" width=\"400\" height=\"512\" fill=\"#ffffff\"/><text x=\"200\" y=\"34\" font-family=\"Liberation Serif, Georgia, serif\" font-size=\"19\" fill=\"#c0392b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\">good scene, wrong place</text><text x=\"28\" y=\"76\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"14\" fill=\"#5b5560\" font-weight=\"700\" letter-spacing=\"1\">SCENE 13</text><rect x=\"28\" y=\"88\" width=\"300\" height=\"6\" fill=\"#a9a3a9\" rx=\"1.5\"/><rect x=\"28\" y=\"102\" width=\"291\" height=\"6\" fill=\"#a9a3a9\" rx=\"1.5\"/><rect x=\"28\" y=\"116\" width=\"291\" height=\"6\" fill=\"#a9a3a9\" rx=\"1.5\"/><rect x=\"28\" y=\"130\" width=\"165\" height=\"6\" fill=\"#a9a3a9\" rx=\"1.5\"/><text x=\"28\" y=\"180\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"14\" fill=\"#5b5560\" font-weight=\"700\" letter-spacing=\"1\">SCENE 14</text><rect x=\"28\" y=\"192\" width=\"300\" height=\"6\" fill=\"#a9a3a9\" rx=\"1.5\"/><rect x=\"28\" y=\"206\" width=\"291\" height=\"6\" fill=\"#a9a3a9\" rx=\"1.5\"/><rect x=\"28\" y=\"220\" width=\"291\" height=\"6\" fill=\"#a9a3a9\" rx=\"1.5\"/><rect x=\"28\" y=\"234\" width=\"165\" height=\"6\" fill=\"#a9a3a9\" rx=\"1.5\"/><text x=\"28\" y=\"284\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"14\" fill=\"#5b5560\" font-weight=\"700\" letter-spacing=\"1\">SCENE 15</text><rect x=\"28\" y=\"296\" width=\"300\" height=\"6\" fill=\"#a9a3a9\" rx=\"1.5\"/><rect x=\"28\" y=\"310\" width=\"291\" height=\"6\" fill=\"#a9a3a9\" rx=\"1.5\"/><rect x=\"28\" y=\"324\" width=\"291\" height=\"6\" fill=\"#a9a3a9\" rx=\"1.5\"/><rect x=\"28\" y=\"338\" width=\"165\" height=\"6\" fill=\"#a9a3a9\" rx=\"1.5\"/><text x=\"28\" y=\"388\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"14\" fill=\"#5b5560\" font-weight=\"700\" letter-spacing=\"1\">SCENE 16</text><rect x=\"28\" y=\"400\" width=\"300\" height=\"6\" fill=\"#a9a3a9\" rx=\"1.5\"/><rect x=\"28\" y=\"414\" width=\"291\" height=\"6\" fill=\"#a9a3a9\" rx=\"1.5\"/><rect x=\"28\" y=\"428\" width=\"291\" height=\"6\" fill=\"#a9a3a9\" rx=\"1.5\"/><rect x=\"28\" y=\"442\" width=\"165\" height=\"6\" fill=\"#a9a3a9\" rx=\"1.5\"/><rect x=\"18\" y=\"268\" width=\"322\" height=\"88\" rx=\"14\" fill=\"none\" stroke=\"#c0392b\" stroke-width=\"4\"/><path d=\"M340 310 C388 270 388 166 346 158\" fill=\"none\" stroke=\"#c0392b\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M340 157 L352.3 163.7 L352.3 150.3 Z\" fill=\"#c0392b\"/></svg>"
+      }
+    },
+    "repair-replace": {
+      "svg": {
+        "page": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 512\"><rect x=\"0\" y=\"0\" width=\"400\" height=\"512\" fill=\"#ffffff\"/><text x=\"200\" y=\"34\" font-family=\"Liberation Serif, Georgia, serif\" font-size=\"19\" fill=\"#c0392b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\">write it again</text><text x=\"28\" y=\"72\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"14\" fill=\"#5b5560\" font-weight=\"700\" letter-spacing=\"1\">SCENE 14</text><rect x=\"28\" y=\"84\" width=\"300\" height=\"6\" fill=\"#a9a3a9\" rx=\"1.5\"/><rect x=\"28\" y=\"98\" width=\"291\" height=\"6\" fill=\"#a9a3a9\" rx=\"1.5\"/><rect x=\"28\" y=\"112\" width=\"165\" height=\"6\" fill=\"#a9a3a9\" rx=\"1.5\"/><text x=\"28\" y=\"156\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"14\" fill=\"#5b5560\" font-weight=\"700\" letter-spacing=\"1\">SCENE 15</text><rect x=\"28\" y=\"168\" width=\"300\" height=\"6\" fill=\"#a9a3a9\" rx=\"1.5\"/><rect x=\"28\" y=\"182\" width=\"291\" height=\"6\" fill=\"#a9a3a9\" rx=\"1.5\"/><rect x=\"28\" y=\"196\" width=\"165\" height=\"6\" fill=\"#a9a3a9\" rx=\"1.5\"/><line x1=\"24\" y1=\"76\" x2=\"332\" y2=\"120\" stroke=\"#c0392b\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"332\" y1=\"76\" x2=\"24\" y2=\"120\" stroke=\"#c0392b\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"24\" y1=\"160\" x2=\"332\" y2=\"204\" stroke=\"#c0392b\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"332\" y1=\"160\" x2=\"24\" y2=\"204\" stroke=\"#c0392b\" stroke-width=\"4\" stroke-linecap=\"round\"/><rect x=\"18\" y=\"230\" width=\"322\" height=\"172\" rx=\"6\" fill=\"#eef4fc\"/><text x=\"28\" y=\"252\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"14\" fill=\"#2f6db0\" font-weight=\"700\" letter-spacing=\"1\">NEW SCENE 14</text><rect x=\"28\" y=\"264\" width=\"300\" height=\"6\" fill=\"#7fa3d6\" rx=\"1.5\"/><rect x=\"28\" y=\"278\" width=\"291\" height=\"6\" fill=\"#7fa3d6\" rx=\"1.5\"/><rect x=\"28\" y=\"292\" width=\"165\" height=\"6\" fill=\"#7fa3d6\" rx=\"1.5\"/><text x=\"28\" y=\"336\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"14\" fill=\"#2f6db0\" font-weight=\"700\" letter-spacing=\"1\">NEW SCENE 15</text><rect x=\"28\" y=\"348\" width=\"300\" height=\"6\" fill=\"#7fa3d6\" rx=\"1.5\"/><rect x=\"28\" y=\"362\" width=\"291\" height=\"6\" fill=\"#7fa3d6\" rx=\"1.5\"/><rect x=\"28\" y=\"376\" width=\"165\" height=\"6\" fill=\"#7fa3d6\" rx=\"1.5\"/><text x=\"28\" y=\"432\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"14\" fill=\"#5b5560\" font-weight=\"700\" letter-spacing=\"1\">SCENE 16</text><rect x=\"28\" y=\"444\" width=\"300\" height=\"6\" fill=\"#a9a3a9\" rx=\"1.5\"/><rect x=\"28\" y=\"458\" width=\"291\" height=\"6\" fill=\"#a9a3a9\" rx=\"1.5\"/><rect x=\"28\" y=\"472\" width=\"165\" height=\"6\" fill=\"#a9a3a9\" rx=\"1.5\"/></svg>"
+      }
+    }
   }
 }

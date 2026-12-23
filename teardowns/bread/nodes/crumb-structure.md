@@ -12,19 +12,28 @@ variants:
     items:
       - id: under-proofed
         name: Under-proofed
-        plain: Tight dough with little rise and a very elastic feel.
+        plain: "A few large holes with tight, dense crumb between them. Before baking, the dough was tight and sprang straight back."
         sources:
           - {work: maurizio-leo-how-to-use-the-dough-poke-test, page: article, quote: "Underproofed Tight in basket Little rise and dense; very elastic Springs back quickly"}
+          - work: maurizio-leo-the-ultimate-guide-to-proofing
+            page: "What does underproofed bread look like?"
+            quote: "Several scattered large holes with other areas tight and dense"
       - id: well-proofed
         name: Well proofed
-        plain: Relaxed, soft dough that is airy, light, elastic and cohesive.
+        plain: "Even holes across the slice and a clean cut on top. Before baking, the dough was soft, airy and sprang back slowly."
         sources:
           - {work: maurizio-leo-how-to-use-the-dough-poke-test, page: article, quote: "Properly Proofed Relaxed and soft Airy and light, yet still elastic and cohesive Springs back very slowly"}
+          - work: maurizio-leo-the-ultimate-guide-to-proofing
+            page: "What does properly proofed bread look like?"
+            quote: "A controlled rise in the oven with a clean score (cut) Even holes across the cross-section of a loaf"
       - id: over-proofed
         name: Over-proofed
-        plain: Excessively soft, over-relaxed dough with weak structure, potentially large bubbles; it does not spring back.
+        plain: "A flat loaf that spread. Before baking, the dough was very soft and weak and, by this guide’s test, a dent stayed. A flat loaf from lively dough has another cause (see Bread faults)."
         sources:
           - {work: maurizio-leo-how-to-use-the-dough-poke-test, page: article, quote: "Overproofed Excessively soft and over-relaxed Excessively risen; potentially large bubbles with thin membranes; weak dough structure Never springs back"}
+          - work: maurizio-leo-the-ultimate-guide-to-proofing
+            page: "article"
+            quote: "if you find a dough that’s sticky, slack, and spreads excessively when baking, it has likely overproofed"
 sources:
   - work: maurizio-leo-the-perfect-loaf-the-craft-and
     page: "Introduction"

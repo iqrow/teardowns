@@ -11,6 +11,6 @@ loop:
 at: [0.0, -0.34, 0.08]
 sources:
   - work: dill-what-is-game-ai
-    page: "p. 4, Simplicity and Scalability"
+    page: "p. 6, Simplicity and Scalability"
     quote: "it is necessary to repeatedly test the AI, find the worst problems, correct them, and then test again."
 ---

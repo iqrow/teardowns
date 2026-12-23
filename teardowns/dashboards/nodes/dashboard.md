@@ -27,16 +27,20 @@ variants:
         why: The reader can investigate a change by comparing groups. A chart alone does not make a view analytical.
       - id: review
         name: Strategic
-        plain: Review progress against the quarterly promise.
+        plain: Review progress against the quarterly promise. Choose it when leaders check direction every month or quarter. It updates too rarely to run a shift.
         sources:
           - work: klipfolio-four-types-of-dashboards
             quote: Strategic dashboards track key performance indicators against long-term goals
+          - work: klipfolio-four-types-of-dashboards
+            quote: It updates less frequently than an operational dashboard because it focuses on long-term trends and objectives. … Executives and senior leaders use strategic dashboards to review progress on ongoing priorities
       - id: tactical
         name: Tactical
-        plain: Plan next week’s staffing against a team goal.
+        plain: Plan next week’s staffing against a team goal. Choose it when a team is steering a project or a short-term goal and needs to see progress against milestones.
         sources:
           - work: klipfolio-four-types-of-dashboards
             quote: Tactical dashboards offer detailed insights into short-term projects and departmental goals
+          - work: klipfolio-four-types-of-dashboards
+            quote: It provides real-time or near-real-time data to support decisions that affect short-term goals, specific projects, and departmental targets. … a tactical dashboard tracks the route, including status, costs, and progress against milestones
 sources:
   - work: microsoft-tips-for-designing-a-great-power-bi
     quote: the dashboard is an overview, a single place to monitor the current state of the data
