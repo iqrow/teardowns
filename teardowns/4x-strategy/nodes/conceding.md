@@ -27,7 +27,7 @@ variants:
             url: "https://sullla.com/Civ4/RBPB2-12.html"
       - id: exit-double
         name: "Runaway lead"
-        plain: "The game ends when the leader has twice the score of the next empire and more than half the points needed to win. Choose it against the computer, where nobody can agree to concede. Without the second condition, an early lead of 8 to 4 would end the game."
+        plain: "In Old World, the game ends when the leader has twice the score of the next empire and more than half the points needed to win. Choose it against the computer, where nobody can agree to concede. Without the second condition, an early lead of 8 to 4 would end the game."
         sources:
           - work: soren-johnson-old-world-the-end
             quote: "Victory points also handle the opposite situation, where the player starts to dominate, via double victory, which triggers when the player doubles the score of the next closest AI. Double victory helps Old World avoid the worst of a common problem once victory is certain but the player still needs to push End Turn fifty more times."

@@ -62,7 +62,7 @@ sources:
     url: "https://sullla.com/Civ4/RBPB2-10.html"
   - work: costikyan-davidson-tabletop
     page: "Lewis Pulsipher, The Three Player Problem, p. 13"
-    quote: "as there are more separate interests, each player can have less effect on the game as a whole"
+    quote: "as there are more separate interests, each player can have less effect on the game as a whole, and kingmaking becomes less problematic."
     copy: true
 at: [-0.55, -0.1, 0.02]
 ---

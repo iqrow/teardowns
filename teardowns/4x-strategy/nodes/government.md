@@ -40,12 +40,15 @@ variants:
             flag: "the advice on when to choose it is inferred from this rule"
       - id: gov-slots
         name: "Slots and cards"
-        plain: "The government sets how many slots of each type there are, and policy cards fill them. Choose it when players should adjust often: a change is free when a new civic unlocks a card or a government, and costs gold at other times. Going back to a government used before brings anarchy. It rewards planning: a player can swap cards some turns before a war to build its army."
+        plain: "The government sets how many slots of each type there are, and policy cards fill them. Choose it when players should adjust often: in Civilization VI a change is free when a new civic unlocks a card or a government, and costs gold at other times. Going back to a government used before brings anarchy. It rewards planning: a player can swap cards some turns before a war to build its army."
         sources:
           - work: 2k-civ6-manual
             page: "Gaining Social Policies"
             quote: "Any time a new Government or Policy is unlocked from the Civics tree, you will have the opportunity to re-slot or change your Government for free"
             flag: "the advice on when to choose it is inferred"
+          - work: 2k-civ6-manual
+            page: "Governments"
+            quote: "You may change governments at any time, but it is free on the turn where you have unlocked a civic … Any other turn, you will have to pay a gold cost"
           - work: 2k-civ6-manual
             page: "Governments"
             quote: "If you choose to revert to a government you had previously activated, your city will incur Anarchy, losing all yields and government bonuses for a number of turns"

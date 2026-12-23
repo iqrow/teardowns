@@ -26,7 +26,7 @@ variants:
           - work: soren-johnson-old-world-orders
             quote: "not only were we making actual guns-or-butter decisions every turn, but the strategic space was blown open so wide that it felt like a completely fresh experience."
           - work: soren-johnson-old-world-orders
-            quote: "unlimited Orders certainly increased the risk that players would spend their Orders in the wrong place without considering all their other Units."
+            quote: "giving units a soft movement cap would help guide players who would be confused why they could just keep moving their Scout over and over and over again; unlimited Orders certainly increased the risk that players would spend their Orders in the wrong place"
       - id: relief-automate
         name: "Automate it"
         plain: "Let the computer place citizens or run workers. Choose it when the task must stay in the game and most players find it dull. Careful players still do it by hand, because the computer does it worse, and the designer has to ask why the task is there."

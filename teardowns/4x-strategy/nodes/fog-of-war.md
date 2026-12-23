@@ -21,11 +21,15 @@ variants:
             flag: "the advice on when to choose it is inferred"
       - id: know-statistics
         name: "Public rankings"
-        plain: "A demographics screen compares your army, output and size with the best, worst and average empire. Choose it to notice that someone is arming before you see a soldier. It does not say where the army is. Some games also chart each rival by name: one Civilization IV team worked back from such a power chart to a list of its neighbours' units."
+        plain: "A demographics screen compares your army, output and size with the best, worst and average empire. Choose it to notice that someone is arming before you see a soldier. It does not say where the army is. Civilization IV also has a power chart: one team worked back from it to a list of its neighbours' units."
         sources:
           - work: 2k-civ5-manual
             page: "Demographics Screen"
             quote: "It allows you to compare your civ with others as well, showing your ranking, as well as the average, best and worst scores in each categories."
+          - work: sullla-rbpb2
+            page: "Part 4"
+            quote: "This was the Power chart at the time: … the summary after working the numbers suggests"
+            url: "https://sullla.com/Civ4/RBPB2-4.html"
           - work: sullla-rbpb2
             page: "Part 4"
             quote: "Knowing not just a general “Power rating”, but more or less exactly what units our neighbors were packing obviously was a huge help in terms of our overall planning."

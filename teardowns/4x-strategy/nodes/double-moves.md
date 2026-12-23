@@ -14,7 +14,7 @@ variants:
     items:
       - id: double-split
         name: "Split the clock"
-        plain: "Each side at war gets half of the turn timer and moves its units only in its half. It is a patch for a game already running on a timer. Say whether production may change outside your half, and what a breach costs. In one Civilization IV game players used the first gap, one team broke an obscure rule without knowing it, and the game ended after an argument over a penalty."
+        plain: "Each side at war gets half of the turn timer and moves its units only in its half. It is a patch for a game already running on a timer. Say whether production may change outside your half, and what a breach costs. In one Civilization IV game some teams used the first gap, one team broke an obscure rule without knowing it, and a later dispute over a penalty ended the game."
         sources:
           - work: sullla-rbpb2
             page: "Part 5"
@@ -26,8 +26,12 @@ variants:
             url: "https://sullla.com/Civ4/RBPB2-11.html"
           - work: sullla-rbpb2
             page: "Part 5"
-            quote: "However, those teams would also have the right to whip cities whenever they wished, including when it was not “their turn.”"
+            quote: "This would later lead to some of the teams (in particular Jowy and athlete) refusing to end their turns, so that they could always wait and see what we did, then adjust their cities accordingly."
             url: "https://sullla.com/Civ4/RBPB2-5.html"
+          - work: sullla-rbpb2
+            page: "Part 12"
+            quote: "Krill's ruling was that we were to delete seven of our cavalry, and for Dantski to delete two of his muskets."
+            url: "https://sullla.com/Civ4/RBPB2-12.html"
           - work: sullla-rbpb2
             page: "Part 12"
             quote: "When that vote failed to go through, and with the momentum of this game irretrievably damaged by two weeks of bickering and rules lawyering, we resigned from the game."

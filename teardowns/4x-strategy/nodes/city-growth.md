@@ -45,6 +45,9 @@ variants:
             quote: "This panel displays how much population your city can support. If your population is growing too close to your housing limit, growth can slow drastically."
           - work: 2k-civ6-manual
             page: "Housing"
+            quote: "You can gain more Housing from many different sources, such as certain buildings, civics, and districts"
+          - work: 2k-civ6-manual
+            page: "Housing"
             quote: "Additionally, you can gain housing from farms, access to fresh water, and certain great people"
 sources:
   - work: 2k-civ5-manual
