@@ -10,6 +10,7 @@ at: [0, 0.1, 0.1]
 range: Around 60% is low hydration; 80% or higher is high hydration.
 trouble: A high-hydration dough can be slack and sticky; a low-hydration dough can be stiff.
 links:
+  - {to: dough-tolerance, rel: lowers}
   - {to: crumb-structure, rel: raises}
 sources:
   - work: jeffrey-hamelman-bread-a-bakers-book-of

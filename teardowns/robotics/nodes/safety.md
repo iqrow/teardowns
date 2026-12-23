@@ -10,7 +10,7 @@ cues:
   - Safety-related control
   - Validated safety function
   - Robot operation near a person
-children: [risk-assessment, emergency-stop, collaborative-operation, performance-level]
+children: [risk-assessment, safeguarding, emergency-stop, collaborative-operation, performance-level]
 at: [0.22, 0.4, -0.19]
 sources:
   - work: iso-iso-10218-2-2025-robotics-safety

@@ -636,6 +636,924 @@
           }
         ]
       }
+    },
+    "drive-tracked": {
+      "look": {
+        "parts": [
+          {
+            "shape": "box",
+            "size": [0.13,0.3,0.52],
+            "pos": [-0.48,0.16,0],
+            "rot": [0,0,0],
+            "color": "#16181c",
+            "material": "matte",
+            "slot": "wheels"
+          },
+          {
+            "shape": "cylinder",
+            "radiusTop": 0.15,
+            "radiusBottom": 0.15,
+            "height": 0.13,
+            "pos": [-0.48,0.16,-0.26],
+            "rot": [0,0,90],
+            "color": "#16181c",
+            "material": "matte",
+            "slot": "wheels"
+          },
+          {
+            "shape": "cylinder",
+            "radiusTop": 0.15,
+            "radiusBottom": 0.15,
+            "height": 0.13,
+            "pos": [-0.48,0.16,0.26],
+            "rot": [0,0,90],
+            "color": "#16181c",
+            "material": "matte",
+            "slot": "wheels"
+          },
+          {
+            "shape": "cylinder",
+            "radiusTop": 0.075,
+            "radiusBottom": 0.075,
+            "height": 0.142,
+            "pos": [-0.48,0.16,-0.26],
+            "rot": [0,0,90],
+            "color": "#9aa0aa",
+            "material": "metal",
+            "slot": "wheels"
+          },
+          {
+            "shape": "cylinder",
+            "radiusTop": 0.075,
+            "radiusBottom": 0.075,
+            "height": 0.142,
+            "pos": [-0.48,0.16,0.26],
+            "rot": [0,0,90],
+            "color": "#9aa0aa",
+            "material": "metal",
+            "slot": "wheels"
+          },
+          {
+            "shape": "box",
+            "size": [0.134,0.014,0.03],
+            "pos": [-0.48,0.31,-0.26],
+            "rot": [0,0,0],
+            "color": "#6a707a",
+            "material": "matte",
+            "slot": "wheels"
+          },
+          {
+            "shape": "box",
+            "size": [0.134,0.014,0.03],
+            "pos": [-0.48,0.31,-0.1278],
+            "rot": [0,0,0],
+            "color": "#6a707a",
+            "material": "matte",
+            "slot": "wheels"
+          },
+          {
+            "shape": "box",
+            "size": [0.134,0.014,0.03],
+            "pos": [-0.48,0.31,0.0043],
+            "rot": [0,0,0],
+            "color": "#6a707a",
+            "material": "matte",
+            "slot": "wheels"
+          },
+          {
+            "shape": "box",
+            "size": [0.134,0.014,0.03],
+            "pos": [-0.48,0.31,0.1365],
+            "rot": [0,0,0],
+            "color": "#6a707a",
+            "material": "matte",
+            "slot": "wheels"
+          },
+          {
+            "shape": "box",
+            "size": [0.134,0.014,0.03],
+            "pos": [-0.48,0.3098,0.2687],
+            "rot": [3.31,0,0],
+            "color": "#6a707a",
+            "material": "matte",
+            "slot": "wheels"
+          },
+          {
+            "shape": "box",
+            "size": [0.134,0.014,0.03],
+            "pos": [-0.48,0.2486,0.381],
+            "rot": [53.79,0,0],
+            "color": "#6a707a",
+            "material": "matte",
+            "slot": "wheels"
+          },
+          {
+            "shape": "box",
+            "size": [0.134,0.014,0.03],
+            "pos": [-0.48,0.123,0.4054],
+            "rot": [104.27,0,0],
+            "color": "#6a707a",
+            "material": "matte",
+            "slot": "wheels"
+          },
+          {
+            "shape": "box",
+            "size": [0.134,0.014,0.03],
+            "pos": [-0.48,0.0243,0.324],
+            "rot": [154.76,0,0],
+            "color": "#6a707a",
+            "material": "matte",
+            "slot": "wheels"
+          },
+          {
+            "shape": "box",
+            "size": [0.134,0.014,0.03],
+            "pos": [-0.48,0.01,0.1939],
+            "rot": [180,0,0],
+            "color": "#6a707a",
+            "material": "matte",
+            "slot": "wheels"
+          },
+          {
+            "shape": "box",
+            "size": [0.134,0.014,0.03],
+            "pos": [-0.48,0.01,0.0618],
+            "rot": [180,0,0],
+            "color": "#6a707a",
+            "material": "matte",
+            "slot": "wheels"
+          },
+          {
+            "shape": "box",
+            "size": [0.134,0.014,0.03],
+            "pos": [-0.48,0.01,-0.0704],
+            "rot": [180,0,0],
+            "color": "#6a707a",
+            "material": "matte",
+            "slot": "wheels"
+          },
+          {
+            "shape": "box",
+            "size": [0.134,0.014,0.03],
+            "pos": [-0.48,0.01,-0.2026],
+            "rot": [180,0,0],
+            "color": "#6a707a",
+            "material": "matte",
+            "slot": "wheels"
+          },
+          {
+            "shape": "box",
+            "size": [0.134,0.014,0.03],
+            "pos": [-0.48,0.0282,-0.3317],
+            "rot": [-151.45,0,0],
+            "color": "#6a707a",
+            "material": "matte",
+            "slot": "wheels"
+          },
+          {
+            "shape": "box",
+            "size": [0.134,0.014,0.03],
+            "pos": [-0.48,0.1315,-0.4073],
+            "rot": [-100.97,0,0],
+            "color": "#6a707a",
+            "material": "matte",
+            "slot": "wheels"
+          },
+          {
+            "shape": "box",
+            "size": [0.134,0.014,0.03],
+            "pos": [-0.48,0.2554,-0.3757],
+            "rot": [-50.48,0,0],
+            "color": "#6a707a",
+            "material": "matte",
+            "slot": "wheels"
+          },
+          {
+            "shape": "box",
+            "size": [0.07,0.17,0.3],
+            "pos": [-0.6,0.2523,0.3782],
+            "rot": [-38,0,0],
+            "color": "#16181c",
+            "material": "matte",
+            "slot": "wheels"
+          },
+          {
+            "shape": "cylinder",
+            "radiusTop": 0.085,
+            "radiusBottom": 0.085,
+            "height": 0.07,
+            "pos": [-0.6,0.16,0.26],
+            "rot": [0,0,90],
+            "color": "#16181c",
+            "material": "matte",
+            "slot": "wheels"
+          },
+          {
+            "shape": "cylinder",
+            "radiusTop": 0.085,
+            "radiusBottom": 0.085,
+            "height": 0.07,
+            "pos": [-0.6,0.3447,0.4964],
+            "rot": [0,0,90],
+            "color": "#16181c",
+            "material": "matte",
+            "slot": "wheels"
+          },
+          {
+            "shape": "cylinder",
+            "radiusTop": 0.0425,
+            "radiusBottom": 0.0425,
+            "height": 0.082,
+            "pos": [-0.6,0.16,0.26],
+            "rot": [0,0,90],
+            "color": "#9aa0aa",
+            "material": "metal",
+            "slot": "wheels"
+          },
+          {
+            "shape": "cylinder",
+            "radiusTop": 0.0425,
+            "radiusBottom": 0.0425,
+            "height": 0.082,
+            "pos": [-0.6,0.3447,0.4964],
+            "rot": [0,0,90],
+            "color": "#9aa0aa",
+            "material": "metal",
+            "slot": "wheels"
+          },
+          {
+            "shape": "box",
+            "size": [0.074,0.014,0.03],
+            "pos": [-0.6,0.227,0.2077],
+            "rot": [-38,0,0],
+            "color": "#6a707a",
+            "material": "matte",
+            "slot": "wheels"
+          },
+          {
+            "shape": "box",
+            "size": [0.074,0.014,0.03],
+            "pos": [-0.6,0.3046,0.307],
+            "rot": [-38,0,0],
+            "color": "#6a707a",
+            "material": "matte",
+            "slot": "wheels"
+          },
+          {
+            "shape": "box",
+            "size": [0.074,0.014,0.03],
+            "pos": [-0.6,0.3821,0.4063],
+            "rot": [-38,0,0],
+            "color": "#6a707a",
+            "material": "matte",
+            "slot": "wheels"
+          },
+          {
+            "shape": "box",
+            "size": [0.074,0.014,0.03],
+            "pos": [-0.6,0.427,0.5178],
+            "rot": [14.59,0,0],
+            "color": "#6a707a",
+            "material": "matte",
+            "slot": "wheels"
+          },
+          {
+            "shape": "box",
+            "size": [0.074,0.014,0.03],
+            "pos": [-0.6,0.3306,0.5802],
+            "rot": [99.53,0,0],
+            "color": "#6a707a",
+            "material": "matte",
+            "slot": "wheels"
+          },
+          {
+            "shape": "box",
+            "size": [0.074,0.014,0.03],
+            "pos": [-0.6,0.2389,0.4991],
+            "rot": [142,0,0],
+            "color": "#6a707a",
+            "material": "matte",
+            "slot": "wheels"
+          },
+          {
+            "shape": "box",
+            "size": [0.074,0.014,0.03],
+            "pos": [-0.6,0.1614,0.3998],
+            "rot": [142,0,0],
+            "color": "#6a707a",
+            "material": "matte",
+            "slot": "wheels"
+          },
+          {
+            "shape": "box",
+            "size": [0.074,0.014,0.03],
+            "pos": [-0.6,0.0849,0.2997],
+            "rot": [152.12,0,0],
+            "color": "#6a707a",
+            "material": "matte",
+            "slot": "wheels"
+          },
+          {
+            "shape": "box",
+            "size": [0.074,0.014,0.03],
+            "pos": [-0.6,0.1138,0.1887],
+            "rot": [-122.94,0,0],
+            "color": "#6a707a",
+            "material": "matte",
+            "slot": "wheels"
+          },
+          {
+            "shape": "box",
+            "size": [0.07,0.17,0.3],
+            "pos": [-0.6,0.2523,-0.3782],
+            "rot": [38,0,0],
+            "color": "#16181c",
+            "material": "matte",
+            "slot": "wheels"
+          },
+          {
+            "shape": "cylinder",
+            "radiusTop": 0.085,
+            "radiusBottom": 0.085,
+            "height": 0.07,
+            "pos": [-0.6,0.16,-0.26],
+            "rot": [0,0,90],
+            "color": "#16181c",
+            "material": "matte",
+            "slot": "wheels"
+          },
+          {
+            "shape": "cylinder",
+            "radiusTop": 0.085,
+            "radiusBottom": 0.085,
+            "height": 0.07,
+            "pos": [-0.6,0.3447,-0.4964],
+            "rot": [0,0,90],
+            "color": "#16181c",
+            "material": "matte",
+            "slot": "wheels"
+          },
+          {
+            "shape": "cylinder",
+            "radiusTop": 0.0425,
+            "radiusBottom": 0.0425,
+            "height": 0.082,
+            "pos": [-0.6,0.16,-0.26],
+            "rot": [0,0,90],
+            "color": "#9aa0aa",
+            "material": "metal",
+            "slot": "wheels"
+          },
+          {
+            "shape": "cylinder",
+            "radiusTop": 0.0425,
+            "radiusBottom": 0.0425,
+            "height": 0.082,
+            "pos": [-0.6,0.3447,-0.4964],
+            "rot": [0,0,90],
+            "color": "#9aa0aa",
+            "material": "metal",
+            "slot": "wheels"
+          },
+          {
+            "shape": "box",
+            "size": [0.074,0.014,0.03],
+            "pos": [-0.6,0.227,-0.2077],
+            "rot": [38,0,0],
+            "color": "#6a707a",
+            "material": "matte",
+            "slot": "wheels"
+          },
+          {
+            "shape": "box",
+            "size": [0.074,0.014,0.03],
+            "pos": [-0.6,0.3046,-0.307],
+            "rot": [38,0,0],
+            "color": "#6a707a",
+            "material": "matte",
+            "slot": "wheels"
+          },
+          {
+            "shape": "box",
+            "size": [0.074,0.014,0.03],
+            "pos": [-0.6,0.3821,-0.4063],
+            "rot": [38,0,0],
+            "color": "#6a707a",
+            "material": "matte",
+            "slot": "wheels"
+          },
+          {
+            "shape": "box",
+            "size": [0.074,0.014,0.03],
+            "pos": [-0.6,0.427,-0.5178],
+            "rot": [-14.59,0,0],
+            "color": "#6a707a",
+            "material": "matte",
+            "slot": "wheels"
+          },
+          {
+            "shape": "box",
+            "size": [0.074,0.014,0.03],
+            "pos": [-0.6,0.3306,-0.5802],
+            "rot": [-99.53,0,0],
+            "color": "#6a707a",
+            "material": "matte",
+            "slot": "wheels"
+          },
+          {
+            "shape": "box",
+            "size": [0.074,0.014,0.03],
+            "pos": [-0.6,0.2389,-0.4991],
+            "rot": [-142,0,0],
+            "color": "#6a707a",
+            "material": "matte",
+            "slot": "wheels"
+          },
+          {
+            "shape": "box",
+            "size": [0.074,0.014,0.03],
+            "pos": [-0.6,0.1614,-0.3998],
+            "rot": [-142,0,0],
+            "color": "#6a707a",
+            "material": "matte",
+            "slot": "wheels"
+          },
+          {
+            "shape": "box",
+            "size": [0.074,0.014,0.03],
+            "pos": [-0.6,0.0849,-0.2997],
+            "rot": [-152.12,0,0],
+            "color": "#6a707a",
+            "material": "matte",
+            "slot": "wheels"
+          },
+          {
+            "shape": "box",
+            "size": [0.074,0.014,0.03],
+            "pos": [-0.6,0.1138,-0.1887],
+            "rot": [122.94,0,0],
+            "color": "#6a707a",
+            "material": "matte",
+            "slot": "wheels"
+          },
+          {
+            "shape": "box",
+            "size": [0.13,0.3,0.52],
+            "pos": [0.48,0.16,0],
+            "rot": [0,0,0],
+            "color": "#16181c",
+            "material": "matte",
+            "slot": "wheels"
+          },
+          {
+            "shape": "cylinder",
+            "radiusTop": 0.15,
+            "radiusBottom": 0.15,
+            "height": 0.13,
+            "pos": [0.48,0.16,-0.26],
+            "rot": [0,0,90],
+            "color": "#16181c",
+            "material": "matte",
+            "slot": "wheels"
+          },
+          {
+            "shape": "cylinder",
+            "radiusTop": 0.15,
+            "radiusBottom": 0.15,
+            "height": 0.13,
+            "pos": [0.48,0.16,0.26],
+            "rot": [0,0,90],
+            "color": "#16181c",
+            "material": "matte",
+            "slot": "wheels"
+          },
+          {
+            "shape": "cylinder",
+            "radiusTop": 0.075,
+            "radiusBottom": 0.075,
+            "height": 0.142,
+            "pos": [0.48,0.16,-0.26],
+            "rot": [0,0,90],
+            "color": "#9aa0aa",
+            "material": "metal",
+            "slot": "wheels"
+          },
+          {
+            "shape": "cylinder",
+            "radiusTop": 0.075,
+            "radiusBottom": 0.075,
+            "height": 0.142,
+            "pos": [0.48,0.16,0.26],
+            "rot": [0,0,90],
+            "color": "#9aa0aa",
+            "material": "metal",
+            "slot": "wheels"
+          },
+          {
+            "shape": "box",
+            "size": [0.134,0.014,0.03],
+            "pos": [0.48,0.31,-0.26],
+            "rot": [0,0,0],
+            "color": "#6a707a",
+            "material": "matte",
+            "slot": "wheels"
+          },
+          {
+            "shape": "box",
+            "size": [0.134,0.014,0.03],
+            "pos": [0.48,0.31,-0.1278],
+            "rot": [0,0,0],
+            "color": "#6a707a",
+            "material": "matte",
+            "slot": "wheels"
+          },
+          {
+            "shape": "box",
+            "size": [0.134,0.014,0.03],
+            "pos": [0.48,0.31,0.0043],
+            "rot": [0,0,0],
+            "color": "#6a707a",
+            "material": "matte",
+            "slot": "wheels"
+          },
+          {
+            "shape": "box",
+            "size": [0.134,0.014,0.03],
+            "pos": [0.48,0.31,0.1365],
+            "rot": [0,0,0],
+            "color": "#6a707a",
+            "material": "matte",
+            "slot": "wheels"
+          },
+          {
+            "shape": "box",
+            "size": [0.134,0.014,0.03],
+            "pos": [0.48,0.3098,0.2687],
+            "rot": [3.31,0,0],
+            "color": "#6a707a",
+            "material": "matte",
+            "slot": "wheels"
+          },
+          {
+            "shape": "box",
+            "size": [0.134,0.014,0.03],
+            "pos": [0.48,0.2486,0.381],
+            "rot": [53.79,0,0],
+            "color": "#6a707a",
+            "material": "matte",
+            "slot": "wheels"
+          },
+          {
+            "shape": "box",
+            "size": [0.134,0.014,0.03],
+            "pos": [0.48,0.123,0.4054],
+            "rot": [104.27,0,0],
+            "color": "#6a707a",
+            "material": "matte",
+            "slot": "wheels"
+          },
+          {
+            "shape": "box",
+            "size": [0.134,0.014,0.03],
+            "pos": [0.48,0.0243,0.324],
+            "rot": [154.76,0,0],
+            "color": "#6a707a",
+            "material": "matte",
+            "slot": "wheels"
+          },
+          {
+            "shape": "box",
+            "size": [0.134,0.014,0.03],
+            "pos": [0.48,0.01,0.1939],
+            "rot": [180,0,0],
+            "color": "#6a707a",
+            "material": "matte",
+            "slot": "wheels"
+          },
+          {
+            "shape": "box",
+            "size": [0.134,0.014,0.03],
+            "pos": [0.48,0.01,0.0618],
+            "rot": [180,0,0],
+            "color": "#6a707a",
+            "material": "matte",
+            "slot": "wheels"
+          },
+          {
+            "shape": "box",
+            "size": [0.134,0.014,0.03],
+            "pos": [0.48,0.01,-0.0704],
+            "rot": [180,0,0],
+            "color": "#6a707a",
+            "material": "matte",
+            "slot": "wheels"
+          },
+          {
+            "shape": "box",
+            "size": [0.134,0.014,0.03],
+            "pos": [0.48,0.01,-0.2026],
+            "rot": [180,0,0],
+            "color": "#6a707a",
+            "material": "matte",
+            "slot": "wheels"
+          },
+          {
+            "shape": "box",
+            "size": [0.134,0.014,0.03],
+            "pos": [0.48,0.0282,-0.3317],
+            "rot": [-151.45,0,0],
+            "color": "#6a707a",
+            "material": "matte",
+            "slot": "wheels"
+          },
+          {
+            "shape": "box",
+            "size": [0.134,0.014,0.03],
+            "pos": [0.48,0.1315,-0.4073],
+            "rot": [-100.97,0,0],
+            "color": "#6a707a",
+            "material": "matte",
+            "slot": "wheels"
+          },
+          {
+            "shape": "box",
+            "size": [0.134,0.014,0.03],
+            "pos": [0.48,0.2554,-0.3757],
+            "rot": [-50.48,0,0],
+            "color": "#6a707a",
+            "material": "matte",
+            "slot": "wheels"
+          },
+          {
+            "shape": "box",
+            "size": [0.07,0.17,0.3],
+            "pos": [0.6,0.2523,0.3782],
+            "rot": [-38,0,0],
+            "color": "#16181c",
+            "material": "matte",
+            "slot": "wheels"
+          },
+          {
+            "shape": "cylinder",
+            "radiusTop": 0.085,
+            "radiusBottom": 0.085,
+            "height": 0.07,
+            "pos": [0.6,0.16,0.26],
+            "rot": [0,0,90],
+            "color": "#16181c",
+            "material": "matte",
+            "slot": "wheels"
+          },
+          {
+            "shape": "cylinder",
+            "radiusTop": 0.085,
+            "radiusBottom": 0.085,
+            "height": 0.07,
+            "pos": [0.6,0.3447,0.4964],
+            "rot": [0,0,90],
+            "color": "#16181c",
+            "material": "matte",
+            "slot": "wheels"
+          },
+          {
+            "shape": "cylinder",
+            "radiusTop": 0.0425,
+            "radiusBottom": 0.0425,
+            "height": 0.082,
+            "pos": [0.6,0.16,0.26],
+            "rot": [0,0,90],
+            "color": "#9aa0aa",
+            "material": "metal",
+            "slot": "wheels"
+          },
+          {
+            "shape": "cylinder",
+            "radiusTop": 0.0425,
+            "radiusBottom": 0.0425,
+            "height": 0.082,
+            "pos": [0.6,0.3447,0.4964],
+            "rot": [0,0,90],
+            "color": "#9aa0aa",
+            "material": "metal",
+            "slot": "wheels"
+          },
+          {
+            "shape": "box",
+            "size": [0.074,0.014,0.03],
+            "pos": [0.6,0.227,0.2077],
+            "rot": [-38,0,0],
+            "color": "#6a707a",
+            "material": "matte",
+            "slot": "wheels"
+          },
+          {
+            "shape": "box",
+            "size": [0.074,0.014,0.03],
+            "pos": [0.6,0.3046,0.307],
+            "rot": [-38,0,0],
+            "color": "#6a707a",
+            "material": "matte",
+            "slot": "wheels"
+          },
+          {
+            "shape": "box",
+            "size": [0.074,0.014,0.03],
+            "pos": [0.6,0.3821,0.4063],
+            "rot": [-38,0,0],
+            "color": "#6a707a",
+            "material": "matte",
+            "slot": "wheels"
+          },
+          {
+            "shape": "box",
+            "size": [0.074,0.014,0.03],
+            "pos": [0.6,0.427,0.5178],
+            "rot": [14.59,0,0],
+            "color": "#6a707a",
+            "material": "matte",
+            "slot": "wheels"
+          },
+          {
+            "shape": "box",
+            "size": [0.074,0.014,0.03],
+            "pos": [0.6,0.3306,0.5802],
+            "rot": [99.53,0,0],
+            "color": "#6a707a",
+            "material": "matte",
+            "slot": "wheels"
+          },
+          {
+            "shape": "box",
+            "size": [0.074,0.014,0.03],
+            "pos": [0.6,0.2389,0.4991],
+            "rot": [142,0,0],
+            "color": "#6a707a",
+            "material": "matte",
+            "slot": "wheels"
+          },
+          {
+            "shape": "box",
+            "size": [0.074,0.014,0.03],
+            "pos": [0.6,0.1614,0.3998],
+            "rot": [142,0,0],
+            "color": "#6a707a",
+            "material": "matte",
+            "slot": "wheels"
+          },
+          {
+            "shape": "box",
+            "size": [0.074,0.014,0.03],
+            "pos": [0.6,0.0849,0.2997],
+            "rot": [152.12,0,0],
+            "color": "#6a707a",
+            "material": "matte",
+            "slot": "wheels"
+          },
+          {
+            "shape": "box",
+            "size": [0.074,0.014,0.03],
+            "pos": [0.6,0.1138,0.1887],
+            "rot": [-122.94,0,0],
+            "color": "#6a707a",
+            "material": "matte",
+            "slot": "wheels"
+          },
+          {
+            "shape": "box",
+            "size": [0.07,0.17,0.3],
+            "pos": [0.6,0.2523,-0.3782],
+            "rot": [38,0,0],
+            "color": "#16181c",
+            "material": "matte",
+            "slot": "wheels"
+          },
+          {
+            "shape": "cylinder",
+            "radiusTop": 0.085,
+            "radiusBottom": 0.085,
+            "height": 0.07,
+            "pos": [0.6,0.16,-0.26],
+            "rot": [0,0,90],
+            "color": "#16181c",
+            "material": "matte",
+            "slot": "wheels"
+          },
+          {
+            "shape": "cylinder",
+            "radiusTop": 0.085,
+            "radiusBottom": 0.085,
+            "height": 0.07,
+            "pos": [0.6,0.3447,-0.4964],
+            "rot": [0,0,90],
+            "color": "#16181c",
+            "material": "matte",
+            "slot": "wheels"
+          },
+          {
+            "shape": "cylinder",
+            "radiusTop": 0.0425,
+            "radiusBottom": 0.0425,
+            "height": 0.082,
+            "pos": [0.6,0.16,-0.26],
+            "rot": [0,0,90],
+            "color": "#9aa0aa",
+            "material": "metal",
+            "slot": "wheels"
+          },
+          {
+            "shape": "cylinder",
+            "radiusTop": 0.0425,
+            "radiusBottom": 0.0425,
+            "height": 0.082,
+            "pos": [0.6,0.3447,-0.4964],
+            "rot": [0,0,90],
+            "color": "#9aa0aa",
+            "material": "metal",
+            "slot": "wheels"
+          },
+          {
+            "shape": "box",
+            "size": [0.074,0.014,0.03],
+            "pos": [0.6,0.227,-0.2077],
+            "rot": [38,0,0],
+            "color": "#6a707a",
+            "material": "matte",
+            "slot": "wheels"
+          },
+          {
+            "shape": "box",
+            "size": [0.074,0.014,0.03],
+            "pos": [0.6,0.3046,-0.307],
+            "rot": [38,0,0],
+            "color": "#6a707a",
+            "material": "matte",
+            "slot": "wheels"
+          },
+          {
+            "shape": "box",
+            "size": [0.074,0.014,0.03],
+            "pos": [0.6,0.3821,-0.4063],
+            "rot": [38,0,0],
+            "color": "#6a707a",
+            "material": "matte",
+            "slot": "wheels"
+          },
+          {
+            "shape": "box",
+            "size": [0.074,0.014,0.03],
+            "pos": [0.6,0.427,-0.5178],
+            "rot": [-14.59,0,0],
+            "color": "#6a707a",
+            "material": "matte",
+            "slot": "wheels"
+          },
+          {
+            "shape": "box",
+            "size": [0.074,0.014,0.03],
+            "pos": [0.6,0.3306,-0.5802],
+            "rot": [-99.53,0,0],
+            "color": "#6a707a",
+            "material": "matte",
+            "slot": "wheels"
+          },
+          {
+            "shape": "box",
+            "size": [0.074,0.014,0.03],
+            "pos": [0.6,0.2389,-0.4991],
+            "rot": [-142,0,0],
+            "color": "#6a707a",
+            "material": "matte",
+            "slot": "wheels"
+          },
+          {
+            "shape": "box",
+            "size": [0.074,0.014,0.03],
+            "pos": [0.6,0.1614,-0.3998],
+            "rot": [-142,0,0],
+            "color": "#6a707a",
+            "material": "matte",
+            "slot": "wheels"
+          },
+          {
+            "shape": "box",
+            "size": [0.074,0.014,0.03],
+            "pos": [0.6,0.0849,-0.2997],
+            "rot": [-152.12,0,0],
+            "color": "#6a707a",
+            "material": "matte",
+            "slot": "wheels"
+          },
+          {
+            "shape": "box",
+            "size": [0.074,0.014,0.03],
+            "pos": [0.6,0.1138,-0.1887],
+            "rot": [122.94,0,0],
+            "color": "#6a707a",
+            "material": "matte",
+            "slot": "wheels"
+          }
+        ]
+      }
     }
   }
 }

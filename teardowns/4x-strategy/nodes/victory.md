@@ -6,7 +6,7 @@ plain: "How the game ends: the goals that win and what happens in the final turn
 does: Sets the finish lines and the moment the game stops.
 ask: Is the winner still in doubt in the last third of the game?
 cues: [A victory progress screen, A score or countdown toward a win]
-children: [victory-conditions, late-game, catch-up, endgame-crisis, game-length]
+children: [victory-conditions, late-game, catch-up, endgame-crisis, game-length, conceding, kingmaking]
 sources:
   - work: 2k-civ6-manual
     page: Victory and Defeat

@@ -1,5 +1,5 @@
 ---
-label: Elmore Leonard, Easy on the Adverbs, Exclamation Points and Especially Hooptedoodle
+label: Elmore Leonard, 10 Rules of Writing (reprinted by The Marginalian)
 kind: practitioner
-url: https://www.theguardian.com/books/2010/feb/24/elmore-leonard-rules-for-writers
+url: https://www.themarginalian.org/2013/08/21/elmore-leonard-10-rules-of-writing/
 ---

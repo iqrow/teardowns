@@ -22,10 +22,10 @@ sources:
   - work: king-arthur-baking-a-beginners-guide-to-gluten
     page: "A beginner's guide to gluten"
     quote: "This web is capable of trapping gas bubbles; the stronger it is, the more gas it can hold, leading to more air in a baked good and thus a higher rise."
-  - work: american-society-of-baking-dough-handling
+  - work: bakerpedia-dough-handling-properties
     page: "Dough Handling Properties"
     quote: "For example, hearth breads require good extensibility and good elasticity otherwise the loaves could flatten out rather than bake up high and round."
-  - work: american-society-of-baking-dough-handling
+  - work: bakerpedia-dough-handling-properties
     page: "Dough Handling Properties"
     quote: "If a dough is too elastic, with very low extensibility and too much resistance to deformation, it will exhibit the following characteristics during processing: Dough mixing: possible undermixing (dough too stiff, tight"
 ---

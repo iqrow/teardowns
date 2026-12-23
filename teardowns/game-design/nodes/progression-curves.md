@@ -11,28 +11,39 @@ variants:
     items:
       - id: curve-linear
         name: Linear
-        plain: "Each level adds the same amount: E(n)=100(n−1)."
+        plain: "Each level adds the same amount: E(n)=100(n−1). Choose it when players earn at a steady rate. If they earn more as they grow, each level comes sooner than the last."
         sources:
           - work: schreiber-game-balance-concepts
             quote: "The two might scale linearly: +1 cost means +1 benefit."
           - work: ian-schreiber-level-3-transitive-mechanics-and
             page: “Cost Curves”; “Creating a Cost Curve”
             quote: "The two might scale linearly: +1 cost means +1 benefit."
+          - work: ian-schreiber-level-3-transitive-mechanics-and
+            page: “Creating a Cost Curve”
+            quote: if you’re getting more than twice as much Gold per encounter as you used to earlier, even if a new set of armor costs you twice as much as your old one, it would actually take you less time to earn the gold to upgrade.
+            flag: the example is a cost that doubles; the advice for a flat cost follows from it
       - id: curve-polynomial
         name: Polynomial
-        plain: A power such as E(n)=10(n−1)^2 makes later steps grow faster than early steps.
+        plain: "A power such as E(n)=10(n−1)^2 makes later steps grow faster than early steps. Choose it when steps should keep getting bigger and stay within reach. The triangular series 1, 3, 6, 10 is a common form."
         sources:
           - work: openstax-algebra-1
             page: 7.4.2
             quote: This is a quadratic function. The growth rate changes between each step.
+          - work: ian-schreiber-level-2-numeric-relationships
+            page: Exponential and Triangular Relationships
+            quote: What if you want something that increases, but not as fast as an exponential? A common pattern in game design is the triangular relationship.
       - id: curve-exponential
         name: Exponential
-        plain: E(n)=2^(n−1)−1 doubles the increment repeatedly, so late growth quickly dominates.
+        plain: "E(n)=2^(n−1)−1 doubles the increment repeatedly, so late growth quickly dominates. Choose it only with few steps, or when earnings grow as fast. Otherwise the last levels move out of reach."
         sources:
           - work: openstax-algebra-1
             url: https://openstax.org/books/algebra-1/pages/5-4-3-exponential-change-the-growth-factor
             page: 5.4.3
             quote: In an exponential function, the output is multiplied by the same factor every time the input increases by one. The multiplier is called the growth factor.
+          - work: ian-schreiber-level-2-numeric-relationships
+            page: Exponential and Triangular Relationships
+            quote: Because the numbers get prohibitively large very quickly, you have to be careful when using exponential relationships.
+            flag: Schreiber advises care; few steps or matching earnings is an inference
       - id: curve-logistic
         name: Logistic / S-curve
         plain: E(n)=1000/(1+e^(−(n−5))) starts gently, accelerates in the middle and approaches a cap.

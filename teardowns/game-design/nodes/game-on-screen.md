@@ -20,18 +20,19 @@ variants:
             quote: "Width: 2.82 inches (71.6 mm) … 6.1‑inch (diagonal) all‑screen OLED display … Haptic Touch"
       - id: device-monitor
         name: Monitor
-        plain: A desk display with a wide view for close play.
+        plain: A desk display used from about 60 cm away.
         unverified: Illustrative device option; the surface swap is a design example, not a factual claim.
         sources:
-          - work: dell-dell-pro-24-monitor-e2425hm
-            quote: Get the essentials to enhance productivity with this 23.8-inch fixed-stand monitor
+          - work: wikipedia-10-foot-user-interface
+            page: Design
+            quote: those used on desktop computers, which typically assume the user's eyes are only about two feet (60 cm) from the display.
       - id: device-tv
         name: TV
         plain: A large shared display viewed from across a room.
         unverified: Illustrative device option; the surface swap is a design example, not a factual claim.
         sources:
-          - work: samsung-tvs
-            quote: Get cinematic levels of awe right at home with our OLED TVs. Vibrant color, deep contrast, and enhanced clarity, all powered by Samsung Vision AI,¹ delivers a viewing experience guaranteed to transform your home theater.
+          - work: wikipedia-10-foot-user-interface
+            quote: it uses text and other interface elements that are much larger in order to accommodate a typical television viewing distance of 10 feet (3.0 meters).
       - id: device-handheld
         name: Handheld
         plain: A self-contained screen with controls on either side.

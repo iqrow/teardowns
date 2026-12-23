@@ -11,11 +11,12 @@ variants:
     items:
       - id: subtract
         name: Subtract
-        plain: Damage = max(0, raw damage − armour); a high armour value can reach immunity.
+        plain: "Damage = max(0, raw damage − armour); a high armour value can reach immunity. Choose it when armour should beat many small hits and give way to one big one: at armour 10, a hit of 12 keeps 2 and a hit of 40 keeps 30."
         sources:
           - work: bethesda-softworks-fallout-new-vegas-game-manual
             page: p. 8
             quote: Damage is calculated by subtracting the DAM rating of the weapon you are firing against the Damage Threshold of your target’s armor.
+            flag: the armour 10 figures are worked from the formula, and the advice is an inference from them
           - work: runarcana-rpg-objects
             quote: An object with a damage threshold is immune to all types of damage unless it suffers an amount of damage from a single attack or effect that equals or exceeds the damage threshold, in which case it receives normal damage.
       - id: league-ratio
@@ -32,6 +33,7 @@ variants:
         sources:
           - work: blizzard-warcraft-iii-armor-and-weapon-types
             quote: For positive Armor, damage reduction =((armor)*0.06)/(1+0.06*(armor))
+            flag: community mirror; the original page is offline
       - id: percentage
         name: Percentage
         plain: Damage taken = raw × max(0, 1 − 0.02 × armour); the 2% per point rate is an illustrative setting, not a universal rule.

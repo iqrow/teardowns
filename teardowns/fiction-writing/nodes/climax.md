@@ -10,6 +10,7 @@ trouble: Luck, or another character, solves the problem for her.
 at: [0.366, 0.294, 0.012]
 links:
   - {to: controlling-idea, rel: see also}
+  - {to: ending, rel: see also}
 sources:
   - work: story-grid-the-five-commandments-of-storytelling
     page: Five Commandments
@@ -17,5 +18,4 @@ sources:
   - work: k-m-weiland-quick-guide-to-timing-plot-points
     page: Timing Plot Points 101
     quote: "Climax will begin around the 90% mark in your book."
-deeper: "Resolution: the last scenes, which show the result of her choice."
 ---

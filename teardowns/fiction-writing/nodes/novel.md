@@ -2,12 +2,12 @@
 term: Novel
 aka: [book, fiction book, story]
 kind: product
-plain: A long invented story told in prose. SFWA’s award rules count 40,000 words or more as a novel.
+plain: A long invented story told in prose. The Hugo Awards count 40,000 words or more as a novel.
 ask: What will the reader feel on the last page, and what keeps them turning pages to get there?
 cues:
   - "Long prose sequence"
   - "Invented events carried to a last page"
-range: 40,000+ words (SFWA); thrillers 80,000–89,999 (Writer’s Digest)
+range: 40,000+ words (Hugo Awards); thrillers 80,000–89,999 (Writer’s Digest)
 trouble: Readers stop halfway, or finish and feel nothing.
 children: [premise, characters, plot-structure, setting, narration, prose, theme, writing-process, reader-experience]
 links:
@@ -41,9 +41,15 @@ variants:
     items:
       - id: genre-thriller
         name: Thriller
-        plain: "A broad genre including murder mystery, detective, suspense, horror, supernatural, action, espionage, true crime, war and adventure."
+        plain: "A broad genre including murder mystery, detective, suspense, horror, supernatural, action, espionage, true crime, war and adventure. Its hero is under constant attack while she tries to prove the villain’s guilt or stop the next crime. Often the villain is known, where a mystery would keep him hidden."
         sources:
           - {work: international-thriller-writers-about-itw, page: About ITW, quote: "This would include (but isn’t limited to) such subjects as murder mystery, detective, suspense, horror, supernatural, action, espionage, true crime, war, adventure, and myriad similar subject areas"}
+          - work: david-corbett-the-differences-between-a-crime-mystery-and-thriller
+            page: "Thriller, Structural distinctions"
+            quote: "The hero is under constant attack as she tries to definitively prove the perpetrator’s guilt and/or stop the next atrocity. (Note the difference from the mystery genre, where the villain typically remains hidden.)"
+          - work: david-corbett-the-differences-between-a-crime-mystery-and-thriller
+            page: "Thriller, Structural distinctions"
+            quote: "The perpetrator is known, but his guilt is not absolutely certain"
       - id: genre-romance
         name: Romance
         plain: A central love story and an emotionally satisfying, optimistic ending (Romance Writers of America).
@@ -58,11 +64,14 @@ variants:
           - {work: duke-university-libraries-getting-started, page: genre definition, quote: "The fantasy genre is a genre of speculative fiction that involves supernatural/magical elements in the story/setting."}
       - id: genre-mystery
         name: Mystery
-        plain: "A mystery sets up a question and follows a sleuth’s quest towards its answer."
+        plain: "A mystery sets up a question and follows a sleuth’s quest towards its answer. The crime is done, and the story is finding out who did it and why."
         sources:
           - work: mystery-writers-of-america-plotting
             page: pp. 9–10, Plotting is more than sequencing scenes
             quote: "The opening scene sets up the mystery, and often poses an unanswered question that got answered by the novel’s end."
+          - work: david-corbett-the-differences-between-a-crime-mystery-and-thriller
+            page: "Mystery Novels"
+            quote: "A crime is committed—almost always a murder—and the action of the story is the solution of that crime: determining who did it and why"
       - id: genre-literary
         name: Literary
         plain: Set apart by the quality of the writing and the reading experience, not by its subject. It can overlap other genres.
@@ -70,15 +79,20 @@ variants:
           - {work: jane-friedman-genre, page: literary fiction discussion, quote: "Literary fiction is basically a novel that’s extremely well written. The language is elevated."}
       - id: genre-science-fiction
         name: Science fiction
-        plain: "Built around ideas from science, technology, society or the future: what could happen, even if it has not yet."
+        plain: "Built on speculation about what could happen. Heinlein’s short definition of almost all of it: realistic guesses about possible futures, based on solid knowledge of the real world and of how science works."
         sources:
-          - {work: james-patrick-kelly-making-monsters-sfwa, page: essay, quote: "If science fiction is about things that could happen but haven't yet"}
+          - work: wikipedia-science-fiction
+            page: "Definitions"
+            flag: "quotes Robert A. Heinlein"
+            quote: "A handy short definition of almost all science fiction might read: realistic speculation about possible future events, based solidly on adequate knowledge of the real world, past and present, and on a thorough understanding of the nature and significance of the scientific method."
 sources:
   - work: encyclopaedia-britannica-novel
     page: article opening
     flag: Wayback copy
     quote: "A novel is an invented prose narrative of significant length and complexity that deals imaginatively with human experience."
-  - {work: sfwa-nebula-awards-rules, page: Sec. 8, quote: "Short Story: fewer than 7,500 words Novelette: at least 7,500 words but fewer than 17,500 words Novella: at least 17,500 words but fewer than 40,000 words Novel: 40,000 words or more."}
+  - work: world-science-fiction-society-hugo-award-categories
+    page: "Best Novel"
+    quote: "Awarded for a science fiction or fantasy story of forty thousand (40,000) words or more."
   - work: chuck-sambuchino-word-count-for-novels-and
     page: recommended word-count table
     quote: "Between 80,000 and 89,999 words is a good range you should be aiming for."

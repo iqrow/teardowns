@@ -27,8 +27,7 @@ sources:
       camera’s built-in microphone.
   - work: david-bauer-intensity-and-sound-level
     page: Inverse-square law
-    quote: The intensity is inversely proportional to the square of the distance
-      from the source, $I \propto 1/r^2$.
+    quote: Doubling the distance decreases the intensity by a factor of 4.
   - work: shure-microphone-techniques-for-live-sound
     page: Proximity effect
     quote: Proximity effect - With unidirectional microphones, bass response

@@ -11,7 +11,7 @@ children: [difficulty-levels, handicaps, reaction-time, dynamic-difficulty, deli
 at: [0.8, 1.3, 0.04]
 sources:
   - work: dill-what-is-game-ai
-    page: "p. 1"
+    page: "p. 3"
     quote: 'Game AI should be about one thing and one thing only: enabling the developers to create a compelling experience for the player.'
   - work: 2k-civ6-manual
     page: "p. 19, Game Difficulty"

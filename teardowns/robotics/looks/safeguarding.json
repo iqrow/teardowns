@@ -1,0 +1,215 @@
+{
+  "look": {
+    "parts": [
+      {"shape":"box","size":[1.9,0.03,1.3],"pos":[0,-0.015,0],"color":"#c9c4b6","material":"matte"},
+      {"shape":"box","size":[0.05,0.8,0.05],"pos":[-0.9,0.4,0.6],"color":"#e8b82e","material":"matte"},
+      {"shape":"box","size":[0.05,0.8,0.05],"pos":[-0.05,0.4,0.6],"color":"#e8b82e","material":"matte"},
+      {"shape":"box","size":[0.05,0.8,0.05],"pos":[0.9,0.4,0.6],"color":"#e8b82e","material":"matte"},
+      {"shape":"box","size":[0.05,0.8,0.05],"pos":[-0.9,0.4,-0.6],"color":"#e8b82e","material":"matte"},
+      {"shape":"box","size":[0.05,0.8,0.05],"pos":[0.9,0.4,-0.6],"color":"#e8b82e","material":"matte"},
+      {
+        "shape": "box",
+        "size": [0.8,0.66,0.012],
+        "pos": [-0.475,0.42,0.6],
+        "rot": [0,0,0],
+        "color": "#7f8792",
+        "material": "matte",
+        "opacity": 0.32
+      },
+      {
+        "shape": "box",
+        "size": [1.75,0.66,0.012],
+        "pos": [0,0.42,-0.6],
+        "rot": [0,0,0],
+        "color": "#7f8792",
+        "material": "matte",
+        "opacity": 0.32
+      },
+      {
+        "shape": "box",
+        "size": [1.15,0.66,0.012],
+        "pos": [-0.9,0.42,0],
+        "rot": [0,90,0],
+        "color": "#7f8792",
+        "material": "matte",
+        "opacity": 0.32
+      },
+      {
+        "shape": "box",
+        "size": [1.15,0.66,0.012],
+        "pos": [0.9,0.42,0],
+        "rot": [0,90,0],
+        "color": "#7f8792",
+        "material": "matte",
+        "opacity": 0.32
+      },
+      {
+        "shape": "box",
+        "size": [0.88,0.66,0.02],
+        "pos": [0.425,0.42,0.6],
+        "color": "#e8b82e",
+        "material": "matte",
+        "opacity": 0.28,
+        "slot": "gate"
+      },
+      {
+        "shape": "cylinder",
+        "radiusTop": 0.13,
+        "radiusBottom": 0.16,
+        "height": 0.18,
+        "pos": [-0.25,0.09,-0.1],
+        "color": "#5b616b",
+        "material": "metal"
+      },
+      {"shape":"box","size":[0.11,0.46,0.11],"pos":[-0.25,0.4,-0.1],"color":"#e07a2d","material":"gloss"},
+      {"shape":"box","size":[0.52,0.09,0.09],"pos":[-0.02,0.62,-0.1],"color":"#e07a2d","material":"gloss"},
+      {"shape":"box","size":[0.07,0.2,0.07],"pos":[0.22,0.52,-0.1],"color":"#5b616b","material":"metal"},
+      {"shape":"box","size":[0.76,0.557,0.02],"pos":[0.45,1.16,0.62],"color":"#5b616b","material":"matte"},
+      {
+        "shape": "plane",
+        "size": [0.74,0.5427],
+        "pos": [0.45,1.16,0.634],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 220\"><rect width=\"300\" height=\"220\" rx=\"12\" fill=\"#f6f4ef\" stroke=\"#1f2430\" stroke-width=\"4\"/><text x=\"150\" y=\"34\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"18\" fill=\"#1f2430\" font-weight=\"700\" text-anchor=\"middle\">Isolator locked off</text><rect x=\"66\" y=\"54\" width=\"168\" height=\"140\" rx=\"8\" fill=\"#c9ccd2\" stroke=\"#1f2430\" stroke-width=\"2.5\"/><circle cx=\"150\" cy=\"116\" r=\"38\" fill=\"#e8b82e\" stroke=\"#1f2430\" stroke-width=\"2.5\"/><rect x=\"110\" y=\"107\" width=\"80\" height=\"18\" rx=\"5\" fill=\"#c8463d\" stroke=\"#1f2430\" stroke-width=\"2.5\"/><text x=\"150\" y=\"70\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"12\" fill=\"#1f2430\" font-weight=\"700\" text-anchor=\"middle\">ON</text><text x=\"90\" y=\"120\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"12\" fill=\"#1f2430\" font-weight=\"700\" text-anchor=\"middle\">OFF</text><g transform=\"translate(196 140) scale(1)\"><path d=\"M-14 0 L-14 -16 A14 14 0 0 1 14 -16 L14 0\" fill=\"none\" stroke=\"#1f2430\" stroke-width=\"7\"/><rect x=\"-22\" y=\"-2\" width=\"44\" height=\"34\" rx=\"5\" fill=\"#c8463d\" stroke=\"#1f2430\" stroke-width=\"2.5\"/><circle cx=\"0\" cy=\"13\" r=\"4\" fill=\"#1f2430\"/></g></svg>",
+        "slot": "device"
+      }
+    ]
+  },
+  "items": {
+    "access-lockoff": {
+      "svg": {
+        "device": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 220\"><rect width=\"300\" height=\"220\" rx=\"12\" fill=\"#f6f4ef\" stroke=\"#1f2430\" stroke-width=\"4\"/><text x=\"150\" y=\"34\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"18\" fill=\"#1f2430\" font-weight=\"700\" text-anchor=\"middle\">Isolator locked off</text><rect x=\"66\" y=\"54\" width=\"168\" height=\"140\" rx=\"8\" fill=\"#c9ccd2\" stroke=\"#1f2430\" stroke-width=\"2.5\"/><circle cx=\"150\" cy=\"116\" r=\"38\" fill=\"#e8b82e\" stroke=\"#1f2430\" stroke-width=\"2.5\"/><rect x=\"110\" y=\"107\" width=\"80\" height=\"18\" rx=\"5\" fill=\"#c8463d\" stroke=\"#1f2430\" stroke-width=\"2.5\"/><text x=\"150\" y=\"70\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"12\" fill=\"#1f2430\" font-weight=\"700\" text-anchor=\"middle\">ON</text><text x=\"90\" y=\"120\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"12\" fill=\"#1f2430\" font-weight=\"700\" text-anchor=\"middle\">OFF</text><g transform=\"translate(196 140) scale(1)\"><path d=\"M-14 0 L-14 -16 A14 14 0 0 1 14 -16 L14 0\" fill=\"none\" stroke=\"#1f2430\" stroke-width=\"7\"/><rect x=\"-22\" y=\"-2\" width=\"44\" height=\"34\" rx=\"5\" fill=\"#c8463d\" stroke=\"#1f2430\" stroke-width=\"2.5\"/><circle cx=\"0\" cy=\"13\" r=\"4\" fill=\"#1f2430\"/></g></svg>"
+      }
+    },
+    "access-key": {
+      "svg": {
+        "device": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 220\"><rect width=\"300\" height=\"220\" rx=\"12\" fill=\"#f6f4ef\" stroke=\"#1f2430\" stroke-width=\"4\"/><text x=\"150\" y=\"34\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"18\" fill=\"#1f2430\" font-weight=\"700\" text-anchor=\"middle\">Key exchange</text><rect x=\"20\" y=\"58\" width=\"124\" height=\"112\" rx=\"6\" fill=\"#c9ccd2\" stroke=\"#1f2430\" stroke-width=\"2.5\"/><text x=\"82\" y=\"80\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"13\" fill=\"#1f2430\" font-weight=\"700\" text-anchor=\"middle\">gate lock</text><rect x=\"44\" y=\"100\" width=\"78\" height=\"34\" rx=\"5\" fill=\"#5a6070\" stroke=\"#1f2430\" stroke-width=\"2\"/><g transform=\"translate(62 116) rotate(0) scale(0.9)\"><circle cx=\"0\" cy=\"0\" r=\"13\" fill=\"#2f6fd6\" stroke=\"#1f2430\" stroke-width=\"2.5\"/><circle cx=\"-3\" cy=\"0\" r=\"4\" fill=\"#f6f4ef\" stroke=\"#1f2430\" stroke-width=\"2\"/><path d=\"M13 -4 L48 -4 L48 12 L41 12 L41 4 L36 4 L36 10 L29 10 L29 4 L13 4 Z\" fill=\"#2f6fd6\" stroke=\"#1f2430\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/></g><text x=\"82\" y=\"156\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"12\" fill=\"#2a4f9e\" font-weight=\"700\" text-anchor=\"middle\">panel key trapped</text><text x=\"82\" y=\"192\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"14\" fill=\"#c8463d\" font-weight=\"700\" text-anchor=\"middle\">no start</text><g transform=\"translate(222 118) scale(2.5)\"><circle cx=\"0\" cy=\"-12\" r=\"7\" fill=\"#b98ad0\" stroke=\"#1f2430\" stroke-width=\"2\"/><path d=\"M-12 12 C-12 -2 12 -2 12 12 Z\" fill=\"#b98ad0\" stroke=\"#1f2430\" stroke-width=\"2\" stroke-linejoin=\"round\"/></g><g transform=\"translate(246 140) rotate(-20) scale(0.8)\"><circle cx=\"0\" cy=\"0\" r=\"13\" fill=\"#e8b82e\" stroke=\"#1f2430\" stroke-width=\"2.5\"/><circle cx=\"-3\" cy=\"0\" r=\"4\" fill=\"#f6f4ef\" stroke=\"#1f2430\" stroke-width=\"2\"/><path d=\"M13 -4 L48 -4 L48 12 L41 12 L41 4 L36 4 L36 10 L29 10 L29 4 L13 4 Z\" fill=\"#e8b82e\" stroke=\"#1f2430\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/></g><text x=\"222\" y=\"176\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"12\" fill=\"#1f2430\" font-weight=\"700\" text-anchor=\"middle\">second key goes</text><text x=\"222\" y=\"192\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"12\" fill=\"#1f2430\" font-weight=\"700\" text-anchor=\"middle\">in with you</text></svg>"
+      }
+    },
+    "access-guard-lock": {
+      "svg": {
+        "device": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 220\"><rect width=\"300\" height=\"220\" rx=\"12\" fill=\"#f6f4ef\" stroke=\"#1f2430\" stroke-width=\"4\"/><text x=\"150\" y=\"34\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"18\" fill=\"#1f2430\" font-weight=\"700\" text-anchor=\"middle\">Guard locking</text><rect x=\"36\" y=\"60\" width=\"60\" height=\"136\" rx=\"4\" fill=\"#c9ccd2\" stroke=\"#1f2430\" stroke-width=\"2.5\"/><rect x=\"116\" y=\"60\" width=\"150\" height=\"136\" rx=\"4\" fill=\"#f7e6b0\" stroke=\"#1f2430\" stroke-width=\"2.5\"/><text x=\"66\" y=\"84\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"13\" fill=\"#1f2430\" font-weight=\"700\" text-anchor=\"middle\">post</text><text x=\"204\" y=\"84\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"13\" fill=\"#1f2430\" font-weight=\"700\" text-anchor=\"middle\">gate</text><rect x=\"48\" y=\"112\" width=\"96\" height=\"18\" rx=\"4\" fill=\"#5a6070\" stroke=\"#1f2430\" stroke-width=\"2.5\"/><circle cx=\"66\" cy=\"160\" r=\"9\" fill=\"#c8463d\" stroke=\"#1f2430\" stroke-width=\"2\"/><text x=\"204\" y=\"144\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"12\" fill=\"#1f2430\" font-weight=\"700\" text-anchor=\"middle\">bolt stays shut</text><text x=\"204\" y=\"160\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"12\" fill=\"#1f2430\" font-weight=\"700\" text-anchor=\"middle\">until the danger</text><text x=\"204\" y=\"176\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"12\" fill=\"#1f2430\" font-weight=\"700\" text-anchor=\"middle\">has stopped</text></svg>"
+      }
+    },
+    "access-gate-switch": {
+      "svg": {
+        "device": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 220\"><rect width=\"300\" height=\"220\" rx=\"12\" fill=\"#f6f4ef\" stroke=\"#1f2430\" stroke-width=\"4\"/><text x=\"150\" y=\"34\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"18\" fill=\"#1f2430\" font-weight=\"700\" text-anchor=\"middle\">Interlocked gate</text><rect x=\"36\" y=\"60\" width=\"60\" height=\"136\" rx=\"4\" fill=\"#c9ccd2\" stroke=\"#1f2430\" stroke-width=\"2.5\"/><path d=\"M140 60 L262 84 L262 196 L140 196 Z\" stroke=\"#1f2430\" stroke-width=\"2.5\" fill=\"#f7e6b0\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"76\" y=\"112\" width=\"26\" height=\"30\" rx=\"3\" fill=\"#1f2430\" stroke=\"none\" stroke-width=\"0\"/><path d=\"M140 127 L124 127\" stroke=\"#1f2430\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"66\" y=\"84\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"13\" fill=\"#1f2430\" font-weight=\"700\" text-anchor=\"middle\">post</text><text x=\"206\" y=\"136\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"12\" fill=\"#1f2430\" font-weight=\"700\" text-anchor=\"middle\">open gate:</text><text x=\"206\" y=\"152\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"12\" fill=\"#c8463d\" font-weight=\"700\" text-anchor=\"middle\">machine stops</text></svg>"
+      },
+      "look": {
+        "parts": [
+          {
+            "shape": "box",
+            "size": [0.88,0.66,0.02],
+            "pos": [0.2374,0.42,0.9604],
+            "color": "#e8b82e",
+            "material": "matte",
+            "opacity": 0.28,
+            "slot": "gate",
+            "rot": [0,-55,0]
+          }
+        ]
+      }
+    },
+    "access-curtain": {
+      "svg": {
+        "device": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 220\"><rect width=\"300\" height=\"220\" rx=\"12\" fill=\"#f6f4ef\" stroke=\"#1f2430\" stroke-width=\"4\"/><text x=\"150\" y=\"34\" font-family=\"Liberation Sans, Arial, sans-serif\" font-size=\"18\" fill=\"#1f2430\" font-weight=\"700\" text-anchor=\"middle\">Light curtain</text><rect x=\"44\" y=\"56\" width=\"26\" height=\"144\" rx=\"4\" fill=\"#e8b82e\" stroke=\"#1f2430\" stroke-width=\"2.5\"/><rect x=\"230\" y=\"56\" width=\"26\" height=\"144\" rx=\"4\" fill=\"#e8b82e\" stroke=\"#1f2430\" stroke-width=\"2.5\"/><path d=\"M72 74 L228 74\" stroke=\"#c8463d\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-dasharray=\"8 5\"/><path d=\"M72 92 L228 92\" stroke=\"#c8463d\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-dasharray=\"8 5\"/><path d=\"M72 110 L134 110\" stroke=\"#c8463d\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-dasharray=\"8 5\"/><path d=\"M72 128 L134 128\" stroke=\"#c8463d\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-dasharray=\"8 5\"/><path d=\"M72 146 L134 146\" stroke=\"#c8463d\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-dasharray=\"8 5\"/><path d=\"M72 164 L134 164\" stroke=\"#c8463d\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-dasharray=\"8 5\"/><path d=\"M72 182 L134 182\" stroke=\"#c8463d\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-dasharray=\"8 5\"/><path d=\"M150 200 L150 132 Q150 120 160 120 L190 120\" stroke=\"#1f2430\" stroke-width=\"20\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M150 200 L150 132 Q150 120 160 120 L190 120\" stroke=\"#e3b58f\" stroke-width=\"15\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"
+      },
+      "look": {
+        "parts": [
+          {
+            "shape": "box",
+            "size": [0.06,0.78,0.06],
+            "pos": [0.03,0.4,0.6],
+            "color": "#e8b82e",
+            "material": "matte",
+            "slot": "gate"
+          },
+          {
+            "shape": "box",
+            "size": [0.06,0.78,0.06],
+            "pos": [0.82,0.4,0.6],
+            "color": "#e8b82e",
+            "material": "matte",
+            "slot": "gate"
+          },
+          {
+            "shape": "cylinder",
+            "radiusTop": 0.006,
+            "radiusBottom": 0.006,
+            "height": 0.75,
+            "pos": [0.425,0.12,0.6],
+            "rot": [0,0,90],
+            "color": "#c8463d",
+            "material": "glow",
+            "slot": "gate"
+          },
+          {
+            "shape": "cylinder",
+            "radiusTop": 0.006,
+            "radiusBottom": 0.006,
+            "height": 0.75,
+            "pos": [0.425,0.22,0.6],
+            "rot": [0,0,90],
+            "color": "#c8463d",
+            "material": "glow",
+            "slot": "gate"
+          },
+          {
+            "shape": "cylinder",
+            "radiusTop": 0.006,
+            "radiusBottom": 0.006,
+            "height": 0.75,
+            "pos": [0.425,0.32,0.6],
+            "rot": [0,0,90],
+            "color": "#c8463d",
+            "material": "glow",
+            "slot": "gate"
+          },
+          {
+            "shape": "cylinder",
+            "radiusTop": 0.006,
+            "radiusBottom": 0.006,
+            "height": 0.75,
+            "pos": [0.425,0.42,0.6],
+            "rot": [0,0,90],
+            "color": "#c8463d",
+            "material": "glow",
+            "slot": "gate"
+          },
+          {
+            "shape": "cylinder",
+            "radiusTop": 0.006,
+            "radiusBottom": 0.006,
+            "height": 0.75,
+            "pos": [0.425,0.52,0.6],
+            "rot": [0,0,90],
+            "color": "#c8463d",
+            "material": "glow",
+            "slot": "gate"
+          },
+          {
+            "shape": "cylinder",
+            "radiusTop": 0.006,
+            "radiusBottom": 0.006,
+            "height": 0.75,
+            "pos": [0.425,0.62,0.6],
+            "rot": [0,0,90],
+            "color": "#c8463d",
+            "material": "glow",
+            "slot": "gate"
+          },
+          {
+            "shape": "cylinder",
+            "radiusTop": 0.006,
+            "radiusBottom": 0.006,
+            "height": 0.75,
+            "pos": [0.425,0.72,0.6],
+            "rot": [0,0,90],
+            "color": "#c8463d",
+            "material": "glow",
+            "slot": "gate"
+          }
+        ]
+      }
+    }
+  }
+}

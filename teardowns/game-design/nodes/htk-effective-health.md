@@ -21,7 +21,8 @@ sources:
     quote: Formula damage reduction = armour ÷ (armour + K); effective HP = health ÷ (1 − damage reduction) = health × (1 + armour ÷ K)
   - work: blizzard-warcraft-iii-armor-and-weapon-types
     page: Damage Reduction or Increases for Armor
-    quote: A unit with 20 armor basically has 55% extra hitpoints -- 100 would become effectively 155.
+    quote: For positive Armor, damage reduction =((armor)*0.06)/(1+0.06*(armor))
+    flag: community mirror; the original page is offline
   - work: calc-hits-to-kill-calculator
     page: Formula; Effective HP; Frequently asked
     quote: Effective HP = HP ÷ (1 − reduction%); 50% reduction doubles the hits required.

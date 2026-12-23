@@ -8,7 +8,7 @@ ask: What changes, at which pace, and what new problem or choice makes the next 
 cues:
   - New capability during play
   - A newly affordable option
-children: [progression-curves, unlock-gates, capability-progression, level-measure]
+children: [progression-curves, unlock-gates, capability-progression, level-measure, failure-penalty]
 at: [-0.55, 0.44, 0.06]
 sources:
   - work: michael-sellers-advanced-game-design-a-systems
