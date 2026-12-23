@@ -20,6 +20,11 @@ cues:
   - Ground, paths, terrain, structures and foliage form one continuous scene
   - Light, shadow and haze separate near and far forms
   - Walkable space remains legible among visual detail
+links:
+  - {to: level-of-detail, rel: see also}
+  - {to: collision, rel: see also}
+  - {to: sky-method, rel: see also}
+  - {to: water, rel: see also}
 variants:
   - label: Style
     items:
@@ -159,7 +164,7 @@ variants:
       - id: top-down
         name: Top-down
         plain: A high view that looks down on the action, used for strategy, tactics and city building.
-        why: A top-down camera is farther from assets, so it can use lower texel density than a close camera.
+        why: "A top-down camera is farther from assets, so it can use lower texel density than a close camera. When it also hardly turns, meshes reduced by an automatic tool (decimation) can be good enough: one artist met few drawbacks."
         sources:
           - work: maxon-texel-density
             page: Texel density
@@ -167,6 +172,8 @@ variants:
           - work: maxon-texel-density
             page: Texel density
             quote: "Top Down (games from which you look at the action from above): e.g. 2.56 or smaller."
+          - work: kostia-perry-harbor-scene
+            quote: "Since it's a top-down project, the limited camera rotation allowed me to benefit from decimation without many drawbacks like overdraw or depth issues."
       - id: fixed-isometric
         name: Fixed isometric
         plain: A locked oblique view that keeps a stable relationship between top, front and side planes.

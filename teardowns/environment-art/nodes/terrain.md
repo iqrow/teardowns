@@ -21,6 +21,7 @@ children:
   - tiling-breakup
   - decals
   - wear
+  - water
 at: [-0.5, 0.15, 0.6]
 links:
   - {to: foliage, rel: see also}
