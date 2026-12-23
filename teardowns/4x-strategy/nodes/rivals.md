@@ -45,7 +45,7 @@ variants:
             quote: "In a multiplayer game, you play against one or more human players.You may do so by taking turns at one computer"
       - id: opp-turn-a-day
         name: "Turn a day"
-        plain: "Players log in, or send a file by email, when it suits them, and the turn moves on when everyone has played or a daily timer runs out. Choose it when the players cannot be online together. At one turn a day, 250 turns take more than eight months, so plan for people who leave: see Absent players."
+        plain: "Players log in, or send a file by email, when it suits them, and the turn moves on when everyone has played or a daily timer runs out. Choose it when the players cannot be online together. A game can take months, so plan for people who leave: see Absent players."
         sources:
           - work: dominions-5-manual
             page: "Playing a PBEM game"

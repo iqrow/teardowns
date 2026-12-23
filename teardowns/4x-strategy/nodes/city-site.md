@@ -33,12 +33,15 @@ variants:
             url: "https://sullla.com/Civ4/RBPB2-7.html"
       - id: role-specialists
         name: "Specialist city"
-        plain: "Feeds citizens who work inside the city, such as scientists and engineers. Choose it for rich farmland. It needs a food surplus, wherever that comes from."
+        plain: "Feeds citizens who work inside the city, such as scientists and priests. Choose it for rich farmland, then build a library or a temple to make room for them. It needs a food surplus, wherever that comes from."
         sources:
           - work: 2k-civ4-manual
             page: "Afterwords by Soren Johnson"
             quote: "A settlement in fertile grasslands with wheat and cattle would allow for a high population encouraging city specialists."
             flag: "that the surplus can come from any source is inferred"
+          - work: 2k-civ4-manual
+            page: "Specialist Display"
+            quote: "for example, the Library allows a city to create two Scientists, and a Temple allows a city to create a Priest."
 sources:
   - work: 2k-civ4-manual
     page: Choosing a City Site

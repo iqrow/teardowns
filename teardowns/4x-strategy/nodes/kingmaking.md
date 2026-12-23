@@ -14,7 +14,7 @@ variants:
     items:
       - id: king-hide
         name: "Hide the standings"
-        plain: "Keep scores or goals partly secret, so fewer players are sure they have lost. A tabletop board shows who is ahead; a computer game can hide it."
+        plain: "Keep scores or goals partly secret, so fewer players are sure they have lost. Choose it for a computer or card game, which can hide them. A tabletop board shows who is ahead."
         sources:
           - work: costikyan-davidson-tabletop
             page: "Lewis Pulsipher, The Three Player Problem, p. 14"
@@ -26,7 +26,7 @@ variants:
             copy: true
       - id: king-small
         name: "Keep each turn small"
-        plain: "Limit how much one player can change in a single turn, so a late gift or attack cannot flip the result. Letting a player gift whole cities works against it."
+        plain: "Limit how much one player can change in a single turn, so a late gift or attack cannot flip the result. Choose it when everyone can see the standings. Letting a player gift whole cities works against it."
         sources:
           - work: costikyan-davidson-tabletop
             page: "Lewis Pulsipher, The Three Player Problem, p. 14"
@@ -36,7 +36,7 @@ variants:
             page: "Part 10"
             quote: "As far as I can tell, he gifted all the cities on the central island to Holy Rome, Sullla."
             url: "https://sullla.com/Civ4/RBPB2-10.html"
-            flag: "that gifts work against the limit is inferred"
+            flag: "when to choose it, and that gifts work against it, are inferred"
       - id: king-embrace
         name: "Build the game on it"
         plain: "Let losing players matter to the end and treat their choice as part of the story. Choose it for groups that care more about the story than about who wins. It is wrong for people who came for a fair contest."
