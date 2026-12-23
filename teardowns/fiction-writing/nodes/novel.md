@@ -41,7 +41,7 @@ variants:
     items:
       - id: genre-thriller
         name: Thriller
-        plain: "A broad genre including murder mystery, detective, suspense, horror, supernatural, action, espionage, true crime, war and adventure. Its hero is under constant attack while she tries to prove who is guilty or stop the next crime. Often the villain is known, where a mystery would keep him hidden."
+        plain: "A broad genre including murder mystery, detective, suspense, horror, supernatural, action, espionage, true crime, war and adventure. Its hero is under constant attack while she tries to prove the villain’s guilt or stop the next crime. Often the villain is known, where a mystery would keep him hidden."
         sources:
           - {work: international-thriller-writers-about-itw, page: About ITW, quote: "This would include (but isn’t limited to) such subjects as murder mystery, detective, suspense, horror, supernatural, action, espionage, true crime, war, adventure, and myriad similar subject areas"}
           - work: david-corbett-the-differences-between-a-crime-mystery-and-thriller

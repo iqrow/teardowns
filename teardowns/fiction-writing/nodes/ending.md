@@ -53,7 +53,7 @@ variants:
             quote: "The Lead sacrifices his objective for a greater good."
       - id: end-open
         name: "Open or bittersweet"
-        plain: "The close is ambiguous or bittersweet. Ambiguity is mostly for literary fiction. Elsewhere, tie up the loose threads."
+        plain: "The close is ambiguous or bittersweet. Ambiguity is mostly for literary fiction. Elsewhere, Writer’s Digest expects the loose threads to be tied up."
         sources:
           - work: scott-francis-the-five-types-of-novel-endings
             page: "list of five"

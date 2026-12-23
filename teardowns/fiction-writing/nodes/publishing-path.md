@@ -13,7 +13,7 @@ variants:
     items:
       - id: path-traditional
         name: Traditional
-        plain: "Usually through an agent. The publisher pays to produce and distribute the book and pays an advance and royalties; you give up some control. The biggest houses want books with mainstream appeal that suit bookshops across the country. Smaller presses take less commercial work and rarely need an agent."
+        plain: "Usually through an agent. The publisher pays to produce and distribute the book, whether or not it pays you an advance; you give up some control. The biggest houses want books with mainstream appeal that suit bookshops across the country. Smaller presses take less commercial work and rarely need an agent."
         sources:
           - work: jane-friedman-the-key-book-publishing-paths-2025
             page: Traditional publishing
