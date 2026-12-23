@@ -22,12 +22,12 @@ variants:
     items:
       - id: fault-freeze
         name: Freeze
-        plain: "The robot stops moving and holds its pose. Its drives may still have power, so it is not safe to walk up to. Choose it when the robot can stand still safely and someone can take over. It is wrong for a drone that is flying itself and has no position estimate at all: PX4 makes it descend."
+        plain: "The robot stops moving and holds its pose. Its drives may still have power and no safety function is watching the stop, so it is not safe to walk up to. Choose it when the robot can stand still safely and someone can take over. It is wrong for a drone that is flying itself and has no position estimate at all: PX4 makes it descend."
         sources:
           - work: c-g-atkeson-et-al-what-happened-at-the-darpa
             page: p. 5
             quote: "We found that simply stopping what the robot was doing gave the remote operator enough time to successfully intervene"
-            flag: the warning about live drives is inferred
+            flag: the warning about live drives and the unwatched stop is inferred
           - work: px4-safety-failsafe-configuration
             quote: "PX4 instead attempts Return mode (needs a valid global position and home position), falling back to Land mode (needs a local position estimate), and finally to Descend mode (MC) if no position estimate is available at all."
       - id: fault-retry

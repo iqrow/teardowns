@@ -48,7 +48,7 @@ variants:
             flag: author preprint
       - id: drive-legged
         name: Legs
-        plain: Legged bases place feet and shift body balance to cross terrain that wheels may not traverse; Spot is a four-legged example. Choose legs for ground that stops wheels, and compare them with tracks there. On flat floors with little debris, robots that combined legs and wheels did well at the DARPA Robotics Challenge. A two-legged robot has a higher centre of mass and smaller support than a wheeled or four-legged one, so a fall is more likely to damage it.
+        plain: Legged bases place feet and shift body balance to cross terrain that wheels may not traverse; Spot is a four-legged example. Choose legs for ground that stops wheels, and compare them with tracks there. On flat floors with little debris, robots that combined legs and wheels did well at the DARPA Robotics Challenge. A two-legged robot usually has a higher centre of mass and smaller support than a wheeled or four-legged one, so a fall is more likely to damage it.
         why: A base that places feet and shifts body balance across terrain wheels may not traverse defines it; Spot is one example.
         sources:
           - work: boston-dynamics-spot
@@ -62,10 +62,11 @@ variants:
             quote: "Compared to wheeled and quadruped robots, bipedal humanoids usually have higher centers of mass and a smaller support region, which results in a smaller stability margin and a higher risk of hardware damage when falling."
       - id: drive-tracked
         name: Tracks
-        plain: A belt runs round the wheels on each side, so the base rests on a long strip of ground. Choose it for stairs and rough ground. Quince, a robot used inside the Fukushima Daiichi reactor buildings, has wide body tracks and four swivelling arms that carry tracks too. Tracks skid when they turn, so counting their turns gives a poor position.
+        plain: A belt runs round the wheels on each side, so the base rests on a long strip of ground. Consider it for rough ground and stairs. Quince, a robot used inside the Fukushima Daiichi reactor buildings, manages both with wide body tracks and four swivelling arms that carry tracks too. Tracks skid when the robot steers, so measuring how far each belt has run gives a poor position.
         sources:
           - work: nuclear-engineering-international-exploring-inside
             quote: "is able to navigate rough terrain and climb stairs with wide caterpillar tracks on its body and four independently-adjustable swivelling ‘legs’, which are also mounted with tracks."
+            flag: the choice is inferred from this one robot
           - work: kevin-m-lynch-and-frank-c-park-modern-robotics
             url: https://hades.mech.northwestern.edu/images/7/7f/MR.pdf
             page: Ch. 13

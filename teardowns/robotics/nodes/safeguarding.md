@@ -2,7 +2,7 @@
 term: Safeguards and cell access
 aka: [guarding, safety fence, interlock, light curtain, lockout, key exchange, robot cage]
 kind: part
-plain: Safeguards keep people out of reach of a hazard or stop the machine when someone comes in. People still have to go in, to clear a jam or to recover the robot, so the way in is part of the design. A gate that a whole person can pass through must open easily from the inside, with or without power.
+plain: Safeguards keep people out of reach of a hazard or stop the machine when someone comes in. People still have to go in, to clear a jam or to recover the robot, so the way in is part of the design. Nobody should be able to get shut inside without a way to call for help. One company's robot rules say a gate that a whole person can pass through must unlock easily from the inside, with or without power.
 does: It separates people from a moving robot and controls how the robot starts again after someone has been inside. Closing the gate must not restart the robot by itself.
 ask: While a person is inside the cell, what stops somebody else from starting the robot?
 cues:
@@ -22,7 +22,7 @@ variants:
     items:
       - id: access-lockoff
         name: Isolate and lock off
-        plain: The main power is cut and the isolator is locked in the off position. Every other energy source is cut and released too, such as compressed air, springs and a raised arm. Choose it for maintenance, and for any entry that does not need the machine powered. Cutting the control circuit is not normally enough.
+        plain: The main power is cut and the isolator is locked in the off position. Every other energy source is cut too, and any stored energy is made safe, such as compressed air, springs and a raised arm. Choose it for maintenance, and for any entry that does not need the machine powered. Cutting the control circuit is not normally enough.
         sources:
           - work: hse-hierarchy-of-risk-reduction-measures
             page: Safe isolation procedure
@@ -39,6 +39,9 @@ variants:
           - work: supply-of-machinery-safety-regulations-2008
             page: Annex I, 1.6.3 Isolation of energy sources
             quote: "They must be capable of being locked if reconnection could endanger persons."
+          - work: supply-of-machinery-safety-regulations-2008
+            page: Annex I, 1.6.3 Isolation of energy sources
+            quote: "After the energy is cut off, it must be possible to dissipate normally any energy remaining or stored in the circuits of the machinery without risk to persons."
       - id: access-key
         name: Key exchange
         plain: A key from the control panel opens the gate and stays trapped there. That frees a second key, which the person carries inside. The machine cannot restart until the second key is back and the panel key is released. Choose it when a person goes right inside, because that person controls the restart. For maintenance the isolator is still locked off.
@@ -112,6 +115,14 @@ sources:
   - work: supply-of-machinery-safety-regulations-2008
     page: Annex I, 1.2.2 Control devices
     quote: "From each control position, the operator must be able to ensure that no-one is in the danger zones, or the control system must be designed and constructed in such a way that starting is prevented while someone is in the danger zone."
+    flag: where neither is possible, 1.2.2 requires a warning signal before starting, with time to leave or to prevent the start
+  - work: supply-of-machinery-safety-regulations-2008
+    page: Annex I, 1.2.3 Starting
+    quote: "It must be possible to start machinery only by voluntary actuation of a control device provided for the purpose."
+    flag: 1.2.3 applies this to restarts too, but allows an automatic restart in automatic mode where that creates no hazard
+  - work: supply-of-machinery-safety-regulations-2008
+    page: Annex I, 1.5.14
+    quote: "Machinery must be designed, constructed or fitted with a means of preventing a person from being enclosed within it or, if that is impossible, with a means of summoning help."
 unverified: No safety distance, stopping time or performance level is given here. Each depends on the cell's risk assessment and the standards that apply to it.
 deeper: The next level would hold fixed guards, safety distance, muting, enabling devices, manual reset, escape release and validation of each interlock.
 ---

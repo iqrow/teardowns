@@ -43,6 +43,8 @@ variants:
             quote: "Measurements of this type can arise from a lower-level dead-reckoning method such as wheel odometry, visual odometry, or inertial sensing."
             flag: author PDF
           - work: marco-tranzatto-mihir-dharmadhikari-lukas
+            quote: "it only illuminated the nearby structure and effectively missed regions further away. Such areas posed a challenge for visual odometry estimation"
+          - work: marco-tranzatto-mihir-dharmadhikari-lukas
             quote: "b) visual obscurants (e.g., smoke and dust), c) lack of visual texture"
           - work: marco-tranzatto-mihir-dharmadhikari-lukas
             quote: "The artificial smoke introduced many incorrect feature detections for visual tracking and led to the loss of good visual landmarks in the scene."
