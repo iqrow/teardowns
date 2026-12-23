@@ -1,0 +1,44 @@
+{
+  "look": {
+    "parts": [
+      {
+        "slot": "screen",
+        "shape": "plane",
+        "size": [
+          1.5,
+          0.9
+        ],
+        "material": "screen",
+        "color": "#243747",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 180\"><rect x=\"6\" y=\"6\" width=\"288\" height=\"168\" rx=\"12\" fill=\"#1b2938\" stroke=\"#8fe0cf\" stroke-width=\"4\"/><rect x=\"8\" y=\"118\" width=\"284\" height=\"52\" fill=\"#2c4636\"/><circle cx=\"70\" cy=\"104\" r=\"5.5\" fill=\"#d9c9a3\"/><rect x=\"64\" y=\"110\" width=\"12\" height=\"16\" rx=\"3\" fill=\"#f4c542\"/><circle cx=\"190\" cy=\"116\" r=\"15\" fill=\"#f4c542\" stroke=\"#a87a1c\" stroke-width=\"3\"/><text x=\"190\" y=\"122\" text-anchor=\"middle\" fill=\"#7a5510\" font-family=\"sans-serif\" font-size=\"18\" font-weight=\"700\">$</text><path d=\"M178 34h24v36h16l-28 28-28-28h16z\" fill=\"#e26f62\" stroke=\"#fff\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"
+      }
+    ]
+  },
+  "items": {
+    "teach-by-doing-once": {
+      "svg": {
+        "screen": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 180\"><rect x=\"6\" y=\"6\" width=\"288\" height=\"168\" rx=\"12\" fill=\"#1b2938\" stroke=\"#8fe0cf\" stroke-width=\"4\"/><rect x=\"8\" y=\"118\" width=\"284\" height=\"52\" fill=\"#2c4636\"/><circle cx=\"70\" cy=\"104\" r=\"5.5\" fill=\"#d9c9a3\"/><rect x=\"64\" y=\"110\" width=\"12\" height=\"16\" rx=\"3\" fill=\"#f4c542\"/><circle cx=\"190\" cy=\"116\" r=\"15\" fill=\"#f4c542\" stroke=\"#a87a1c\" stroke-width=\"3\"/><text x=\"190\" y=\"122\" text-anchor=\"middle\" fill=\"#7a5510\" font-family=\"sans-serif\" font-size=\"18\" font-weight=\"700\">$</text><path d=\"M178 34h24v36h16l-28 28-28-28h16z\" fill=\"#e26f62\" stroke=\"#fff\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"
+      }
+    },
+    "teach-safe-then-harder": {
+      "svg": {
+        "screen": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 180\"><rect x=\"6\" y=\"6\" width=\"288\" height=\"168\" rx=\"12\" fill=\"#1b2938\" stroke=\"#8fe0cf\" stroke-width=\"4\"/><rect x=\"20\" y=\"40\" width=\"80\" height=\"86\" rx=\"5\" fill=\"#22384a\" stroke=\"#54677d\" stroke-width=\"2\"/><rect x=\"22\" y=\"108\" width=\"76\" height=\"16\" fill=\"#2c4636\"/><circle cx=\"44\" cy=\"86\" r=\"5.5\" fill=\"#d9c9a3\"/><rect x=\"38\" y=\"92\" width=\"12\" height=\"16\" rx=\"3\" fill=\"#f4c542\"/><path d=\"M76 92v8h12v6h-18v-14z\" fill=\"#f4c542\" stroke=\"#f4c542\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"60\" y=\"146\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"sans-serif\" font-size=\"12\">safe</text><rect x=\"110\" y=\"40\" width=\"80\" height=\"86\" rx=\"5\" fill=\"#22384a\" stroke=\"#54677d\" stroke-width=\"2\"/><rect x=\"112\" y=\"108\" width=\"26\" height=\"16\" fill=\"#2c4636\"/><rect x=\"162\" y=\"108\" width=\"26\" height=\"16\" fill=\"#2c4636\"/><circle cx=\"124\" cy=\"86\" r=\"5.5\" fill=\"#d9c9a3\"/><rect x=\"118\" y=\"92\" width=\"12\" height=\"16\" rx=\"3\" fill=\"#f4c542\"/><path d=\"M128 82C140 62 158 62 170 84\" fill=\"none\" stroke=\"#f4c542\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-dasharray=\"5 5\"/><text x=\"150\" y=\"146\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"sans-serif\" font-size=\"12\">one gap</text><rect x=\"200\" y=\"40\" width=\"80\" height=\"86\" rx=\"5\" fill=\"#22384a\" stroke=\"#54677d\" stroke-width=\"2\"/><rect x=\"202\" y=\"108\" width=\"26\" height=\"16\" fill=\"#2c4636\"/><rect x=\"252\" y=\"108\" width=\"26\" height=\"16\" fill=\"#2c4636\"/><circle cx=\"214\" cy=\"86\" r=\"5.5\" fill=\"#d9c9a3\"/><rect x=\"208\" y=\"92\" width=\"12\" height=\"16\" rx=\"3\" fill=\"#f4c542\"/><path d=\"M218 82C230 62 248 62 260 84\" fill=\"none\" stroke=\"#f4c542\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-dasharray=\"5 5\"/><circle cx=\"264\" cy=\"99\" r=\"9\" fill=\"#e26f62\"/><circle cx=\"261\" cy=\"97\" r=\"2\" fill=\"#1b2938\"/><circle cx=\"267\" cy=\"97\" r=\"2\" fill=\"#1b2938\"/><text x=\"240\" y=\"146\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"sans-serif\" font-size=\"12\">gap and enemy</text></svg>"
+      }
+    },
+    "teach-hint-when-stuck": {
+      "svg": {
+        "screen": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 180\"><rect x=\"6\" y=\"6\" width=\"288\" height=\"168\" rx=\"12\" fill=\"#1b2938\" stroke=\"#8fe0cf\" stroke-width=\"4\"/><rect x=\"18\" y=\"34\" width=\"124\" height=\"100\" rx=\"6\" fill=\"#22384a\" stroke=\"#54677d\" stroke-width=\"3\"/><rect x=\"20\" y=\"112\" width=\"120\" height=\"20\" fill=\"#2c4636\"/><circle cx=\"48\" cy=\"90\" r=\"5.5\" fill=\"#d9c9a3\"/><rect x=\"42\" y=\"96\" width=\"12\" height=\"16\" rx=\"3\" fill=\"#f4c542\"/><path d=\"M101 60L107.8 66.8L119 53.2\" fill=\"none\" stroke=\"#78d6a8\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"80\" y=\"152\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"sans-serif\" font-size=\"12\">got it: no hint</text><rect x=\"158\" y=\"34\" width=\"124\" height=\"100\" rx=\"6\" fill=\"#22384a\" stroke=\"#54677d\" stroke-width=\"3\"/><rect x=\"160\" y=\"112\" width=\"120\" height=\"20\" fill=\"#2c4636\"/><circle cx=\"250\" cy=\"90\" r=\"5.5\" fill=\"#d9c9a3\"/><rect x=\"244\" y=\"96\" width=\"12\" height=\"16\" rx=\"3\" fill=\"#f4c542\"/><path d=\"M171 53L185 67M185 53L171 67\" fill=\"none\" stroke=\"#e26f62\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"172\" y=\"74\" width=\"64\" height=\"24\" rx=\"6\" fill=\"#f4f1e6\"/><path d=\"M232 90l12 6-14 2z\" fill=\"#f4f1e6\" stroke=\"#f4f1e6\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"204\" y=\"91\" text-anchor=\"middle\" fill=\"#1b2938\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\">Go left</text><text x=\"220\" y=\"152\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"sans-serif\" font-size=\"12\">wrong way: hint</text></svg>"
+      }
+    },
+    "teach-by-gate": {
+      "svg": {
+        "screen": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 180\"><rect x=\"6\" y=\"6\" width=\"288\" height=\"168\" rx=\"12\" fill=\"#1b2938\" stroke=\"#8fe0cf\" stroke-width=\"4\"/><rect x=\"20\" y=\"138\" width=\"260\" height=\"22\" fill=\"#2c4636\"/><rect x=\"158\" y=\"62\" width=\"30\" height=\"76\" rx=\"2\" fill=\"#6b5a48\" stroke=\"#f4c542\" stroke-width=\"2\"/><circle cx=\"90\" cy=\"116\" r=\"5.5\" fill=\"#d9c9a3\"/><rect x=\"84\" y=\"122\" width=\"12\" height=\"16\" rx=\"3\" fill=\"#f4c542\"/><path d=\"M94 112Q118 74 138 86\" fill=\"none\" stroke=\"#54677d\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-dasharray=\"5 5\"/><path d=\"M138 86Q172 -6 214 134\" fill=\"none\" stroke=\"#78d6a8\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-dasharray=\"5 5\"/><path d=\"M215.9 125.2L214 134L207.6 127.7\" fill=\"none\" stroke=\"#78d6a8\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"138\" cy=\"86\" r=\"5\" fill=\"#78d6a8\"/><text x=\"206\" y=\"56\" text-anchor=\"start\" fill=\"#78d6a8\" font-family=\"sans-serif\" font-size=\"12\">double jump</text><text x=\"84\" y=\"70\" text-anchor=\"middle\" fill=\"#91b5c9\" font-family=\"sans-serif\" font-size=\"12\">one jump</text></svg>"
+      }
+    },
+    "teach-in-words": {
+      "svg": {
+        "screen": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 180\"><rect x=\"6\" y=\"6\" width=\"288\" height=\"168\" rx=\"12\" fill=\"#1b2938\" stroke=\"#8fe0cf\" stroke-width=\"4\"/><rect x=\"8\" y=\"118\" width=\"284\" height=\"52\" fill=\"#2c4636\"/><circle cx=\"80\" cy=\"104\" r=\"5.5\" fill=\"#d9c9a3\"/><rect x=\"74\" y=\"110\" width=\"12\" height=\"16\" rx=\"3\" fill=\"#f4c542\"/><path d=\"M90 100C108 60 158 56 178 92\" fill=\"none\" stroke=\"#f4c542\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-dasharray=\"6 6\"/><path d=\"M177.9 83L178 92L170.4 87.2\" fill=\"none\" stroke=\"#f4c542\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"156\" y=\"96\" width=\"64\" height=\"24\" fill=\"#6b5a48\"/><rect x=\"72\" y=\"18\" width=\"156\" height=\"30\" rx=\"8\" fill=\"#0d151d\" stroke=\"#8fe0cf\" stroke-width=\"2\"/><text x=\"150\" y=\"39\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"700\">Press A to jump</text></svg>"
+      }
+    }
+  }
+}

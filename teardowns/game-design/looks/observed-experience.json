@@ -3,11 +3,42 @@
     "parts": [
       {
         "shape": "plane",
-        "size": [1.45,0.9],
+        "size": [
+          1.45,
+          0.9
+        ],
         "material": "screen",
         "color": "#253747",
-        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 180\"><rect x=\"10\" y=\"10\" width=\"270\" height=\"160\" rx=\"12\" fill=\"#1b2938\" stroke=\"#d7ae67\" stroke-width=\"6\"/><path d=\"M34 41h112M34 70h176M34 99h142M34 128h102\" stroke=\"#b9d5d9\" stroke-width=\"8\" stroke-linecap=\"round\"/><circle cx=\"226\" cy=\"64\" r=\"25\" fill=\"#de8266\"/><path d=\"M208 114q18-24 36 0\" fill=\"#de8266\"/><path d=\"M183 31l10 16 19-4-14 14 5 20-18-11-17 11 5-20-14-14 19 4z\" fill=\"#e26f62\" stroke=\"#fff\" stroke-width=\"4\"/><path d=\"M211 132h38\" stroke=\"#f5d27e\" stroke-width=\"6\"/><text x=\"145\" y=\"154\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"sans-serif\" font-size=\"15\">OBSERVED / SURPRISES</text></svg>"
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 180\"><rect x=\"10\" y=\"10\" width=\"270\" height=\"160\" rx=\"12\" fill=\"#1b2938\" stroke=\"#d7ae67\" stroke-width=\"6\"/><path d=\"M34 41h112M34 70h176M34 99h142M34 128h102\" stroke=\"#b9d5d9\" stroke-width=\"8\" stroke-linecap=\"round\"/><circle cx=\"226\" cy=\"64\" r=\"25\" fill=\"#de8266\"/><path d=\"M208 114q18-24 36 0\" fill=\"#de8266\"/><path d=\"M183 31l10 16 19-4-14 14 5 20-18-11-17 11 5-20-14-14 19 4z\" fill=\"#e26f62\" stroke=\"#fff\" stroke-width=\"4\"/><path d=\"M211 132h38\" stroke=\"#f5d27e\" stroke-width=\"6\"/><text x=\"145\" y=\"154\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"sans-serif\" font-size=\"15\">OBSERVED / SURPRISES</text></svg>",
+        "slot": "board"
       }
     ]
+  },
+  "items": {
+    "evidence-watching": {
+      "svg": {
+        "board": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 180\"><rect x=\"6\" y=\"6\" width=\"278\" height=\"168\" rx=\"12\" fill=\"#1b2938\" stroke=\"#d7ae67\" stroke-width=\"4\"/><rect x=\"28\" y=\"54\" width=\"84\" height=\"56\" rx=\"5\" fill=\"#0d151d\" stroke=\"#91b5c9\" stroke-width=\"3\"/><path d=\"M38 98l18-20 14 12 16-22 16 18\" fill=\"none\" stroke=\"#78d6a8\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"150\" cy=\"80\" r=\"14\" fill=\"#de8266\"/><path d=\"M130 118q20-32 40 0\" fill=\"#de8266\" stroke=\"#de8266\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"238\" cy=\"80\" r=\"14\" fill=\"#89b8c9\"/><path d=\"M218 118q20-32 40 0\" fill=\"#89b8c9\" stroke=\"#89b8c9\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M218 74C204 60 188 60 174 72\" fill=\"none\" stroke=\"#f4c542\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-dasharray=\"5 5\"/><path d=\"M182.8 70.1L174 72L177.2 63.6\" fill=\"none\" stroke=\"#f4c542\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"150\" y=\"142\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"sans-serif\" font-size=\"12\">player</text><text x=\"238\" y=\"142\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"sans-serif\" font-size=\"12\">watcher</text></svg>"
+      }
+    },
+    "evidence-thinking-aloud": {
+      "svg": {
+        "board": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 180\"><rect x=\"6\" y=\"6\" width=\"278\" height=\"168\" rx=\"12\" fill=\"#1b2938\" stroke=\"#d7ae67\" stroke-width=\"4\"/><rect x=\"28\" y=\"74\" width=\"84\" height=\"56\" rx=\"5\" fill=\"#0d151d\" stroke=\"#91b5c9\" stroke-width=\"3\"/><path d=\"M38 118l18-20 14 12 16-22 16 18\" fill=\"none\" stroke=\"#78d6a8\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"160\" cy=\"104\" r=\"14\" fill=\"#de8266\"/><path d=\"M140 142q20-32 40 0\" fill=\"#de8266\" stroke=\"#de8266\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"168\" y=\"34\" width=\"98\" height=\"34\" rx=\"8\" fill=\"#f4f1e6\"/><path d=\"M178 66l-6 14 20-12z\" fill=\"#f4f1e6\" stroke=\"#f4f1e6\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"217\" y=\"56\" text-anchor=\"middle\" fill=\"#1b2938\" font-family=\"sans-serif\" font-size=\"13\">“Where now?”</text><text x=\"160\" y=\"162\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"sans-serif\" font-size=\"12\">playing and talking</text></svg>"
+      }
+    },
+    "evidence-asking-after": {
+      "svg": {
+        "board": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 180\"><rect x=\"6\" y=\"6\" width=\"278\" height=\"168\" rx=\"12\" fill=\"#1b2938\" stroke=\"#d7ae67\" stroke-width=\"4\"/><circle cx=\"70\" cy=\"84\" r=\"14\" fill=\"#de8266\"/><path d=\"M50 122q20-32 40 0\" fill=\"#de8266\" stroke=\"#de8266\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"140\" y=\"30\" width=\"112\" height=\"120\" rx=\"6\" fill=\"#e6e0cc\" stroke=\"#dca56a\" stroke-width=\"4\"/><text x=\"196\" y=\"52\" text-anchor=\"middle\" fill=\"#1b2938\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\">After play</text><circle cx=\"158\" cy=\"76\" r=\"5\" fill=\"none\" stroke=\"#6a7080\" stroke-width=\"3\"/><path d=\"M172 76h62\" fill=\"none\" stroke=\"#6a7080\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"158\" cy=\"100\" r=\"5\" fill=\"none\" stroke=\"#6a7080\" stroke-width=\"3\"/><path d=\"M172 100h62\" fill=\"none\" stroke=\"#6a7080\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"158\" cy=\"124\" r=\"5\" fill=\"none\" stroke=\"#6a7080\" stroke-width=\"3\"/><path d=\"M172 124h62\" fill=\"none\" stroke=\"#6a7080\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"158\" cy=\"100\" r=\"3\" fill=\"#e26f62\"/></svg>"
+      }
+    },
+    "evidence-counting": {
+      "svg": {
+        "board": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 180\"><rect x=\"6\" y=\"6\" width=\"278\" height=\"168\" rx=\"12\" fill=\"#1b2938\" stroke=\"#d7ae67\" stroke-width=\"4\"/><path d=\"M40 136H250\" fill=\"none\" stroke=\"#91b5c9\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"52\" y=\"114\" width=\"26\" height=\"22\" rx=\"3\" fill=\"#4b7995\"/><rect x=\"92\" y=\"102\" width=\"26\" height=\"34\" rx=\"3\" fill=\"#4b7995\"/><rect x=\"132\" y=\"108\" width=\"26\" height=\"28\" rx=\"3\" fill=\"#4b7995\"/><rect x=\"172\" y=\"48\" width=\"26\" height=\"88\" rx=\"3\" fill=\"#e26f62\"/><rect x=\"212\" y=\"96\" width=\"26\" height=\"40\" rx=\"3\" fill=\"#4b7995\"/><text x=\"145\" y=\"156\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"sans-serif\" font-size=\"13\">deaths in each level</text><text x=\"185\" y=\"38\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"sans-serif\" font-size=\"10\"></text></svg>"
+      }
+    },
+    "evidence-comparing": {
+      "svg": {
+        "board": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 180\"><rect x=\"6\" y=\"6\" width=\"278\" height=\"168\" rx=\"12\" fill=\"#1b2938\" stroke=\"#d7ae67\" stroke-width=\"4\"/><rect x=\"30\" y=\"40\" width=\"104\" height=\"80\" rx=\"5\" fill=\"#22384a\" stroke=\"#78d6a8\" stroke-width=\"3\"/><rect x=\"156\" y=\"40\" width=\"104\" height=\"80\" rx=\"5\" fill=\"#22384a\" stroke=\"#f4c542\" stroke-width=\"3\"/><text x=\"82\" y=\"34\" text-anchor=\"middle\" fill=\"#78d6a8\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"700\">A</text><text x=\"208\" y=\"34\" text-anchor=\"middle\" fill=\"#f4c542\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"700\">B</text><rect x=\"38\" y=\"100\" width=\"88\" height=\"12\" fill=\"#2c4636\"/><rect x=\"164\" y=\"100\" width=\"88\" height=\"12\" fill=\"#2c4636\"/><circle cx=\"60\" cy=\"78\" r=\"5.5\" fill=\"#d9c9a3\"/><rect x=\"54\" y=\"84\" width=\"12\" height=\"16\" rx=\"3\" fill=\"#f4c542\"/><circle cx=\"186\" cy=\"78\" r=\"5.5\" fill=\"#d9c9a3\"/><rect x=\"180\" y=\"84\" width=\"12\" height=\"16\" rx=\"3\" fill=\"#f4c542\"/><rect x=\"94\" y=\"84\" width=\"16\" height=\"16\" rx=\"2\" fill=\"#6b5a48\"/><rect x=\"220\" y=\"68\" width=\"16\" height=\"32\" rx=\"2\" fill=\"#6b5a48\"/><text x=\"145\" y=\"146\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"sans-serif\" font-size=\"13\">one thing differs</text></svg>"
+      }
+    }
   }
 }

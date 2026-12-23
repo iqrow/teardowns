@@ -16,7 +16,7 @@ sources:
   - work: joshue-labs-time-to-kill-calculator
     quote: Estimate hits to kill and time to kill from target health, hit damage, attack rate, hit chance, mitigation and target regeneration.
     flag: anonymous calculator
-  - work: alex-sulman-improving-the-battlefield-1-weapon
-    quote: All SMGs now require a maximum of 4 bullets to kill any target within 12 meters.
+  - work: mp1st-battlefield-1-weapon-balance-patch-notes
+    quote: you will see an overall reduction in the number of bullets required to kill a target at a weapons ideal engagement range
 deeper: A next level would hold the row and column schema, condition snapshots, and a reproducible sheet or script that regenerates every cell from roster stats.
 ---

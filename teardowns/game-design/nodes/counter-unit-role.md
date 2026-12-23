@@ -45,8 +45,9 @@ variants:
         name: Objective specialist
         plain: Captures, builds, transports or defends the objective even when it is not the best direct combatant.
         sources:
-          - work: electronic-arts-battlefield-vs-the-company
-            quote: While others are playing with boards and nails, as Support you’re building advanced Fortifications and machine gun emplacements. … You can give your squad better firing positions, a safe spot to reload, and the best chance to capture a point
+          - work: xbox-wire-assault-and-support-class-battlefield-v
+            page: Support Class Overview
+            quote: They make building advanced Fortifications, and machine gun emplacements look easy. And when it comes to keeping their teammates resupplied between objectives, nobody can beat the Support Class.
 sources:
   - work: brandon-casteel-in-defense-of-hard-counters-in
     page: Attribute Design vs Bonuses and Penalties; The ideal design of a unit performs some unique function

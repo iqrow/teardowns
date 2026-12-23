@@ -9,7 +9,7 @@ cues:
   - A press, move or select
   - Movement, aiming, building or choosing
   - Input followed by an effect
-children: [decision-window]
+children: [decision-window, game-feel]
 at: [-0.6, 0, 0]
 sources:
   - work: robin-hunicke-marc-leblanc-and-robert-zubek-mda

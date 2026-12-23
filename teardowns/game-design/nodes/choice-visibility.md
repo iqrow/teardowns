@@ -1,6 +1,6 @@
 ---
 term: Information visibility
-aka: ["shown, hinted or hidden"]
+aka: ["shown, hinted or hidden", telegraphing, enemy intent, showing the odds]
 kind: knob
 plain: Visibility rules determine which relevant facts are public, privately known, hinted at or hidden. A deterministic game can still have uncertainty because the opponent's state or intentions are unknown.
 does: Sets what kind of inference, scouting or bluffing the choice requires.
@@ -19,21 +19,28 @@ variants:
     items:
       - id: choice-visible-fact
         name: Explicit
-        plain: Show the fact directly, such as current ammunition or legal moves.
+        plain: "Show the fact directly, such as ammunition, legal moves or the odds of a hit. Choose it when a mistake costs a lot, or when people judge the fact badly on their own. Slay the Spire began with hidden enemy moves and changed to showing them, because hiding them sat badly with losing the whole run."
         sources:
           - work: daniel-cook-building-tight-game-systems-of-cause
             page: "Hidden information: visible sequences and Triple Town movement opportunities"
             quote: A clear signal of effect that is related to the cause.
+          - work: wikipedia-slay-the-spire
+            quote: Originally, enemies did not show their next intended action as is common to most turn-based role-playing video games, but this design did not mesh well with the roguelike nature of permadeath.
+          - work: soren-johnson-playing-the-odds
+            page: Showing the Odds
+            quote: Because humans have such a hard time estimating probability accurately, helping them make a smart decision can improve the experience immensely.
       - id: choice-clued-fact
         name: Clued
-        plain: Give indirect evidence, such as footsteps suggesting an unseen enemy's position.
+        plain: "Give indirect evidence, such as footsteps suggesting an unseen enemy's position. Choose it when working the fact out is the fun. If players cannot link the clue to its cause, they take the result for chance."
         sources:
           - work: daniel-cook-building-tight-game-systems-of-cause
             page: "Strength of Feedback: multiplayer FPS footsteps"
-            quote: A game like Mastermind is entirely about a hidden code
+            quote: A game like Mastermind is entirely about a hidden code that must be carefully deciphered via indirect clues.
+          - work: daniel-cook-building-tight-game-systems-of-cause
+            quote: Players were convinced that the game was completely random
       - id: choice-hidden-fact
         name: Concealed
-        plain: Withhold a fact such as an opponent's intended action; let prediction, discovery or bluffing matter.
+        plain: "Withhold a fact such as an opponent's intended action; let prediction, discovery or bluffing matter. Choose it when people face each other and guessing is part of the contest. A rule that players must know is the wrong thing to hide."
         sources:
           - work: daniel-cook-building-tight-game-systems-of-cause
             page: Hidden information; Social Complexity

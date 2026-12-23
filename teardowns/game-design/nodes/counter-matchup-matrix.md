@@ -27,8 +27,9 @@ variants:
         sources:
           - work: ramses-jelsma-the-logic-behind-violence-a-primer
             quote: The aspects that define how a player interacts with meaningful choice are the players’ knowledge and execution.
-          - work: alex-sulman-improving-the-battlefield-1-weapon
-            quote: These encounters remain mostly unchanged. These classes are opposite extremes; the winner of the engagement will usually come down to range.
+          - work: mp1st-battlefield-1-weapon-balance-patch-notes
+            page: "Improved weapon balance: Assault against Scout"
+            quote: These classes are opposite extremes; the winner of the engagement will usually come down to range
       - id: matrix-resistant
         name: Resistant
         plain: The target blunts the listed counter and stays useful long enough to create value; the advantage is conditional rather than decisive.
