@@ -17,7 +17,7 @@ variants:
     items:
       - id: soft-counter
         name: Soft counter
-        plain: "An advantage that changes the odds while positioning, timing, support or execution can still reverse the exchange. Choose it for small fights and the early game, where control of the units should decide. In large battles it can fade, and the side with more total health and damage simply wins."
+        plain: "An advantage that changes the odds while positioning, timing, support or execution can still reverse the exchange. Choose it for the early game and small fights, where a hard counter feels worst. In large battles it can fade, and the side with more total health and damage simply wins."
         sources:
           - work: ian-schreiber-level-9-intransitive-mechanics
             page: Solutions to intransitive mechanics; Solving RPS with Incomplete Wins
@@ -26,15 +26,15 @@ variants:
             page: What is a Hard Counter?; Soft Counters and the HP Problem
             quote: Marines and Banelings are a 'soft counter' to each other, since Marines can and do come out on top in this relationship based on the player's control over their units.
           - work: brandon-casteel-in-defense-of-hard-counters-in
-            page: Soft Counters and the HP Problem
-            quote: the baseline assumption is that if cost efficiency is more equal between units, then other things like positioning and micro can come more into play
+            page: Downsides and Tradeoffs
+            quote: With harder counter systems, it's smaller combat situations that tend to feel the worst.
             flag: about real-time strategy games
           - work: brandon-casteel-in-defense-of-hard-counters-in
             page: Soft Counters and the HP Problem
             quote: tends to break down a bit, especially with large numbers of units in play, towards a place where whichever side has the most overall health and damage in the combat will just win.
       - id: hard-counter
         name: Hard counter
-        plain: "An interaction in which the target is practically unable to trade efficiently without changing composition or conditions. Choose it for larger, mixed armies, where it keeps one strong all-round unit from doing every job. In a small early fight the losing side has nothing else to send, and it feels unfair."
+        plain: "An interaction in which the target is practically unable to trade efficiently without changing composition or conditions. Choose it for larger, mixed armies, where it makes it harder for one strong all-round unit to do every job. In a small early fight it feels unfair to the losing side."
         sources:
           - work: brandon-casteel-in-defense-of-hard-counters-in
             page: What is a Hard Counter?; Rock Paper Scissors?; It's All About The Proportion

@@ -23,7 +23,7 @@ variants:
     items:
       - id: shape-time-cave
         name: Time cave
-        plain: "Every choice splits the story and nothing rejoins. Choose it for a short piece about freedom that people will replay. Most of what you write will never be seen by one player."
+        plain: "Every choice splits the story and little or nothing rejoins. Choose it for a short piece about freedom that people will replay. Most players will miss a good deal of it, even after several plays."
         sources:
           - work: sam-kabo-ashwell-standard-patterns-in-choice-based
             page: Time Cave
@@ -53,7 +53,7 @@ variants:
             quote: it has to be used in a fairly large piece; you need time to accumulate change before producing results that reflect it.
       - id: shape-quest
         name: Quest
-        plain: "Tight clusters of scenes, one for each place, joined by a few links that lead onwards. Choose it for a journey through a setting. Each cluster offers several ways through one situation, so the smallest useful version is already large."
+        plain: "Tight clusters of scenes, one for each situation, joined by a few links that lead onwards. Choose it for a journey through a setting. Each cluster offers several ways through one situation, so the smallest useful version is already large."
         sources:
           - work: sam-kabo-ashwell-standard-patterns-in-choice-based
             page: Quest
@@ -83,7 +83,7 @@ variants:
             quote: the author may end up effectively having to write several different games
       - id: shape-floating-modules
         name: Floating modules
-        plain: "Separate scenes with no main line. Each becomes available when the player's state allows it. Choose it when there is a lot of content; with little, it turns into a straight line."
+        plain: "Separate scenes with no main line. Each becomes available when the player's state allows it, or at random. Choose it when there is a lot of content; with little, it turns into a straight line."
         sources:
           - work: sam-kabo-ashwell-standard-patterns-in-choice-based
             page: Floating Modules

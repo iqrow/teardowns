@@ -3,13 +3,13 @@ term: Teaching the player
 aka: [tutorial, onboarding, "learning the ropes"]
 kind: process
 plain: "How the game gets a new player from knowing nothing to playing well enough to enjoy it."
-does: "Builds the first correct picture of how the game works, while the player is still willing to learn."
+does: "Builds the first correct picture of how the game works, a little at a time, because players will learn more once they enjoy the game."
 ask: "What must the player know right now, and can they find it out by doing it?"
 cues:
   - An arrow or a blinking icon on the first thing to press
   - A new tool handed over in a safe spot, then needed
   - Few words on screen, and play that never stops for them
-range: "Spread over the whole game. Plants vs. Zombies held money back until ten levels in, and asked for eight words on screen at most."
+range: "Spread over the whole game. Plants vs. Zombies held money back until ten levels in, and its designer aimed for eight words on screen at most."
 trouble: "Players stop reading the messages, or lose interest while they are still studying the rules."
 links:
   - {to: difficulty, rel: see also}
@@ -30,15 +30,15 @@ variants:
             quote: Fan introduced players to money by dropping a coin on the field with a giant arrow over it.
       - id: teach-safe-then-harder
         name: Safe place first, then harder
-        plain: "Hand over the new tool where nothing can go wrong, ask for a simple use, then mix it with older tools. Choose it for a skill that later levels build on."
+        plain: "Hand over the new tool where nothing can go wrong, ask for a simple use, then mix it with older challenges. Choose it for a skill that later levels build on."
         sources:
           - work: ian-schreiber-level-7-advancement-progression-and
             quote: give the player some new weapon or tool or toy in a safe area where they can just play around with it, then introduce them immediately to a relatively easy area where they are given a series of simple challenges … and then you give them a harder challenge where they have to integrate the new toy into their existing play style
           - work: koichi-hayashida-the-structure-of-fun
             quote: First, you have to learn how to use that gameplay mechanic, and then the stage will offer you a slightly more complicated scenario in which you have to use it.
       - id: teach-hint-when-stuck
-        name: A hint only when stuck
-        plain: "The game waits for the mistake and shows its hint only to players who make it. Choose it when some players know the genre and some do not. Hints that everybody sees become noise."
+        name: A hint only when stuck (adaptive messaging)
+        plain: "The game waits for the mistake and shows its hint only to players who make it. Choose it when some players know the genre and some do not. Irrelevant hints, one after another, become noise."
         sources:
           - work: george-fan-10-tutorial-tips
             page: "7. Use adaptive messaging"
@@ -47,13 +47,24 @@ variants:
             page: "8. Don’t create noise"
             quote: If we bombard them with one irrelevant message after another, it's like being the little boy who cried wolf, and the player will tune out
       - id: teach-by-gate
-        name: A test they must pass
+        name: A test they must pass (skill gate)
         plain: "Block the way with a challenge that only the skill can pass. Choose it when players should learn slowly and the game should last. It explains nothing, so a player who misses the idea is stuck there."
         sources:
           - work: ian-schreiber-level-7-advancement-progression-and
             quote: you simply offer a set of progressively harder challenges, so you are at least guaranteed that if a player completes one challenge, they are ready for the next
           - work: ian-schreiber-level-7-advancement-progression-and
             quote: you don’t necessarily teach the player how to play your game, or hold their hand through it.
+            flag: that a player can get stuck is an inference
+      - id: teach-by-showing
+        name: Show it in the picture
+        plain: "Make each thing look like what it does, or play a short animation of it in use. Choose it when the effect is hard to put into words. In Into the Breach, testers read three sentences about a weapon and still did not get it. A small animation of the weapon at work did the job."
+        sources:
+          - work: game-developer-into-the-breach-ui-design
+            quote: like, ‘What’ after reading three sentences and still didn’t get it … You could type out a hundred times, ‘Damages a tile and pushes adjacent tiles,’ but showing that little animation of them moving is a thousand times more effective.
+          - work: george-fan-10-tutorial-tips
+            page: "9. Use visuals to teach"
+            quote: Fan made sure that each character visually represented its function.
+            flag: "said of one game; it does not say when to choose it"
       - id: teach-in-words
         name: A short line of text
         plain: "A few words on screen while play carries on. Choose it when there is more to say than one action can show. Doing it is still more fun than reading it, so keep the line short."
@@ -74,7 +85,5 @@ sources:
   - work: george-fan-10-tutorial-tips
     page: "1. Blend the tutorial into the game"
     quote: if they feel like they need to study before they begin, they're likely to lose interest.
-  - work: daniel-cook-building-tight-game-systems-of-cause
-    quote: often the lowest levels of skill loops need to be the tightest. These are the systems you need to be most obvious in the first seconds of play
 deeper: The next level would hold the order in which rules are introduced, reminders after a long break, and skipping what a returning player knows.
 ---

@@ -20,7 +20,7 @@ variants:
             quote: "Width: 2.82 inches (71.6 mm) … 6.1‑inch (diagonal) all‑screen OLED display … Haptic Touch"
       - id: device-monitor
         name: Monitor
-        plain: A desk display with a wide view for close play.
+        plain: A desk display used from about 60 cm away.
         unverified: Illustrative device option; the surface swap is a design example, not a factual claim.
         sources:
           - work: wikipedia-10-foot-user-interface

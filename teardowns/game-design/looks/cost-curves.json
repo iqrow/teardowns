@@ -13,9 +13,9 @@
     "y": "Cost units",
     "series": [
       {"name":"Linear C=P","item":"cost-linear","points":[[0,0],[1,1],[2,2],[3,3],[4,4],[5,5]]},
-      {"name":"Quadratic C=P²","item":"cost-quadratic","points":[[0,0],[1,1],[2,4],[3,9],[4,16],[5,25]]},
+      {"name":"Quadratic C=P²","item":"cost-quadratic","points":[[0,0],[0.5,0.25],[1,1],[1.5,2.25],[2,4],[2.5,6.25],[3,9],[3.16,9.9856]]},
       {"name":"Decreasing C=P^(2/3)","item":"cost-decreasing","points":[[0,0],[1,1],[2,1.59],[3,2.08],[4,2.52],[5,2.92]]},
-      {"name":"Thresholded","item":"cost-threshold","points":[[0,0],[1,1],[2,2],[3,3],[4,8],[5,10]]}
+      {"name":"Thresholded","item":"cost-threshold","points":[[0,0],[1,1],[2,2],[3,3],[3.9,3.9],[3.97,3.97],[3.99,3.99],[4,8],[4.02,8.04],[4.1,8.2],[5,10]]}
     ]
   }
 }

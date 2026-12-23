@@ -35,21 +35,22 @@ variants:
             quote: Answer specific design questions … Group biases (anchoring, social pressure, saliency, etc.) … People don’t know why they do what they do
       - id: evidence-counting
         name: Count what they did
-        plain: "The game logs deaths, times and choices. Choose it when the question is how often, and there are many plays to count. The numbers leave out the reason."
+        plain: "The game logs deaths, times and choices as play data. Choose it when the question is how often, and there are many plays to count. The numbers leave out the reason."
         sources:
           - work: mike-ambinder-valves-approach-to-playtesting
             page: p. 35
             quote: Objective notions of player behavior … See global trends … Miss nuance (lacking context)
       - id: evidence-comparing
         name: Compare two versions
-        plain: "Two similar groups play versions that differ in one thing. Choose it when the team disagrees and the answer can be measured. It costs time and money, so save it for choices that matter."
+        plain: "Players are split into two groups, and the versions they play differ in one thing. Choose it when the team disagrees and the answer can be measured. It costs time and money at first, so start with choices that matter. It can save time later."
         sources:
           - work: mike-ambinder-valves-approach-to-playtesting
             page: p. 37
             quote: Hypothesis testing … Compare two or more conditions … Collect data
+            flag: splitting players at random and changing one thing are standard practice, not on the slide
           - work: mike-ambinder-valves-approach-to-playtesting
             page: p. 39
-            quote: Enables more informed decision‐making … Costs time (in the short run) and money
+            quote: Saves time in the long run … Costs time (in the short run) and money
 sources:
   - work: michael-sellers-advanced-game-design-a-systems
     url: https://books.google.com/books?id=gLg7DwAAQBAJ

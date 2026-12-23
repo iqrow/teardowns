@@ -45,9 +45,8 @@ variants:
         name: Objective specialist
         plain: Captures, builds, transports or defends the objective even when it is not the best direct combatant.
         sources:
-          - work: xbox-wire-assault-and-support-class-battlefield-v
-            page: Support Class Overview
-            quote: They make building advanced Fortifications, and machine gun emplacements look easy. And when it comes to keeping their teammates resupplied between objectives, nobody can beat the Support Class.
+          - work: team-fortress-wiki-scout
+            quote: He is the only class that can capture control points and push carts at twice the normal rate.
 sources:
   - work: brandon-casteel-in-defense-of-hard-counters-in
     page: Attribute Design vs Bonuses and Penalties; The ideal design of a unit performs some unique function

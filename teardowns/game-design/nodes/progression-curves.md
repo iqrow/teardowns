@@ -21,9 +21,10 @@ variants:
           - work: ian-schreiber-level-3-transitive-mechanics-and
             page: “Creating a Cost Curve”
             quote: if you’re getting more than twice as much Gold per encounter as you used to earlier, even if a new set of armor costs you twice as much as your old one, it would actually take you less time to earn the gold to upgrade.
+            flag: the example is a cost that doubles; the advice for a flat cost follows from it
       - id: curve-polynomial
         name: Polynomial
-        plain: "A power such as E(n)=10(n−1)^2 makes later steps grow faster than early steps. Choose it when steps should keep getting bigger and stay within reach. The triangular series 1, 3, 6, 10 is the common form."
+        plain: "A power such as E(n)=10(n−1)^2 makes later steps grow faster than early steps. Choose it when steps should keep getting bigger and stay within reach. The triangular series 1, 3, 6, 10 is a common form."
         sources:
           - work: openstax-algebra-1
             page: 7.4.2
@@ -42,6 +43,7 @@ variants:
           - work: ian-schreiber-level-2-numeric-relationships
             page: Exponential and Triangular Relationships
             quote: Because the numbers get prohibitively large very quickly, you have to be careful when using exponential relationships.
+            flag: Schreiber advises care; few steps or matching earnings is an inference
       - id: curve-logistic
         name: Logistic / S-curve
         plain: E(n)=1000/(1+e^(−(n−5))) starts gently, accelerates in the middle and approaches a cap.

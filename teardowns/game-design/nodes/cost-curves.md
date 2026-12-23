@@ -47,7 +47,7 @@ variants:
             quote: If instead you feature a decreasing cost curve where the cheap stuff is really weak and the expensive stuff is really powerful, this instead puts emphasis on the late game, where the really huge things dominate.
       - id: cost-threshold
         name: Thresholded
-        plain: "C(P)=P below power 4, then C(P)=2P: a capability gate creates a new phase. Choose it when the game should move through a clear start, middle and end."
+        plain: "C(P)=P below power 4, then C(P)=2P: a capability gate creates a new phase. Choose it when the game should move in clear phases: each break starts a new one."
         why: "It counts by the new cost phase after a capability gate, not because the illustrative break is at power 4."
         sources:
           - work: schreiber-game-balance-concepts

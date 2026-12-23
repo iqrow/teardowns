@@ -1,6 +1,6 @@
 ---
 term: Failure and retry
-aka: [what happens when you die, death penalty, game over, punishment for failing]
+aka: [what happens when you die, death penalty, permadeath, game over, savescumming]
 kind: knob
 plain: "What the game takes when the player fails, and how far back they start again. Failing at a task and being punished for it are two separate settings."
 does: "Sets what a mistake costs, and gives players a reason to change their approach."
@@ -9,7 +9,7 @@ cues:
   - A health bar, a row of lives or a game-over screen
   - A checkpoint or a save point before a hard stretch
   - How much ground is covered again after a death
-range: "From losing a little health to losing the whole run. Every penalty ends up as play that has to be done again."
+range: "From losing a little health to losing the whole run. Most penalties end up costing the player time: ground to cover again or abilities to win back."
 trouble: "Players reload until the dice agree, or they blame the game for a failure they could not have avoided."
 at: [0, -0.02, 0.14]
 links:
@@ -26,16 +26,18 @@ variants:
         sources:
           - work: jesper-juul-fear-of-failing
             quote: "Energy punishment: Loss of energy, bringing the player closer to life punishment."
+            flag: Juul defines the punishment; when to choose it is an inference
       - id: failure-takes-life
         name: A life
         plain: "A mistake costs one try from a limited stock, and an empty stock ends the game. Choose it when a fixed number of mistakes is the challenge. Downloadable casual games moved away from it, towards energy bars and timers."
         sources:
           - work: jesper-juul-fear-of-failing
             quote: "Life punishment: Loss of a life (or “retry”), bringing the player closer to game termination."
+            flag: Juul defines the punishment; when to choose it is an inference
           - work: jesper-juul-fear-of-failing
             quote: there is a movement from life punishment to energy punishment, with many games featuring energy bars, timers, or other types of soft evaluations of player performance
       - id: failure-takes-ground
-        name: The way back from a checkpoint
+        name: Ground since the checkpoint
         plain: "The player starts again from a marked point and repeats what came after it. Choose it when the stretch is worth practising. When the repeated part teaches nothing, players feel stuck."
         sources:
           - work: jesper-juul-fear-of-failing
@@ -43,14 +45,26 @@ variants:
           - work: jesper-juul-fear-of-failing
             quote: Players still feel responsible for failing, but they are less likely to feel stuck in the game, being forced to replay a part of the game.
             flag: Juul says this of casual games, which avoid setbacks; the advice for other games is an inference
+      - id: failure-takes-character
+        name: One character, for good (permadeath)
+        plain: "A member of the team dies and is gone for the rest of the game, while the others play on. Choose it when players lead a group and should weigh the risk to each one. Players can load an earlier save to get the character back, so decide how the game saves at the same time. Into the Breach softens it: the pilot dies, the machine returns for the next battle, and a new pilot can usually be bought or found."
+        sources:
+          - work: wikipedia-permadeath
+            quote: If these characters fall in combat, the character is considered dead for the remainder of the game. It is possible to return to a previous save game state in these games before the death of the character
+          - work: game-developer-reimagining-failure-into-the-breach
+            quote: So when a mech is destroyed its pilot dies, taking with them their bonuses, but the mech will return for the next battle with an AI pilot which can’t earn XP. … you’ll likely be able to buy or find a new pilot anyway.
+          - work: wikipedia-permadeath
+            quote: to minimize the risk to characters which they have bonded with
       - id: failure-takes-run
-        name: The whole run (permadeath)
-        plain: "The player starts again from the beginning. Choose it when every run plays differently, so a new start brings new choices. It fits badly with one long story, and games with strong stories often avoid it. Slay the Spire softens it: failed runs still earn points towards new cards."
+        name: The whole run
+        plain: "The player starts again from the beginning, often called permadeath too. Choose it when every run plays differently, so a new start brings new choices. It fits badly with a fixed story, and games with strong stories often avoid it. Hades gets round that by moving its story on after each death. In Slay the Spire, failed runs still earn points towards new cards."
         sources:
           - work: pc-gamer-slay-the-spire-designer-interview
             quote: In a roguelike you're always restarting from ground zero and in a deck building game you're always starting from ground zero again and building a new deck every time. You have a reason to be trying new things, trying out new deck combinations.
           - work: wikipedia-permadeath
             quote: games with a strong narrative element frequently avoid permadeath
+          - work: waypoint-how-hades-made-a-genre-accessible
+            quote: Hades flips things around by sending players back to the beginning, while still advancing the story
           - work: wikipedia-slay-the-spire
             quote: Completed or failed runs contribute points towards unlocking new characters or new relics and cards
       - id: failure-changes-story
@@ -75,12 +89,14 @@ variants:
             quote: nothing stops the player from saving just before they have to make a big random roll
       - id: save-with-seed
         name: Any time, with the same luck
-        plain: "The save keeps the list of random numbers to come, so a reload gives the same result. Choose it to stop rerolls without limiting saves. Civilization III did this, and enough players missed the old trick that it became an option."
+        plain: "The save keeps the seed for the random numbers, so repeating the same actions after a reload gives the same result. Choose it to discourage rerolls without limiting saves. Players can still do something else first and get another roll. Civilization III did this, and enough players missed the old trick that it became an option."
         sources:
           - work: soren-johnson-water-finds-a-crack
             quote: With Civ 3, we introduced a feature that preserved the game’s random seed in the save game file, guaranteeing that individual combats would play out the same way regardless of how many times the player reloaded the game.
           - work: soren-johnson-water-finds-a-crack
             quote: We solved this problem by turning this feature into an option on game start.
+          - work: ian-schreiber-level-5-probability-and-randomness
+            quote: First, that doesn’t eliminate the problem, it just makes it a little harder
       - id: save-at-points
         name: At set places
         plain: "The game saves only at marked spots. Choose it when getting through a stretch in one go is the test. Players who have to stop early lose their progress, so keep the spots close together."
@@ -91,10 +107,10 @@ variants:
             quote: the honest players now complain that your save system won’t let them walk away when they want, that the game holds them hostage between save points
       - id: save-on-exit
         name: On leaving only
-        plain: "The game saves when the player quits and removes that save on return. Choose it with a whole-run penalty: players can stop at any time and still cannot undo a death. A crash or a power cut can wipe out honest progress."
+        plain: "The game saves when the player quits and removes that save on return. Choose it with a whole-run penalty: players can stop at any time and cannot simply go back after a death. Copying the save file still gets round it, and a crash or a power cut can wipe out honest progress."
         sources:
           - work: wikipedia-saved-game
-            quote: suspend saves are erased when the player resumes the game. … if the player were to die in the game, their save file is deleted and the game must be restarted.
+            quote: suspend saves are erased when the player resumes the game. … if the player were to die in the game, their save file is deleted and the game must be restarted. … It is possible to cheat the system by copying and reusing suspend save files
           - work: ian-schreiber-level-5-probability-and-randomness
             quote: a save system where the player can save any time, but it erases their save when they start, so they can’t do the old save/reload trick. This seems to work… until the power goes out
 sources:
@@ -107,7 +123,5 @@ sources:
   - work: jesper-juul-fear-of-failing
     quote: Players clearly prefer feeling responsible for failing in a game; not feeling responsible is tied to a negative perception of a game.
     flag: small online study of 85 players
-  - work: ian-schreiber-level-5-probability-and-randomness
-    quote: finding the perfect save system is one of those general unsolved problems in game design
 deeper: The next level would hold respawn delay, what carries over between runs, limited saves, and failure in co-op and competitive play.
 ---

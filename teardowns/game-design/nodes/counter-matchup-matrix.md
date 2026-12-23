@@ -30,6 +30,7 @@ variants:
           - work: mp1st-battlefield-1-weapon-balance-patch-notes
             page: "Improved weapon balance: Assault against Scout"
             quote: These classes are opposite extremes; the winner of the engagement will usually come down to range
+            flag: one shooter pairing, in which range decides; it does not cover execution or timing
       - id: matrix-resistant
         name: Resistant
         plain: The target blunts the listed counter and stays useful long enough to create value; the advantage is conditional rather than decisive.

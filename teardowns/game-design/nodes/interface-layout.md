@@ -56,7 +56,7 @@ variants:
             quote: they are especially suited for conveying environmental information, navigational information, and other information with spatial content
       - id: ui-diegetic
         name: Diegetic
-        plain: Information carried by things in the game world that the characters could see too, such as a health gauge built into a suit. A signifier is the indirect kind, like smoke that warns of fire, and sits apart from the thing it tells about. Choose it when the story and its world carry the game. In a fast competitive game it takes long to design and may still serve players badly.
+        plain: Information carried by things in the game world that the characters could see too, such as a health gauge built into a suit. A signifier is the indirect kind, like smoke that warns of fire, and sits apart from the thing it tells about. Choose it when the story and its world carry the game. In a highly competitive multiplayer game it takes long to design and may still serve players badly.
         why: A readout styled as a real object still counts as non-diegetic when it floats over the picture; it must exist in the world.
         sources:
           - work: erik-fagerholt-and-magnus-lorentzon-beyond-the-hud
