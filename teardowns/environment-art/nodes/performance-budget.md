@@ -20,8 +20,51 @@ trouble: "Low or uneven frame rate; stacked transparent foliage cards that cost 
 links:
   - {to: detail-hierarchy, rel: see also}
   - {to: scatter-density, rel: see also}
-children: [frame-time, draw-calls]
+children: [frame-time, draw-calls, level-of-detail]
 pattern: pattern-set-point
+variants:
+  - label: "What is over budget"
+    items:
+      - id: over-memory
+        name: "Memory"
+        plain: "Too many different models, textures, sounds or animations are loaded at once. Suspect it when a level is full of one-off assets. Reuse and shared textures help. Baked lighting takes memory too."
+        sources:
+          - work: robert-yang-the-level-design-book
+            url: https://book.leveldesignbook.com/process/env-art/optimization
+            page: "Performance budget"
+            quote: "If your level uses lots of different detailed models, textures, sounds, or animations, then it might be overrunning its memory budget."
+          - work: robert-yang-the-level-design-book
+            url: https://book.leveldesignbook.com/process/lighting
+            page: "Static vs dynamic"
+            quote: "rebaking constantly gets annoying, and lighting data can consume a lot of memory."
+      - id: over-cpu
+        name: "CPU"
+        plain: "Too many things are being simulated: characters, physics, scripts. Suspect it in a busy level that is simple to look at, then check with a profiler. Fewer active objects help. Every draw call costs the CPU some work too."
+        sources:
+          - work: robert-yang-the-level-design-book
+            url: https://book.leveldesignbook.com/process/env-art/optimization
+            page: "Performance budget"
+            quote: "If your level features many different simulated objects, then it might be CPU-bound."
+          - work: robert-yang-the-level-design-book
+            url: https://book.leveldesignbook.com/process/env-art/optimization
+            page: "Profiling"
+            quote: "Never try to optimize on faith or a hunch, because you could be wrong about what's making the game run slowly. Profiling should be the first step of any optimization pass!"
+          - work: randima-fernando-gpu-gems
+            url: https://developer.nvidia.com/gpugems/gpugems/part-v-performance-and-practicalities/chapter-28-graphics-pipeline-performance
+            page: "Chapter 28 by Cem Cebenoyan, Graphics Pipeline Performance"
+            quote: "Every API function call to draw geometry has an associated CPU cost"
+      - id: over-gpu
+        name: "GPU"
+        plain: "Too much is being drawn, or the shaders are too heavy. Suspect it first in most levels, above all with dense scenery or thousands of small objects. Fewer draw calls, cheaper lights and less transparency help."
+        sources:
+          - work: robert-yang-the-level-design-book
+            url: https://book.leveldesignbook.com/process/env-art/optimization
+            page: "Performance budget"
+            quote: "If your level features visually dense objects, or even thousands of simple objects, then it might be GPU-bound."
+          - work: robert-yang-the-level-design-book
+            url: https://book.leveldesignbook.com/process/env-art/optimization
+            page: "Draw calls"
+            quote: "Unless there's a lot complicated gameplay systems or scripting happening, most game levels are usually GPU-bound: there's too much work for the graphics card to perform."
 sources:
   - work: robert-yang-the-level-design-book
     url: https://book.leveldesignbook.com/process/env-art/optimization

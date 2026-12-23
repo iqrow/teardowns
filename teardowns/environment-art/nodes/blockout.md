@@ -15,6 +15,29 @@ trouble: "Detail added before the layout is settled, so every change costs rewor
 links:
   - {to: scale-cues, rel: see also}
   - {to: modular-kit, rel: see also}
+variants:
+  - label: "Hand-over to art"
+    items:
+      - id: handover-approved-layout
+        name: "Approved layout, then art"
+        plain: "The layout is settled first, then artists replace the grey shapes. It is the usual order where designers and artists are separate people. It goes wrong when final art changes play, for example when solid cover comes back as thin poles, so test the level again after the art pass."
+        sources:
+          - work: robert-yang-the-level-design-book
+            url: https://book.leveldesignbook.com/process/env-art
+            page: "What is environment art?"
+            quote: "the environment artist is usually supposed to wait for a mature blockout before beginning an art pass"
+          - work: joel-burgess-skyrim-modular-level-design
+            quote: "Level designers often inherit a litany of unforeseen problems when receiving final art for their levels. Cover along a street has been converted into poles too thin to take cover behind."
+      - id: handover-working-kit
+        name: "Working kit, art swapped in"
+        plain: "Designers build with a plain but working kit while artists finish the same pieces. Choose it when designers would otherwise wait for final art. It fails when the grey pieces leave out something that has to line up from piece to piece, such as a pipe down the middle of a room."
+        sources:
+          - work: joel-burgess-skyrim-modular-level-design
+            quote: "we get our kits to a \"functional-but-ugly\" state as soon as possible."
+          - work: joel-burgess-skyrim-modular-level-design
+            quote: "allows design to get working while art then can focus on their visual direction without being rushed"
+          - work: joel-burgess-skyrim-modular-level-design
+            quote: "If you are making a room kit that has a pipe running down the center, put that in."
 sources:
   - work: robert-yang-the-level-design-book
     url: https://book.leveldesignbook.com/process/blockout
