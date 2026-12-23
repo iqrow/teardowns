@@ -5,7 +5,7 @@ kind: concept
 plain: Decision information is the evidence available before commitment, including the current state, known rules and clues about other players. Uncertainty can be intentional; missing rule explanations are a different problem.
 does: Makes choices reasoned bets rather than guesses with no learnable basis.
 ask: What can the player know, infer or deliberately discover before acting?
-children: [choice-visibility, choice-prediction-depth]
+children: [choice-visibility, choice-prediction-depth, randomness]
 at: [0, 0, 0.01]
 links:
   - {to: planning-information, rel: see also}

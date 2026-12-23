@@ -17,7 +17,7 @@ variants:
     items:
       - id: soft-counter
         name: Soft counter
-        plain: An advantage that changes the odds while positioning, timing, support or execution can still reverse the exchange.
+        plain: "An advantage that changes the odds while positioning, timing, support or execution can still reverse the exchange. Choose it for the early game and small fights, where a hard counter feels worst. In large battles it can fade, and the side with more total health and damage simply wins."
         sources:
           - work: ian-schreiber-level-9-intransitive-mechanics
             page: Solutions to intransitive mechanics; Solving RPS with Incomplete Wins
@@ -25,13 +25,27 @@ variants:
           - work: brandon-casteel-in-defense-of-hard-counters-in
             page: What is a Hard Counter?; Soft Counters and the HP Problem
             quote: Marines and Banelings are a 'soft counter' to each other, since Marines can and do come out on top in this relationship based on the player's control over their units.
+          - work: brandon-casteel-in-defense-of-hard-counters-in
+            page: Downsides and Tradeoffs
+            quote: With harder counter systems, it's smaller combat situations that tend to feel the worst.
+            flag: about real-time strategy games
+          - work: brandon-casteel-in-defense-of-hard-counters-in
+            page: Soft Counters and the HP Problem
+            quote: tends to break down a bit, especially with large numbers of units in play, towards a place where whichever side has the most overall health and damage in the combat will just win.
       - id: hard-counter
         name: Hard counter
-        plain: An interaction in which the target is practically unable to trade efficiently without changing composition or conditions.
+        plain: "An interaction in which the target is practically unable to trade efficiently without changing composition or conditions. Choose it for larger, mixed armies, where it makes it harder for one strong all-round unit to do every job. In a small early fight it feels unfair to the losing side."
         sources:
           - work: brandon-casteel-in-defense-of-hard-counters-in
             page: What is a Hard Counter?; Rock Paper Scissors?; It's All About The Proportion
             quote: a 'hard counter' is an interaction where it is practically or actually impossible for one unit or army composition to defeat another unit or army composition.
+          - work: brandon-casteel-in-defense-of-hard-counters-in
+            page: Downsides and Tradeoffs
+            quote: Generally, earlier in the game is when harder counter systems tend to feel worse. Later in the game, larger armies give the system more room to resolve into fun encounters with sufficient depth, control, and interest.
+            flag: about real-time strategy games
+          - work: brandon-casteel-in-defense-of-hard-counters-in
+            page: Soft Counters and the HP Problem
+            quote: units which are too useful and too well rounded in general are a definite problem in many RTS games, and cut down on the depth and fun of these games. And in my mind, this is harder to achieve in games with effective hard counter systems.
 sources:
   - work: ian-schreiber-level-9-intransitive-mechanics
     page: Solutions to intransitive mechanics; Solving RPS with Unequal Scoring; Solving RPS with Incomplete Wins
